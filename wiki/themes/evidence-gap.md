@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "5.1"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 🧾 The evidence gap: she's doing the work, it just doesn't count
@@ -34,6 +34,8 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-11-29 | W-Tech 2026 (Brazil): the racial split inside the gender number — white women hold 12.35% of Brazil's ICT specialist positions, Black women 6.39% — and the study's own prescription names targets for women and Black people in training, scholarships and residencies; the gender share alone (19.45%) hides a second gap | ⬆️ | Observatório Softex, W-Tech 2026, via iMasters, Nov 27, 2026 |
+| 2026-11-29 | B.C. Pay Transparency Annual Report (June 2026), the split under the headline: the province's headline gap narrowed (18.4% → 14.5%) while the recent-newcomer-women gap widened four points to 31% — the report measures the edge and the average in the same pages, and they moved in opposite directions; the credentials paradox (77% bachelor's+ vs 29%) is the intersection the headline hides | 🔄 | Government of British Columbia, June 2026 |
 | 2026-11-28 | Fernandez et al. (AIES 2026, Malmö, Oct 12–14, 2026): the exposure-by-wage breakdown the field lacked — linking O*NET data with US Census gender-disaggregated income and two AI-exposure indices, they show LLM exposure is higher in female-dominated occupations and flat across the wage ladder for women, while broader AI exposure concentrates in male-dominated, higher-paid work; the measurement gap the paper names ("less is known about how different forms of AI exposure are distributed across the wage and skill structure") is the one it fills | ⬆️ | AAAI/ACM AIES 2026 |
 | 2026-11-27 | Roekens & Rigotti (European Parliament, PE 791.844, Nov 4, 2026): evidence disaggregated beyond binary gender remains scarce, so the women most affected are the least visible in the evidence policy relies on; women are also under-represented as developers and users of AI — and the study's own consultation was not representative — the evidence gap, named inside the institution that commissions the evidence | ⬆️ | European Parliament, PE 791.844, Nov 4, 2026 |
 | 2026-11-26 | Manley & Wan (Fast Company, Nov 24, 2026): both genders agree men's perspectives and needs are better represented in AI development and AI-generated content — a perception finding from the Shorenstein survey (CHIP50, 5,403 US adults) that the report's own authors elevate into the risk-decision question: who decides which AI harms are acceptable, when the deciders are the heaviest users and the beneficiaries? | ⬆️ | Fast Company, Nov 24, 2026 |
