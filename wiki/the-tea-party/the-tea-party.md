@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-11-28
+updated: 2026-12-02
 ---
 
 # ☕ The Tea Party
@@ -28,6 +28,9 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 📣 advocate | [[freada-kapor-klein\|Freada Kapor Klein]] | Founding partner, Kapor Capital; fifty years of naming what tech's power protects | [[hiring-and-promotion-bias]] |
 | 🔬 researcher | [[kenza-elass\|Kenza Elass]] | The PNAS audit: AI resume tools penalise women in male-dominated jobs — on average, not at all | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
 | 🔬 researcher | [[nadja-born\|Nadja Born]] | The audit: AI negotiation coaches tell women to ask for less — $5,820 less | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
+| 🔬 researcher | [[elena-doldor\|Elena Doldor]] | The sponsorship report: less than a quarter of sponsorship relationships are the reciprocal kind that moves promotions | [[sponsorship-gap]] |
+| 🔬 researcher | [[zehra-chatoo\|Zehra Chatoo]] | The AI judgment penalty: same CV, only the name changed — her competence doubted twice as often | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
+| 📣 advocate | [[karen-blake\|Karen Blake]] | Lovelace Report co-author; "warm jumpers for a cold climate" | [[hiring-and-promotion-bias]], [[ai-and-the-future-of-women-in-tech]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"
