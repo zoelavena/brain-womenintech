@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # ☕ The Tea Party
@@ -31,6 +31,7 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 🔬 researcher | [[elena-doldor\|Elena Doldor]] | The sponsorship report: less than a quarter of sponsorship relationships are the reciprocal kind that moves promotions | [[sponsorship-gap]] |
 | 🔬 researcher | [[zehra-chatoo\|Zehra Chatoo]] | The AI judgment penalty: same CV, only the name changed — her competence doubted twice as often | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
 | 📣 advocate | [[karen-blake\|Karen Blake]] | Lovelace Report co-author; "warm jumpers for a cold climate" | [[hiring-and-promotion-bias]], [[ai-and-the-future-of-women-in-tech]] |
+| 🛠️ builder | [[thenmozhi-radhakrishnan\|Thenmozhi Radhakrishnan]] | Cognizant D&I India lead; Shakti lifecycle framework — "Mentorship offers guidance; sponsorship creates opportunity" | [[sponsorship-gap]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"

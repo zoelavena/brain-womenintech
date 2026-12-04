@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # ☕ The Women in Tech Brain: Index
