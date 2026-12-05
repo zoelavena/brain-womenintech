@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-11-27
+updated: 2026-12-04
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -28,6 +28,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 - **The break costs her more, three years on:** among senior individual contributors returning from a full-time parenting break, men are 44% more likely than women to be promoted in their first year back; three years after returning, 7.2% of women had moved up in seniority vs 10.0% of men. Women are more than four times as likely as men to take the break at all (26.5% vs 6.0%). *(WEF, Global Gender Gap Report 2026, Sept 16, 2026, and LinkedIn Economic Graph data, as reported by Slayton Search, Nov 4, 2026 — secondary-reported; the WEF report itself was not opened.)*
 - **Care constrains the business, not just the career:** among women entrepreneurs surveyed by the ILO, unpaid care responsibilities affected the businesses of 59% of respondents, and women reporting greater constraints from family responsibilities were around 10 percentage points less likely to use GenAI. *(ILO, Women in Digital Business initiative, Nov 9, 2026; voluntary online survey, June–Nov 2025, not nationally representative)*
 - **The return price, named (UK):** 39% of women who left tech would consider returning under the right conditions — higher salary (52%), work-life balance (43%) and better career progression (43%); improved work-life balance (38%), flexible arrangements (37%) and hybrid working (38%) would encourage a return. Among those who left, inflexible working hours (56%) and lack of work-life balance (42%) were significant reasons to leave. *(Akamai, commissioned research by Censuswide, Apr 13, 2026; 1,500 UK women — 1,000 who left tech, 500 who returned after a career break)*
+- **Care is one of the two hurdles at the scale stage (global entrepreneurship):** women were 55% more likely than men to cite family or personal circumstances as a reason for exiting a business (20% vs 13%); only 6.7% of women reported recent business investment vs 9.2% of men, and about 70% of informal investment globally went to men entrepreneurs. Women's high-potential business rate falls from 6.0% at the early stage to 0.1% once established. *(GEM, 2025/2026 Women's Entrepreneurship Report, Oct 8, 2026; 150,799 adults, 48 economies)*
 
 ## 📈 How the evidence is moving
 
@@ -35,6 +36,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-04 | GEM 2025/2026 Women's Entrepreneurship Report (Oct 8, 2026; 150,799 adults, 48 economies): women 55% more likely than men to cite family/personal circumstances for business exit (20% vs 13%); only 6.7% of women vs 9.2% of men made recent business investment, and ~70% of informal investment went to men — care is one of the two hurdles behind the scale-stage drop (high-potential rate 6.0% → 0.1%) | ⬆️ | GEM, Oct 8, 2026 |
 | 2026-11-27 | KFF Survey of Health Access and Caregiving (May 4–26, 2026; n=25,873 US adults, 8,209 caregivers; released Nov 19): 29% of US adults provided unpaid care in the past year — 32% of women vs 26% of men; caregivers are 57% women, 42% men; women caregivers are more likely to provide three or more types of assistance (40% vs 32%) and to spend 15+ hours a week (8% of all women vs 5% of men); 44% of caregivers are employed full-time; 66% report stress or worry, 35% worsening mental health, 25% financial strain — and the toll lands harder on women (mental health worsened for 38% of women caregivers vs 29% of men) — the sandwich generation's load, counted at national scale, and it sits on top of the mid-career squeeze | ⬆️ | KFF, Nov 19, 2026 |
 | 2026-11-19 | Robert Walters (Oct 22, 2026; 3,100 UK/Ireland white-collar professionals): 42% of women would look for a new job if flexibility was reduced vs 34% of men; women more likely to say the policy is applied unfairly (19% vs 14%) and to be given fixed office days (28% vs 21%); 51% of women hold informal flexibility agreements with their line manager | ⬆️ | Robert Walters, via Onrec, Oct 22, 2026 |
 | 2026-11-18 | Akamai (Censuswide, March 2026; 1,500 UK women): 39% of women who left tech would consider returning — higher salary (52%), work-life balance (43%), better career progression (43%); improved work-life balance (38%), flexible arrangements (37%) and hybrid working (38%) would encourage a return; inflexible hours (56%) and lack of work-life balance (42%) were significant reasons to leave | ⬆️ | Akamai, Apr 13, 2026 |

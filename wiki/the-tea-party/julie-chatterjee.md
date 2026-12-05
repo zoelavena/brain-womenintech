@@ -7,9 +7,9 @@ name: Julie Chatterjee
 known_for: "Group CEO of Northmill Bank; breaking down technical gatekeeping so women build with AI"
 era: 2024–present
 why_ids: ["3.1", "3.4", "4.5"]
-sources: ["https://www.fintechfutures.com/bankingtech/banking-tech-awards-2026-women-in-technology-meet-the-nominees", "https://www.fintechfutures.com/bankingtech/banking-tech-awards-2025-women-in-technology-nominees", "https://www.finextra.com/newsarticle/44729/northmill-bank-appoints-new-ceo-julie-chatterjee", "https://hstalks.com/article/10137/maximising-business-value-with-artificial-intellig/", "https://www.northmill.com/se-en/about-us/news/northmill-ft1000-2026/", "https://informaconnect.com/banking-tech-awards/2025-winners/"]
+sources: ["https://www.fintechfutures.com/bankingtech/banking-tech-awards-2026-women-in-technology-meet-the-nominees", "https://www.fintechfutures.com/bankingtech/banking-tech-awards-2025-women-in-technology-nominees", "https://www.finextra.com/newsarticle/44729/northmill-bank-appoints-new-ceo-julie-chatterjee", "https://hstalks.com/article/10137/maximising-business-value-with-artificial-intellig/", "https://www.northmill.com/se-en/about-us/news/northmill-ft1000-2026/", "https://informaconnect.com/banking-tech-awards/2025-winners/", "https://informaconnect.com/banking-tech-awards/2026-winners/"]
 as_of: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-04
 ---
 
 # Julie Chatterjee
@@ -28,7 +28,7 @@ Girl, she runs a bank and she runs the AI program inside it — and her theory o
 - At Northmill she has driven AI across software development, internal operations and customer services — including more than 2,000 welcome journeys tailored to different customer profiles — and a heavy focus on AI literacy, giving more employees the skills to use the technology in their work. *(FinTech Futures, Nov 5, 2026)*
 - Peer-reviewed paper: "Maximising business value with artificial intelligence: From strategy to execution", *Journal of Digital Banking*, 10(2), pp. 106–122 (2025), DOI 10.69554/LWPA9859 — a practical framework for aligning generative AI strategy with business objectives, with ethical safeguards (compliance, transparency, bias mitigation) embedded early and enterprise-wide AI training as a core enabler. *(HSTalks abstract and citation)*
 - Under her, Northmill's earnings before tax rose 56% in full-year 2025, an all-time high, and the bank has been profitable for 19 consecutive years. That is a company result, not solely attributable to the AI program — the bank presents AI as the scalability mechanism behind it. Profits were up 95% year-on-year in Q1 2025. *(Northmill FT1000 2026 release; FinTech Futures, Oct 16, 2025)*
-- Won "Tech Leadership – Visionary CEO" at the Banking Tech Awards 2025; Woman in Technology nominee at the Banking Tech Awards in 2025 and again in 2026 (ceremony Dec 3, 2026, London). *(InformaConnect 2025 winners; FinTech Futures, Nov 5, 2026)*
+- Won "Tech Leadership – Visionary CEO" at the Banking Tech Awards 2025; Woman in Technology nominee at the Banking Tech Awards in 2025 and again in 2026 — at the Dec 3, 2026 ceremony in London the 2026 Woman in Technology award went to Ammara Masood (Global Industries GM – Banking & Financial Services, Systems Limited); Chatterjee was a finalist and did not win. *(InformaConnect 2025 winners; FinTech Futures, Nov 5, 2026; InformaConnect 2026 winners)*
 
 ## 🍵 Her stories
 - **The gatekeeping thesis:** in her 2026 awards interview she argues the fix for women's representation runs through the technology itself — break down who gets to build with new tools, and the pipeline into executive roles follows. She puts the work at several stages at once: encourage more women into technical education, support the women already in the industry into senior leadership, and use boards' succession planning and CEO appointments to change who gets promoted. *(FinTech Futures, Nov 5, 2026)*
