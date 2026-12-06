@@ -1,5 +1,6 @@
 ---
 type: guest
+status: brewing
 seat: researcher
 first_seen: "LSE Business Review, Dec 4, 2026"
 name: Judy Wajcman

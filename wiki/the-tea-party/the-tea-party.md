@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # ☕ The Tea Party
@@ -32,6 +32,8 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 🔬 researcher | [[zehra-chatoo\|Zehra Chatoo]] | The AI judgment penalty: same CV, only the name changed — her competence doubted twice as often | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
 | 📣 advocate | [[karen-blake\|Karen Blake]] | Lovelace Report co-author; "warm jumpers for a cold climate" | [[hiring-and-promotion-bias]], [[ai-and-the-future-of-women-in-tech]] |
 | 🛠️ builder | [[thenmozhi-radhakrishnan\|Thenmozhi Radhakrishnan]] | Cognizant D&I India lead; Shakti lifecycle framework — "Mentorship offers guidance; sponsorship creates opportunity" | [[sponsorship-gap]] |
+| 🔬 researcher | [[judy-wajcman\|Judy Wajcman]] | Sociologist of gender and technology; the familiarity mechanism behind VC's gender gap — "bet on the jockey, not on the horse" | [[organizational-measurement]] |
+| 🔬 researcher | [[feryal-erhun\|Feryal Erhun]] | Co-author of the Women in Finance Charter Blueprint's "gender-intentional AI" pillar; AI deployment as a non-delegable CEO decision | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"
