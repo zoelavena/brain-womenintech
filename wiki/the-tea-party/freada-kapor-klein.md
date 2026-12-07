@@ -7,9 +7,9 @@ name: Freada Kapor Klein
 known_for: "Founding partner, Kapor Capital; fifty years of naming what tech's power protects"
 era: 1976–present
 why_ids: ["3.5"]
-sources: ["https://www.npr.org/2026/11/23/nx-s1-6045799/how-some-women-in-tech-are-responding-to-jensen-huangs-return-to-nvidia", "https://chancellor.berkeley.edu/board-visitors-Klein", "https://www.ted.com/speakers/freada_kapor_klein"]
+sources: ["https://www.npr.org/2026/11/23/nx-s1-6045799/how-some-women-in-tech-are-responding-to-jensen-huangs-return-to-nvidia", "https://chancellor.berkeley.edu/board-visitors-Klein", "https://www.ted.com/speakers/freada_kapor_klein", "https://news.ashikjs.com/article/huang-s-nvidia-comeback-sends-troubling-message-to-women-tech-leaders-say-abe99226"]
 as_of: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-06
 ---
 
 # Freada Kapor Klein
@@ -31,6 +31,7 @@ Girl, she has been saying the same thing since 1976 and the room keeps proving h
 ## 🍵 Her stories
 - **The return:** on NPR's All Things Considered (Nov 23, 2026), asked about Nvidia reinstating Jensen Huang eleven days after his resignation, she called it a resounding message that all that matters is money — a singular talent can violate corporate policy, possibly threaten national security, and make up his own rules as long as he brings in the money. NPR had reached out to two dozen women in tech; she was one of the few willing to talk. *(NPR, Nov 23, 2026)*
 - **The god-like founders:** she put Huang in a line with Mark Zuckerberg and Sam Altman — leaders Silicon Valley elevates to god-like levels until they become untouchable. *(NPR, Nov 23, 2026)*
+- **The daylight test:** speaking to BBC Tech Life (Dec 3, 2026) after Huang's return, she said "women need to believe the rules apply to everyone starting at the top": "There can be no gap, no daylight between what is stated or what's written in the employee handbook and the observable day to day practices in the company." The Kapor Center's research, cited in the piece, previously found unfair treatment was a major factor driving people out of the tech sector. *(BBC, Dec 3, 2026)*
 - **The quieter room:** she noted the conversations are much quieter now than in 2017–18, when venture capitalists resigned amid allegations they sexually harassed female entrepreneurs. *(NPR, Nov 23, 2026)*
 
 ## 🔮 How I think she thinks
@@ -53,8 +54,9 @@ Girl, she has been saying the same thing since 1976 and the room keeps proving h
 
 ## 📚 Sources
 - NPR, All Things Considered (Nov 23, 2026). "Some women in tech have concerns about Huang's return," by Andrea Hsu. https://www.npr.org/2026/11/23/nx-s1-6045799/how-some-women-in-tech-are-responding-to-jensen-huangs-return-to-nvidia
+- BBC News, "Huang's Nvidia comeback sends troubling message to women, tech leaders say", by Shiona McCallum, Dec 3, 2026 (read via full-text syndication: https://news.ashikjs.com/article/huang-s-nvidia-comeback-sends-troubling-message-to-women-tech-leaders-say-abe99226)
 - UC Berkeley, Office of the Chancellor. "Freada Kapor Klein." https://chancellor.berkeley.edu/board-visitors-Klein
 - TED. "Freada Kapor Klein." https://www.ted.com/speakers/freada_kapor_klein
 
 ## 🔗 Seen around the brain
-- [[hiring-and-promotion-bias]] · [[2026-11-23]]
+- [[hiring-and-promotion-bias]] · [[2026-11-23]], [[2026-12-06]]
