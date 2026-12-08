@@ -35,6 +35,7 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 🔬 researcher | [[judy-wajcman\|Judy Wajcman]] | Sociologist of gender and technology; the familiarity mechanism behind VC's gender gap — "bet on the jockey, not on the horse" | [[organizational-measurement]] |
 | 🔬 researcher | [[feryal-erhun\|Feryal Erhun]] | Co-author of the Women in Finance Charter Blueprint's "gender-intentional AI" pillar; AI deployment as a non-delegable CEO decision | [[ai-and-the-future-of-women-in-tech]], [[hiring-and-promotion-bias]] |
 | 📣 advocate | [[martha-lane-fox\|Martha Lane Fox]] | Co-founder of lastminute.com; former UK Digital Champion; founder of Doteveryone — "deeply, deeply dishonest" | [[hiring-and-promotion-bias]] |
+| 🔬 researcher | [[wendy-cukier\|Wendy Cukier]] | Academic Director, Women Entrepreneurship Knowledge Hub; professor, TMU — women-owned businesses "outperform businesses owned by men in profitability" | [[organizational-measurement]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"
