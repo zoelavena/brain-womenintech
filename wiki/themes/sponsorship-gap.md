@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "4.5"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 📣 The sponsorship gap: no one is advocating for her in the room
@@ -15,6 +15,8 @@ Okay so, this is where Zoe's original Five Whys research kept landing. When prom
 ## 🧾 Receipts
 
 - **Active sponsor, manager level:** 37.0% of women vs 59.5% of men. *(Toast 2026, "Sponsorship dips exactly where women need it most")*
+- **The Performance Tax's access deficit:** 50% of BIPOC women in Canadian finance get less support or sponsorship from senior leaders than their peers — 59% among senior leaders — as one of four dimensions of a tax that compounds with seniority. *(VersaFi, Dismantling the Performance Tax, Sept 2026; n = 101 survey + 21 interviews; Canadian finance, not tech)*
+- **Attribution is sponsorship:** in venture capital, whether the person who sourced a deal gets the credit varies by firm — sponsors publicly crediting junior women creates a career flywheel, and sponsorship, external networks and curiosity decide who rises. *(All Raise CEO [[paige-hendrix-buckner|Paige Hendrix Buckner]], Dealroom, Dec 4, 2026)*
 - **Active sponsor, senior level:** 32.5% of women vs 50.8% of men. *(same source)*
 - **A senior leader advocating for them:** 35.4% of women vs 51% of men. *(Toast 2026, "Advocacy Gap")*
 - **A sponsor changes everything:** women with a sponsor are 2x as confident they'll advance (41.0% vs 19.7% without one). *(Toast 2026, "A sponsor changes everything that matters")*
@@ -46,6 +48,8 @@ Okay so, this is where Zoe's original Five Whys research kept landing. When prom
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-09 | VersaFi, Dismantling the Performance Tax (Sept 2026; catch-up; n = 101 survey + 21 interviews, Canadian finance): 50% of BIPOC women get less support or sponsorship from senior leaders than their peers (59% among senior leaders) — the Access Deficit, one of four dimensions of a tax that compounds with seniority; the fix it names is sponsorship tied to the sponsor's own evaluation, the same bridge Pinto names; caveat: small sample, finance not tech | ⬆️ | VersaFi, Sept 2026 |
+| 2026-12-09 | All Raise (Dealroom, Dec 4, 2026): attribution depends on sponsors — whether the person who sourced a deal gets the credit varies by firm, and sponsors publicly crediting junior women creates a career flywheel; [[paige-hendrix-buckner\|Paige Hendrix Buckner]] argues sponsorship, external networks and curiosity decide who rises; seated at the Tea Party as brewing, advocate | ⬆️ | Dealroom, Dec 4, 2026 |
 | 2026-12-08 | Whitten, Boswell & Oldroyd, HBR 2026 (60-year survey series; 193 US senior executives; surfaced Dec 8 via ASE): in 2006, 35% of both men and women agreed women executives are judged more critically; in 2026 men still answer 35%, women 90%; 83% of women say they must be more exceptional than men (68% in 2006) vs 28% of men; only 37% of women believe promotion criteria are applied equally (vs 70% of men) and 40% believe their company is a meritocracy (vs 76% of men) — the "prove-it-again" bias intensified; "underground bias"; women just as willing as men to take stretch and international assignments — HBR primary paywalled, numbers consistent across four secondaries | ⬆️ | Fast Company, July 17, 2026 (HBR study; surfaced Dec 8 via ASE) |
 | 2026-12-08 | Benson, Li & Shue (AER 2026; via the Women in Finance Charter Blueprint, WIBF Dec 6): 29,809 management-track employees at a large retail chain — women higher performance ratings, lower potential ratings; potential-rating differences account for about half the promotion gap; women went on to outperform men on average, including near the promotion threshold — the mechanism behind prove-it-again, and the assignments before the decision are the sponsorship story in another outfit; one retail employer | ⬆️ | WIBF, Dec 6, 2026 |
 | 2026-12-08 | Pinto (RMCI, 27(2), May 2026; catch-up): the mentorship-sponsorship divide in Israeli high-tech — 19 interviews, 219 surveyed; "Mentored to Death"; sponsorship deficit via "Drinks and Deals" informal networks; bridging strategies are accountable sponsorship and peer advocacy networks; Lack of Mentoring M = 3.62 vs Lack of Sponsorship M = 3.09; only 31.5% top-box recommended for advancement, 48.9% sponsored for promotion, 67.9% had to learn to lead on their own — the conversion failure, measured; [[zeala-pinto\|Zeala Pinto]] seated at the Tea Party as brewing, researcher | ⬆️ | Review of International Comparative Management, May 2026 |
@@ -87,6 +91,7 @@ A mentor tells you how to get to the room. A sponsor says your name once you're 
 - Is sponsorship trainable the way Toast claims? [[lara-hogan|Lara Hogan]]'s action list is the most concrete answer so far.
 - Ingest candidate: the full Ibarra / Carter / Silva HBR article, and Catalyst's underlying data.
 - Dec 8: the conversion failure is now measured — Pinto's women were mentored to death and sponsored almost never, and the programmes that publish a shape (Schindler, Cognizant) still don't publish promotion outcomes against a comparator. Open: does anyone run the comparison that would prove the accountable-sponsorship bridge works — and does the potential-rating mechanism (Benson, Li & Shue: about half the promotion gap, one retail employer) show up in tech?
+- Dec 9: Hendrix Buckner adds attribution — who gets credit for the deal decides who rises in VC, which is sponsorship with a different name. Does the attribution gap show up in tech promotion data, and does anyone measure it?
 
 ## 🔗 Connected tea
 

@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-01
+updated: 2026-12-09
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -48,6 +48,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-09 | WEF Global Gender Gap Report 2026 (Sept 16; catch-up enrichment via groupofnations, Nov 26): the founder AI-skills gap widened — 4.7% of male founders vs 2.3% of female founders listed AI skills in 2019, 14.7% vs 8.7% in 2026; women 21.8% in computer vision/robotics firms, 22.7% in AI hardware, 35.2% in foundation model firms; women's share of workers listing AI engineering skills rose 28.9% (2019) → 31.0% (2025); secondary-reported, WEF primary not opened, figures exclude China | ⬆️ | WEF, Sept 16, 2026 (via groupofnations, Nov 26) |
 | 2026-12-06 | UK GCSE vs A-level computing (Computer Weekly, Aug 2026; catch-up): girls choosing GCSE computing fell to 19,392 in 2026, down 1,316 — the fall accelerating from 312 the year before, and the second consecutive drop — with 46,312 more boys than girls taking the subject, while overall candidates fell 7.1%; the girls who do take it outperform the boys (36% at 7/A vs 28%; 76% at 4/C vs 68.9%); meanwhile A-level girls rose for the seventh year running to 3,782 (+2.8%, from 1,797 in 2020) and outperform boys at every grade (A* 7.8% vs 6%) — the funnel squeezes at 16, the first gate, even as the survivors are the strongest students in the room; note: the Nov 8 run passed on the BCS UCAS/A-level data — this filing is the GCSE gate, distinct and earlier | ⬇️ | Computer Weekly, Aug 20 and Aug 13, 2026 |
 | 2026-12-02 | Senate FY2027 Commerce, Justice, Science bill (AGU, Dec 2, 2026): funds NSF at $8,830m — essentially FY2026 levels (+0.9%) — against the House's 20% cut to $7,000m, and fully funds Education & Human Resources as a standalone account at $938.25m, rejecting the administration's consolidation proposal; reaffirms support for Broadening Participation in STEM programmes, directs at least 2,000 new Graduate Research Fellowships in FY27 and requires at least 12 months' public notice before eligibility or solicitation changes — nothing final until the chambers reconcile, but the first legislative counter-move in the removal story: the money for the programmes the DOJ opinion would strip of sex-based criteria is held | ⬆️ | AGU, Dec 2, 2026 |
 | 2026-12-01 | TechFirst applicant profile (Business News Wales, Dec 1, 2026): almost nine in ten applicants interested in AI, more than two-thirds in cyber security; more than three-quarters aged 25–44; almost three in ten career returners, one in five already in a tech role; women 21% of the UK tech workforce in 2024, 20% in AI, 16% in cyber — the demand is skilled and AI-facing, not just numerous; the conversion test (300 paid roles by March 2027) stands | 🔄 | Business News Wales, Dec 1, 2026 |
