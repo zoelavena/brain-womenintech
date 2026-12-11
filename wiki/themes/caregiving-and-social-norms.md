@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-08
+updated: 2026-12-10
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -32,12 +32,15 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 - **The unpaid-work gap didn't narrow (India):** women in India do roughly three and a half to four hours more unpaid work per day than men, and the gap did not narrow between 2019 and 2024 — even as the female workforce doubled from 104 million (2017–18) to 201 million (2025). In tech, the same squeeze shows up at the office door: 61% of Indian women in tech say caregiving makes in-person attendance hard (vs 46% US, 39% UK). *(ICRIER, "The Participation Paradox: Women's Work and Time-Use in India", Oct 2026, via Draupadi on the Dais, Dec 2, 2026; Ensono Speak Up 2026 via HRKatha)*
 - **Flexibility can outweigh pay (Canada):** in focus groups with women across sectors, participants said flexibility helped them manage competing demands and could outweigh pay when deciding whether to stay with an employer or take on a bigger role; without sufficient flexibility, organisations risk losing experienced employees or reducing leadership ambitions among those who remain. *(The Prosperity Project, "From Workplace Policy to Leadership Pipeline", Fall 2026)*
 
+- **The care infrastructure shrinks with the exit (US):** the childcare services sector lost 1,300 jobs in November 2026, and its net job gain since February 2020 is just 32,600 — in a sector where over nine in ten workers are women — while 259,000 women have left the labour force since January. *(NWLC, November jobs analysis, Dec 4, 2026; BLS data)*
+
 ## 📈 How the evidence is moving
 
 > Newest first. The learning bot adds a line whenever new evidence supports, challenges, or updates this theme. Old receipts are never deleted, just superseded.
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | NWLC November jobs analysis (Dec 4, 2026; BLS data; catch-up): 259,000 women left the labour force since January (19,000 in November) vs 236,000 more men; the childcare sector lost 1,300 jobs in November, net gain just 32,600 since Feb 2020 in a sector over 90% women — the care infrastructure shrinks alongside the exit it is meant to prevent | ⬆️ | NWLC, Dec 4, 2026 |
 | 2026-12-08 | The Prosperity Project, "From Workplace Policy to Leadership Pipeline" (Fall 2026): flexibility remains a retention lever — for some women it could outweigh pay when deciding whether to stay or take a bigger role — and the pipeline to senior management is already shrinking (54.5% → 44.2%, 2022→2026); when visibility and access to leaders depend on physical presence, the women carrying competing demands get fewer chances to demonstrate potential | ⬆️ | The Prosperity Project, Fall 2026 |
 | 2026-12-07 | Ensono Speak Up 2026, the India cut (Draupadi on the Dais, Dec 2, 2026, reporting HRKatha's breakdown): 61% of Indian respondents say caregiving makes in-person attendance hard (vs 46% US, 39% UK — filed Nov 12), and the same piece adds the load underneath: ICRIER's October 2026 study finds women in India do roughly three and a half to four hours more unpaid work per day than men, a gap that did not narrow between 2019 and 2024, even as the female workforce doubled from 104 million (2017–18) to 201 million (2025) — the most ambitious cohort (90% aspire to executive roles) carries the heaviest care load into the office; secondary-reported, Indian sample size unpublished | ⬆️ | Ensono, Speak Up 2026, via HRKatha / Draupadi on the Dais, Dec 2, 2026; ICRIER, Oct 2026 |
 | 2026-12-04 | GEM 2025/2026 Women's Entrepreneurship Report (Oct 8, 2026; 150,799 adults, 48 economies): women 55% more likely than men to cite family/personal circumstances for business exit (20% vs 13%); only 6.7% of women vs 9.2% of men made recent business investment, and ~70% of informal investment went to men — care is one of the two hurdles behind the scale-stage drop (high-potential rate 6.0% → 0.1%) | ⬆️ | GEM, Oct 8, 2026 |

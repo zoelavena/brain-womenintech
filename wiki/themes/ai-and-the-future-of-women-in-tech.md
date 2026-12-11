@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🤖 AI and the future of women in tech
@@ -72,6 +72,7 @@ Girl, every new wave of tech is a fresh chance to get it right, and the early re
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | OECD, *The Employment Impact of AI* (Dec 1, 2026; via HRM Asia, Dec 2): AI a major factor in cuts at ~1% of AI-adopting employers — 11% of AI users cut headcount vs 12% of non-adopters — but where AI played a part, 47% say early-career staff hit harder (9% advanced-career), mostly via hiring freezes (38%); 16% of workers extremely or very worried about losing their job to AI within a year; no gender split in the brief — the counterweight to the displacement-rate framing: the cuts are rare, the freeze is the mechanism | ⬆️ | OECD, Dec 1, 2026 (via HRM Asia, Dec 2) |
 | 2026-12-09 | 25xTalent Future of Work (292 leaders, 224 companies; market analysis across 492 companies; Dec 9, 2026): jobs held by women face a 33% to 81% higher risk of AI-driven displacement; women in tech roles displaced faster than men; only 10% of leaders raised women's displacement (31% raised displacement for society); 1 of 11 hyperscalers reported gender splits in 2026; [[tara-cemlyn-jones\|Tara Cemlyn-Jones]] seated at the Tea Party as brewing, advocate | ⬆️ | 25xTalent, Dec 9, 2026 |
 | 2026-12-09 | WEF Global Gender Gap Report 2026 (Sept 16; catch-up enrichment via groupofnations, Nov 26): the founder AI-skills gap widened — 4.7% of male founders vs 2.3% of female founders listed AI skills in 2019, 14.7% vs 8.7% in 2026; women 21.8% in computer vision/robotics firms, 22.7% in AI hardware, 35.2% in foundation model firms; W20 brief: women-dominated occupations "almost twice as likely" to be exposed to generative AI, women more exposed than men in 88% of countries; secondary-reported, WEF primary not opened, figures exclude China | ⬆️ | WEF, Sept 16, 2026 (via groupofnations, Nov 26) |
 | 2026-12-08 | Russell Reynolds Associates, H1 2026 Global Leadership Monitor (n = 1,172 leaders; published July 22, updated Nov 30): the AI adoption gender gap isn't playing out at leadership level — women leaders are on par or ahead: 95% of women vs 91% of men agree a strong understanding of AI will be required for the future workforce; women leaders slightly more likely to report their function has fully adopted GenAI day-to-day (40% vs 33% of men); women board directors (H2 2025 monitor, n = 201) more likely to report a clearly defined AI policy (47% vs 31%) and an onboarded AI compliance tool (51% vs 40%) — but in 2025 media coverage of ~750 CEOs, men were twice as likely to be described as "innovators" as women; the gap at the top is perception, not adoption | ⬇️ | Russell Reynolds Associates, July 22, 2026 (updated Nov 30) |

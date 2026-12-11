@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -78,12 +78,15 @@ Even with the same experience, women are less likely to be picked. And it's gett
 - **Sixty years of asking, and the gap widened (US senior executives):** in 2006, 35% of both men and women agreed women executives are judged more critically than men; in 2026 men still answer 35% while women answer 90%. 83% of women say they must be more exceptional than men to succeed (68% in 2006) vs 28% of men (32% in 2006). Only 37% of women believe promotion criteria are applied equally (vs 70% of men), and only 40% believe their company is a meritocracy (vs 76% of men). The researchers call the pattern "underground bias" and say the "prove-it-again" bias has intensified. *(Whitten, Boswell & Oldroyd, Harvard Business Review, 2026; 193 US senior executives; via Fast Company, July 17, 2026 — HBR primary paywalled, numbers consistent across four secondaries)*
 - **The potential rating is the promotion gap (one retail employer):** among 29,809 management-track employees, women received higher performance ratings and lower ratings for potential — and differences in potential ratings accounted for about half of the promotion gap observed. Women went on to outperform male colleagues on average, including among employees close to the promotion threshold. *(Benson, Li & Shue, American Economic Review, 2026; via the Women in Finance Charter Blueprint and WIBF, Dec 6, 2026)*
 
+- **The yardstick goes (US):** the EEOC's Dec 8, 2026 vote also rescinded the Uniform Guidelines' selection standards — including the four-fifths rule, the validation requirements for tests and selection procedures, and guidance on alternative procedures — while keeping recordkeeping requirements. The competence-penalty series loses the legal yardstick for adverse impact in hiring. *(EEOC, Dec 8, 2026; via Seyfarth and Littler)*
+
 ## 📈 How the evidence is moving
 
 > Newest first. The learning bot adds a line whenever new evidence supports, challenges, or updates this theme. Old receipts are never deleted, just superseded.
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | EEOC (Dec 8, 2026): the same 2–1 vote that ended EEO-1 reporting also rescinded the Uniform Guidelines' selection standards — including the four-fifths rule, the validation requirements for tests and selection procedures, and guidance on alternative procedures — while keeping recordkeeping requirements; the competence-penalty series loses the legal yardstick for adverse impact in hiring | ⬇️ | EEOC, Dec 8, 2026 (via Seyfarth, Littler) |
 | 2026-12-09 | VersaFi, Dismantling the Performance Tax (Sept 2026; catch-up; n = 101 survey + 21 interviews, Canadian finance): the prove-it-again pattern, named and counted for BIPOC women — 68% held to a different standard in leadership evaluations (82% among senior leaders), 60% face more scrutiny of decisions (74% senior), 48% harsher penalties for mistakes (59% senior), 47% colleagues take credit often or always (58% senior), 53% cite biased performance reviews as a key barrier; the tax compounds with seniority on all four dimensions; 71% aspire to the C-suite vs 58% of women overall; caveat: small sample, finance not tech | ⬆️ | VersaFi, Sept 2026 |
 | 2026-12-08 | Whitten, Boswell & Oldroyd, HBR 2026 (60-year survey series; 193 US senior executives; surfaced Dec 8 via ASE): in 2006, 35% of both men and women agreed women executives are judged more critically; in 2026 men still answer 35%, women 90%; 83% of women say they must be more exceptional than men (68% in 2006) vs 28% of men; only 37% of women believe promotion criteria are applied equally (vs 70% of men) and 40% believe their company is a meritocracy (vs 76% of men) — the "prove-it-again" bias intensified; "underground bias"; women just as willing as men to take stretch and international assignments — HBR primary paywalled, numbers consistent across four secondaries | ⬆️ | Fast Company, July 17, 2026 (HBR study; surfaced Dec 8 via ASE) |
 | 2026-12-08 | Benson, Li & Shue (AER 2026; via the Women in Finance Charter Blueprint, WIBF Dec 6): 29,809 management-track employees at a large retail chain — women higher performance ratings, lower potential ratings; potential-rating differences account for about half the promotion gap; women went on to outperform men on average, including near the promotion threshold — the mechanism behind prove-it-again, and the assignments before the decision are the sponsorship story in another outfit; one retail employer | ⬆️ | WIBF, Dec 6, 2026 |

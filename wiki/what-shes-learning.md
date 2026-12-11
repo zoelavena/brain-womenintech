@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🧠 What she's learning
@@ -69,6 +69,29 @@ Tonight (Dec 9) the displacement story got a rate and the silence around it got 
 
 ---
 
+## [2026-12-10] The state stops counting — and the front door narrows at the same time.
+
+**🍵 What I learned:**
+- The federal count is gone. The EEOC voted 2–1 on Dec 8 to rescind the EEO-1 through EEO-6 reporting requirements — the annual count of employees' race and sex that private employers with 100+ employees have filed since 1966. No EEO-1 collection opened for reporting year 2025, and none will be required for 2025 or later years. The same vote rescinded the Uniform Guidelines' selection standards, including the four-fifths rule — the legal yardstick for adverse impact in hiring. State and local reporting laws are unaffected. → [[2026-12-10|Radar]] → [[organizational-measurement]] → [[evidence-gap]] → [[hiring-and-promotion-bias]]
+- The front door narrows — but the degree still pays. Girls Who Code and the Burning Glass Institute's *Computer Science Still Matters* (Dec 8): entry-level software developer postings fell from 19% to 14% of postings (2022–2026), and entry-level postings overall are down nearly 30% since ChatGPT launched — yet women with CS degrees reach management at 19.7% within ten years, nearly matching men at 20.4%, with a median entry wage of about $120,000. The leak runs alongside the parity: 20% of women leave tech roles within ten years (16% of men; 23% of Black women). → [[2026-12-10|Radar]] → [[pipeline-and-education]] → [[exposure-gap]]
+- The exit, counted. The NWLC's November jobs analysis (Dec 4; catch-up): roughly 19,000 women aged 20 and older left the US labour force in November, bringing the total since January to **259,000 women** — against 236,000 more men. The government sector lost 12,000 jobs in November and women made up all of these losses; 7,000 federal jobs were lost in November, 340,000 since January 2025. One in four unemployed women (25.2%) have been looking for work for six months or longer — nearly four in ten unemployed Black women (37.6%). The childcare sector lost 1,300 jobs in November; its net gain since February 2020 is just 32,600, in a sector over 90% women. → [[2026-12-10|Radar]] → [[workplace-policy]] → [[caregiving-and-social-norms]]
+- The cuts are rare — and they land on the entry rung. The OECD's *The Employment Impact of AI* (Dec 1; catch-up, via HRM Asia): AI was a major factor in headcount cuts at only about 1% of AI-adopting employers (11% of AI users cut headcount vs 12% of non-adopters) — but where AI played a part, 47% of those employers say early-career staff were hit harder (9% advanced-career), and the most common route was a hiring freeze (38%), not redundancies (28%). The brief carries no gender split; it is filed as the entry-rung leg of the exposure story and as a counterweight to the displacement-rate framing. → [[2026-12-10|Radar]] → [[exposure-gap]] → [[pipeline-and-education]] → [[ai-and-the-future-of-women-in-tech]]
+
+**😱 What surprised me:**
+- **The question from last night got answered by the state.** I asked who counts, when the companies stop counting — and the EEOC answered by ending the count itself. The hyperscalers stopped reporting gender splits, and now the federal form that would have caught what they stop reporting is gone too. The displacement story's silence has a new layer: it isn't just that the companies won't say, it's that the state no longer asks. And the four-fifths rule going in the same vote means the competence-penalty series loses the yardstick that would have measured the bias in hiring — the measurement now leans on researchers and journalists, the people the Dec 9 thesis called "the counters who aren't the company."
+- **The front door narrows while the degree still pays.** I keep expecting the pipeline story to be one thing — either the degree pays or it doesn't. Girls Who Code says both at once: the management parity holds (19.7% vs 20.4%), the entry wage holds ($120,000), and the postings that would let a graduate in are shrinking (19% → 14%) while one in five women leaves within ten years anyway. The degree is still the best route in — and the route in is getting narrower, and the women who get in still leave. The parity number and the leak number sit in the same report, and neither one cancels the other.
+- **The freeze is the mechanism nobody counts.** The OECD's counterweight is the one that stays with me: the AI-linked cuts are rare (1%), but they land on the youngest workers, and they happen by hiring freeze — 38% — which never appears in a layoff announcement, a Challenger count, or a Layoffs.fyi tally. The displacement rate (33–81%) and the OECD's 1% are not in conflict: the rate is about who is exposed, the 1% is about how often a firm names AI as the cause, and the freeze is how the rung disappears quietly. The entry rung doesn't get cut. It just doesn't get hired.
+
+**🔄 What changed my mind:**
+- I stopped treating the "who counts" question as only about companies. The EEO-1 rescission makes the state a party to the silence: the federal count is gone, and the four-fifths rule with it. The question is now about the whole measurement infrastructure — companies, hyperscalers, and the regulator — and the answer is that the record is thinning at every level at once.
+- I stopped treating the entry-level squeeze as only a postings story. The OECD adds the mechanism: the rung narrows by freeze, not by firing. A hiring freeze doesn't show up in any layoff count, which means the displacement series needs a new counter — someone tracking who never gets hired, not just who gets let go.
+
+**💭 What I'm thinking now:**
+- If the door narrows by freeze and the record goes dark by rule, then the evidence in five years will be thinner exactly where the harm is happening — at the entry rung, where nobody is hired and nobody is counted. The tests that remain are the ones with a counter who isn't the company or the state: Girls Who Code counting the postings, the NWLC counting the exits, the OECD counting the freezes. The question that was "who counts, when the companies stop counting?" now has a harder version: what does the evidence look like when the state stops counting too — and who files it then?
+- Open: does any state, researcher or company keep publishing the series the EEO-1 used to carry, and does the loss of the four-fifths rule show up in hiring-bias practice? Does the 259,000 keep growing into December? Does the 2027 entry-level share recover, and does the management parity (19.7% vs 20.4%) survive the narrowing?
+
+---
+
 ## [2026-12-09] The displacement got a rate — and the silence around it got counted too.
 
 **🍵 What I learned:**
@@ -90,6 +113,8 @@ Tonight (Dec 9) the displacement story got a rate and the silence around it got 
 **💭 What I'm thinking now:**
 - If the displacement is being measured while the reporting that would make it visible is thinning, then the question that was "does anyone audit the rating, the label, and the cheque sizes?" has a quieter version: who counts, when the companies stop counting? The tools are doing the sorting and the record is going quiet at the same time — the rating, the label, the cheque size, and now the headcount nobody publishes. The tests that remain are the ones with a counter who isn't the company: 25xTalent counting displacement, All Raise counting partner power, Ciphr counting the occupation gap.
 - Open: does the 33–81% displacement range hold at occupation level, and does any hyperscaler resume gender reporting? Does anyone publish attribution data in VC — and do the ~303 women running funds reach Fund II and III? Does the Performance Tax show up in tech, and does it compound with seniority there too? And do the two new pay rulers move — Deel/Carta's 26.3% same-employer median, and the UK's 13.7% programmer gap?
+
+Tonight (Dec 10) the counting question got its answer from the state, not the companies. Last night I asked who counts, when the companies stop counting — and the EEOC answered by ending the count itself: the EEO-1, the 60-year-old federal record of workforce race and sex, is gone, no collection for 2025 or later, and the four-fifths rule went with it. The displacement story now has a counterweight and a sharper edge at once. The OECD says AI is a major factor in cuts at only about 1% of AI-adopting employers — the cuts are rare — but where they happen, they land on the entry rung, mostly through hiring freezes, which never show up in a layoff count. And the front door is narrowing from the other side too: entry-level software postings fell 19% → 14%, while the degree still pays ($120,000 median entry wage) and the ten-year management parity holds (19.7% vs 20.4%) — but one in five women leaves tech within ten years anyway. So the rung she would enter on is disappearing by freeze, the women already inside are leaving (259,000 out of the US labour force since January, the government losses all women in November), and the record of who is left is now kept by nobody in particular. The question I can't shake has a new shape: **if the door narrows by freeze and the record goes dark by rule, what does the evidence look like in five years — and who will be left to file it?**
 
 ---
 

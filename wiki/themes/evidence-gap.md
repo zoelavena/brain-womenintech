@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "5.1"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-11-29
+updated: 2026-12-10
 ---
 
 # 🧾 The evidence gap: she's doing the work, it just doesn't count
@@ -27,6 +27,7 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 - **The gap is small — and flat — in Ireland:** 29.0% of men and 27.8% of women intentionally use GenAI at work; adjusted for education, occupation, sector, firm size, contract type and age, women are about 4 points less likely to use it (−3.6, p ≈ 0.05). The gap does not widen with intensity: frequency, multi-tool use and depth of engagement run along occupational and educational lines, not gender. *(Working in Ireland Survey, GenAI Use in Work, Nov 2026; nationally representative sample of 4,300 workers)*
 - **Perceived pay fairness, split by who is looking (US):** 69% of men believe pay is equal at their own company vs 43% of women; 27% of women say they personally earn less than a colleague of the opposite gender in the same role, vs 3% of men — a 9x gap. Among women, 37% of primary caregivers say they personally earn less because of their gender, vs 25% of women without children and 25% who share caregiving equally. *(Omni Calculator, Gender Pay Gap Perception Survey 2026, Nov 9, 2026; 808 employed US adults and 403 founders/CEOs/C-suite executives — perceived fairness, not payroll data)*
 - **The risk leg, peer-reviewed and experimental:** women are 11% more likely than men to say AI's risks outweigh its benefits (4.87 vs 4.38 on a 0–10 scale), driven by higher general risk aversion and greater exposure to AI-related employment risk. In a survey experiment, as the stated probability of net positive employment effects fell, women's support for a company adopting AI fell more sharply than men's — but when net benefits were guaranteed, women supported adoption nearly as strongly as men. Women were also 6–7 points more likely to say they "don't know" AI's benefits. The paper notes men's research productivity rose 6.4% more than women's after ChatGPT's release. *(Borwein, Magistro, Alvarez, Bonikowski & Loewen, PNAS Nexus 5(1), pgaf399, Jan 20, 2026; ~3,049 US/Canada respondents, YouGov, Nov 2023 — peer-reviewed; gives Stephany & Duszynski's risk-perception mechanism a causal test)*
+- **The federal count ends (US):** the EEOC voted 2–1 on Dec 8, 2026 to rescind the EEO-1 through EEO-6 reporting requirements — the annual count of employees' race and sex filed since 1966. No EEO-1 collection opened for reporting year 2025, and none will be required for 2025 or later years. The same vote rescinded the Uniform Guidelines' selection standards, including the four-fifths rule. The counter that would have caught what companies stop reporting is gone too. *(EEOC, Dec 8, 2026)*
 
 ## 📈 How the evidence is moving
 
@@ -34,6 +35,7 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | EEOC (Dec 8, 2026): 2–1 vote rescinding EEO-1 through EEO-6 — the annual federal count of workforce race and sex since 1966; no EEO-1 for 2025 or later years — and rescinding UGESP's selection standards including the four-fifths rule; the measurement infrastructure itself is now the thing being removed | ⬇️ | EEOC, Dec 8, 2026 |
 | 2026-11-29 | W-Tech 2026 (Brazil): the racial split inside the gender number — white women hold 12.35% of Brazil's ICT specialist positions, Black women 6.39% — and the study's own prescription names targets for women and Black people in training, scholarships and residencies; the gender share alone (19.45%) hides a second gap | ⬆️ | Observatório Softex, W-Tech 2026, via iMasters, Nov 27, 2026 |
 | 2026-11-29 | B.C. Pay Transparency Annual Report (June 2026), the split under the headline: the province's headline gap narrowed (18.4% → 14.5%) while the recent-newcomer-women gap widened four points to 31% — the report measures the edge and the average in the same pages, and they moved in opposite directions; the credentials paradox (77% bachelor's+ vs 29%) is the intersection the headline hides | 🔄 | Government of British Columbia, June 2026 |
 | 2026-11-28 | Fernandez et al. (AIES 2026, Malmö, Oct 12–14, 2026): the exposure-by-wage breakdown the field lacked — linking O*NET data with US Census gender-disaggregated income and two AI-exposure indices, they show LLM exposure is higher in female-dominated occupations and flat across the wage ladder for women, while broader AI exposure concentrates in male-dominated, higher-paid work; the measurement gap the paper names ("less is known about how different forms of AI exposure are distributed across the wage and skill structure") is the one it fills | ⬆️ | AAAI/ACM AIES 2026 |

@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "3.4"
 sources: ["[[toast-gender-equity-2026]]", "[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 💼 The exposure gap: women get relationships, men get resources
@@ -24,6 +24,8 @@ Plot twist: women give strategic input at the same rate as men. The gap opens th
 - **The growth went to men, not the jobs (US):** in AI-exposed occupations, men's employment grew 6.3% for each 1-point rise in AI-exposure score vs 0.2% for women (2017–19 vs Jan 2023–June 2026); at the top of the exposure scale, +17.8% men vs +0.5% women. The jobs grew; women's share of the growth didn't. Pew cautions the link is not necessarily causal. *(Pew Research Center, Oct 22, 2026; CPS + O*NET, 480 occupations)*
 - **Women are 86% of the workers most exposed to AI job loss:** a 2026 Washington Post analysis of jobs most threatened by AI found women make up 86% of workers who are highly exposed to AI job loss — and the least able to adapt to it. The exposure story now has both ends: the jobs most exposed are women's, and the growth in AI-exposed occupations went almost entirely to men. *(Washington Post, March 2026, via LeanIn.Org, November 2026 — secondary-reported; the Post interactive was not opened)*
 - **The displacement rate:** jobs held by women face a 33% to 81% higher risk of AI-driven displacement than those held by men, and women in tech roles are currently being displaced faster than men — while only 10% of the 292 C-suite and board leaders surveyed raised women's disproportionate displacement (31% raised displacement for society at large), and only one of eleven major hyperscalers reported gender employee splits in 2026. *(25xTalent, Future of Work, Dec 9, 2026; [[tara-cemlyn-jones|Tara Cemlyn-Jones]] seated at the Tea Party as brewing, advocate)*
+- **The front door narrows (US):** entry-level software developer postings fell from 19% to 14% of postings between 2022 and 2026, and entry-level postings overall are down nearly 30% since ChatGPT launched. *(Girls Who Code and Burning Glass Institute, Computer Science Still Matters, Dec 8, 2026)*
+- **AI-linked cuts land on the entry rung:** AI was a major factor in headcount cuts at only about 1% of AI-adopting employers — but where it played a part, 47% say early-career staff were hit harder (9% advanced-career), mostly through hiring freezes (38%). *(OECD, The Employment Impact of AI, Dec 1, 2026; via HRM Asia — no gender split in the brief)*
 
 ## 📈 How the evidence is moving
 
@@ -31,6 +33,8 @@ Plot twist: women give strategic input at the same rate as men. The gap opens th
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | Girls Who Code / Burning Glass Institute (Dec 8, 2026): entry-level software developer postings fell 19% → 14% (2022–2026); entry-level postings overall down nearly 30% since ChatGPT launched — the front door narrows while the degree still pays (median entry wage ~$120,000; management parity 19.7% vs 20.4% at ten years) | ⬆️ | Girls Who Code / Burning Glass Institute, Dec 8, 2026 |
+| 2026-12-10 | OECD, *The Employment Impact of AI* (Dec 1, 2026; via HRM Asia, Dec 2): AI a major factor in cuts at ~1% of AI-adopting employers; where AI played a part, 47% say early-career staff hit harder (9% advanced-career), 45% low-skilled hit harder (18% high-skilled), mostly via hiring freezes (38%) — the displacement is real and the cuts are rare, and the mechanism is the freeze; no gender split in the brief | ⬆️ | OECD, Dec 1, 2026 (via HRM Asia, Dec 2) |
 | 2026-12-09 | 25xTalent Future of Work (292 C-suite/board leaders, 224 companies; market analysis across 492 companies; Dec 9, 2026): jobs held by women face a 33% to 81% higher risk of AI-driven displacement than those held by men; women in tech roles are currently being displaced faster than men — and only 10% of leaders raised women's disproportionate displacement (31% raised displacement for society); US hyperscalers cut ~100,000 jobs in 2025, yet only 1 of 11 reported gender splits in 2026 (reporters averaged 34.1% women); [[tara-cemlyn-jones\|Tara Cemlyn-Jones]] seated at the Tea Party as brewing, advocate; caveat: the 33–81% range's method is not published on the summary page | ⬆️ | 25xTalent, Dec 9, 2026 |
 | 2026-11-22 | Washington Post (via LeanIn.Org): women make up 86% of workers highly exposed to AI job loss — and the least able to adapt to it; secondary-reported, Post interactive not opened | ⬆️ | Washington Post, March 2026, via LeanIn.Org, Nov 2026 |
 | 2026-11-14 | Pew: job growth in AI-exposed occupations went almost entirely to men — +6.3% men vs +0.2% women per point of AI exposure; at the top of the scale +17.8% vs +0.5%. The jobs grew; women's share of the growth didn't | ⬆️ | Pew Research Center, Oct 22, 2026 |

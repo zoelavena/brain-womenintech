@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -45,6 +45,7 @@ More people are *unsure* whether they can advance where they are than people who
 - **The power test, not the seat test:** women doubled their share of partner-plus roles at US VC firms, 9% → 18.8% since 2018 — but All Raise CEO [[paige-hendrix-buckner|Paige Hendrix Buckner]] says a title is not power: the next measure is influence (leading the best deals, board seats, check-writing authority, carry, attribution), and attribution depends on sponsors. Firms with more than 30% female partners are 4.7 times more likely to invest in a female founder, while only 1.1% of venture capital went to women founders. *(Dealroom, Dec 4, 2026, reporting the TechCrunch Build Mode interview; Hendrix Buckner seated at the Tea Party as brewing, advocate)*
 - **The same-employer pay gap, counted globally:** women at the same employer earned roughly 26.3% less than men at the median (27.5% last year), and men's median bonus was $12.2k vs $6.8k for women. *(Deel and Carta, 2026 Global Compensation Report, via Onrec, Dec 9, 2026 — secondary-reported; the report is a gated download and was not opened)*
 - **The UK occupation ruler:** the UK full-time gender pay gap is 6.8%, but programmers and software development professionals sit at 13.7% and IT managers at 9.7%; women earn less than men in 80% of occupations, and 78% of large organisations still pay women less than men on average, nearly a decade after mandatory reporting began. *(Ciphr analysis of ONS data, via HRreview, Dec 3, 2026, updated Dec 9 — secondary-reported; the underlying ONS tables were not opened)*
+- **The federal count ends (US):** the EEOC voted 2–1 on Dec 8, 2026 to rescind the EEO-1 through EEO-6 workforce demographic reporting requirements — the annual count of employees' race and sex that private employers with 100+ employees have filed since 1966. No EEO-1 collection opened for reporting year 2025, and none will be required for 2025 or later years. The Commission projects ~$278 million in annual cost savings and says the rule does not alter substantive protections under federal employment-discrimination law. State and local reporting laws run independently and are unaffected. *(EEOC, Dec 8, 2026)*
 
 ## 📈 How the evidence is moving
 
@@ -52,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-10 | EEOC (Dec 8, 2026): 2–1 vote rescinding the EEO-1 through EEO-6 workforce demographic reporting requirements — the annual count of employees' race and sex filed since 1966; no EEO-1 for reporting year 2025 or later; the same vote rescinded UGESP's selection standards including the four-fifths rule — the federal counter is gone, and the competence-penalty series loses its legal yardstick | ⬇️ | EEOC, Dec 8, 2026 |
 | 2026-12-09 | All Raise (Dealroom, Dec 4, 2026): women VC partner-plus share 9% → 18.8% since 2018, doubling the 18% goal — but CEO [[paige-hendrix-buckner\|Paige Hendrix Buckner]] says a title is not power; the next measure is influence (best deals, board seats, check-writing authority, carry, attribution), and attribution depends on sponsors; firms with >30% female partners 4.7x more likely to invest in a female founder, while only 1.1% of VC went to women founders; ~303 women running their own funds; Hendrix Buckner seated at the Tea Party as brewing, advocate | ⬆️ | Dealroom, Dec 4, 2026 |
 | 2026-12-09 | Deel and Carta 2026 Global Compensation Report (via Onrec, Dec 9): women at the same employer earned roughly 26.3% less than men at the median (27.5% last year); men's median bonus $12.2k vs $6.8k for women; UK AI engineers $160.7k vs $123.5k for software engineers — secondary-reported, gated primary not opened | ⬆️ | Deel and Carta, Dec 2026 (via Onrec) |
 | 2026-12-09 | Ciphr analysis of ONS data (HRreview, Dec 3, updated Dec 9): UK full-time gender pay gap 6.8% (£1.46/hr), but programmers and software development professionals 13.7%, IT managers 9.7%; women earn less than men in 80% of occupations and in 74% of occupations where they are the majority; 78% of large organisations still pay women less than men on average; mandatory Equality Action Plans intended for 2027 — secondary-reported, ONS tables not opened | ⬆️ | HRreview / Ciphr, Dec 3, 2026 |
