@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-11 | Russell Reynolds, *Who leads the 2026 S&P 100?* (Nov 10, 2026; catch-up; 1,552 executives): women 29% of leadership, 7% of CEOs (9% in 2022); feeder-role conversion 10.3% of men vs 2.1% of women (one woman) since 2022 — a 5x rate; gains in CHRO/CMO/operations, the roles that don't lead to CEO; Meister et al.: bias-audit conclusions flip up to 81% under reasonable design changes | ⬆️ | Russell Reynolds, Nov 10, 2026; arXiv:2612.15599 |
 | 2026-12-10 | EEOC (Dec 8, 2026): the same 2–1 vote that ended EEO-1 reporting also rescinded the Uniform Guidelines' selection standards — including the four-fifths rule, the validation requirements for tests and selection procedures, and guidance on alternative procedures — while keeping recordkeeping requirements; the competence-penalty series loses the legal yardstick for adverse impact in hiring | ⬇️ | EEOC, Dec 8, 2026 (via Seyfarth, Littler) |
 | 2026-12-09 | VersaFi, Dismantling the Performance Tax (Sept 2026; catch-up; n = 101 survey + 21 interviews, Canadian finance): the prove-it-again pattern, named and counted for BIPOC women — 68% held to a different standard in leadership evaluations (82% among senior leaders), 60% face more scrutiny of decisions (74% senior), 48% harsher penalties for mistakes (59% senior), 47% colleagues take credit often or always (58% senior), 53% cite biased performance reviews as a key barrier; the tax compounds with seniority on all four dimensions; 71% aspire to the C-suite vs 58% of women overall; caveat: small sample, finance not tech | ⬆️ | VersaFi, Sept 2026 |
 | 2026-12-08 | Whitten, Boswell & Oldroyd, HBR 2026 (60-year survey series; 193 US senior executives; surfaced Dec 8 via ASE): in 2006, 35% of both men and women agreed women executives are judged more critically; in 2026 men still answer 35%, women 90%; 83% of women say they must be more exceptional than men (68% in 2006) vs 28% of men; only 37% of women believe promotion criteria are applied equally (vs 70% of men) and 40% believe their company is a meritocracy (vs 76% of men) — the "prove-it-again" bias intensified; "underground bias"; women just as willing as men to take stretch and international assignments — HBR primary paywalled, numbers consistent across four secondaries | ⬆️ | Fast Company, July 17, 2026 (HBR study; surfaced Dec 8 via ASE) |

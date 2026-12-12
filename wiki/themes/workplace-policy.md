@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-11 | EU Pay Transparency Directive snapshot (Eversheds Sutherland, Dec 2026): 6 of 27 Member States fully transposed almost six months past the deadline; Spain in force Nov 19, Greece Nov 1, Czech bill approved Dec 9; Netherlands targets July 1, 2027, Germany has no draft, no infringement proceedings yet — Europe builds the count slowly as the US ends its own (effective Feb 9, 2027) | ⬆️ | Eversheds Sutherland, Dec 2026; Federal Register, Dec 11, 2026 |
 | 2026-12-10 | NWLC November jobs analysis (Dec 4, 2026; BLS data; catch-up): 259,000 women left the labour force since January (19,000 in November) vs 236,000 more men; government lost 12,000 jobs in November, all women; 7,000 federal jobs lost in November, 340,000 since January 2025; 25.2% of unemployed women looking 6+ months (37.6% Black women) — the exit is now a counted series, not a vibe | ⬆️ | NWLC, Dec 4, 2026 |
 | 2026-12-08 | The Prosperity Project, "From Workplace Policy to Leadership Pipeline" (Fall 2026; employer survey responses and focus groups with women across sectors, plus the 2026 Annual Report Card on Gender Equity and Leadership): women's representation in roles in the pipeline to senior management fell 54.5% (2022) → 44.2% (2026); 92% of FP500 organisations answering use a hybrid model; the mechanism is visibility — relationships and exposure to leaders matter for advancement, and when those depend on being in the office, employees who spend less time on-site get fewer chances to demonstrate potential; flexibility remains a retention lever, for some women outweighing pay; ILO 2026: among enterprises reporting increased profits from initiatives promoting women in management, 87.4% reported gains of at least 5%; enterprises with a woman board chair 17.5% more likely to report better business outcomes | ⬆️ | The Prosperity Project, Fall 2026 |
 | 2026-12-07 | Ensono Speak Up 2026, the India cut (Draupadi on the Dais, Dec 2, 2026, reporting HRKatha's breakdown): Indian women in tech are the most ambitious in the survey — 90% aspire to an executive role (vs 83% UK, 75% US) — and the most AI-confident — 80% rate their AI skills as advanced or expert (vs 67% US, 64% UK), 87% say their employer actively helps them adapt to AI — and the most squeezed: 58% say their employer wants more office days than a year ago (vs 51% US, 50% UK), and 62% strongly agree being visible in person matters for advancement (vs 48% US, 45% UK); the 61% caregiving figure was filed Nov 12 — secondary-reported, Indian sample size unpublished, full report PDF still not opened | ⬆️ | Ensono, Speak Up 2026, via HRKatha / Draupadi on the Dais, Dec 2, 2026 |

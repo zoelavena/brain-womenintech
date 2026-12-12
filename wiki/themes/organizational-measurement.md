@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-11 | EEOC final rule published in the Federal Register Dec 11, 2026 (91 FR 81958), effective Feb 9, 2027 — EEO-1 through EEO-6 filing ends, no EEO-1 for 2025 or later; the Uniform Guidelines rescission not yet published; Fenwick: women board members slipped at SV 150 (31.9% vs 33.1%) and S&P 100 (33.9% vs 34.8%); EU pay transparency: only 6 of 27 states fully transposed — the US removes the count as Europe builds one in fragments | 🔄 | Federal Register, Dec 11, 2026; Fenwick via Corporate Counsel, Dec 11, 2026; Eversheds Sutherland, Dec 2026 |
 | 2026-12-10 | EEOC (Dec 8, 2026): 2–1 vote rescinding the EEO-1 through EEO-6 workforce demographic reporting requirements — the annual count of employees' race and sex filed since 1966; no EEO-1 for reporting year 2025 or later; the same vote rescinded UGESP's selection standards including the four-fifths rule — the federal counter is gone, and the competence-penalty series loses its legal yardstick | ⬇️ | EEOC, Dec 8, 2026 |
 | 2026-12-09 | All Raise (Dealroom, Dec 4, 2026): women VC partner-plus share 9% → 18.8% since 2018, doubling the 18% goal — but CEO [[paige-hendrix-buckner\|Paige Hendrix Buckner]] says a title is not power; the next measure is influence (best deals, board seats, check-writing authority, carry, attribution), and attribution depends on sponsors; firms with >30% female partners 4.7x more likely to invest in a female founder, while only 1.1% of VC went to women founders; ~303 women running their own funds; Hendrix Buckner seated at the Tea Party as brewing, advocate | ⬆️ | Dealroom, Dec 4, 2026 |
 | 2026-12-09 | Deel and Carta 2026 Global Compensation Report (via Onrec, Dec 9): women at the same employer earned roughly 26.3% less than men at the median (27.5% last year); men's median bonus $12.2k vs $6.8k for women; UK AI engineers $160.7k vs $123.5k for software engineers — secondary-reported, gated primary not opened | ⬆️ | Deel and Carta, Dec 2026 (via Onrec) |

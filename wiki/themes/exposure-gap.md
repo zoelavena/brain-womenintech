@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "3.4"
 sources: ["[[toast-gender-equity-2026]]", "[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 💼 The exposure gap: women get relationships, men get resources
@@ -33,6 +33,7 @@ Plot twist: women give strategic input at the same rate as men. The gap opens th
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-11 | CCN *100 Women. 100 Signals.* (Dec 2, 2026; catch-up): 100 women across 8 provinces and 10 sectors (22 executives, 4 founders, 9 emerging leaders) each attributed with one signal on Canada's digital future, foreword by Deputy Minister Tricia Geddes, contributors invited into an expert network — an institution building the room where her expertise is the agenda | ⬆️ | CCN Intelligence, Dec 2, 2026 |
 | 2026-12-10 | Girls Who Code / Burning Glass Institute (Dec 8, 2026): entry-level software developer postings fell 19% → 14% (2022–2026); entry-level postings overall down nearly 30% since ChatGPT launched — the front door narrows while the degree still pays (median entry wage ~$120,000; management parity 19.7% vs 20.4% at ten years) | ⬆️ | Girls Who Code / Burning Glass Institute, Dec 8, 2026 |
 | 2026-12-10 | OECD, *The Employment Impact of AI* (Dec 1, 2026; via HRM Asia, Dec 2): AI a major factor in cuts at ~1% of AI-adopting employers; where AI played a part, 47% say early-career staff hit harder (9% advanced-career), 45% low-skilled hit harder (18% high-skilled), mostly via hiring freezes (38%) — the displacement is real and the cuts are rare, and the mechanism is the freeze; no gender split in the brief | ⬆️ | OECD, Dec 1, 2026 (via HRM Asia, Dec 2) |
 | 2026-12-09 | 25xTalent Future of Work (292 C-suite/board leaders, 224 companies; market analysis across 492 companies; Dec 9, 2026): jobs held by women face a 33% to 81% higher risk of AI-driven displacement than those held by men; women in tech roles are currently being displaced faster than men — and only 10% of leaders raised women's disproportionate displacement (31% raised displacement for society); US hyperscalers cut ~100,000 jobs in 2025, yet only 1 of 11 reported gender splits in 2026 (reporters averaged 34.1% women); [[tara-cemlyn-jones\|Tara Cemlyn-Jones]] seated at the Tea Party as brewing, advocate; caveat: the 33–81% range's method is not published on the summary page | ⬆️ | 25xTalent, Dec 9, 2026 |

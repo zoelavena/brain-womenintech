@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "4.5"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # 📣 The sponsorship gap: no one is advocating for her in the room
@@ -48,6 +48,7 @@ Okay so, this is where Zoe's original Five Whys research kept landing. When prom
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-11 | Russell Reynolds (Nov 10, 2026; catch-up): the feeder converts 5 to 1 — 10.3% of men in CEO feeder roles became CEOs by 2026 vs 2.1% of women; [[samantha-wong\|Samantha Wong]] (Blackbird, announced Nov 29–30, catch-up): first employee to co-CEO, credited by both founders with the NZ franchise, NZD $140M raised and the Halter deal — the All Raise power test, passed in public | ⬆️ | Russell Reynolds, Nov 10, 2026; CFO Tech NZ, Dec 11, 2026 |
 | 2026-12-09 | VersaFi, Dismantling the Performance Tax (Sept 2026; catch-up; n = 101 survey + 21 interviews, Canadian finance): 50% of BIPOC women get less support or sponsorship from senior leaders than their peers (59% among senior leaders) — the Access Deficit, one of four dimensions of a tax that compounds with seniority; the fix it names is sponsorship tied to the sponsor's own evaluation, the same bridge Pinto names; caveat: small sample, finance not tech | ⬆️ | VersaFi, Sept 2026 |
 | 2026-12-09 | All Raise (Dealroom, Dec 4, 2026): attribution depends on sponsors — whether the person who sourced a deal gets the credit varies by firm, and sponsors publicly crediting junior women creates a career flywheel; [[paige-hendrix-buckner\|Paige Hendrix Buckner]] argues sponsorship, external networks and curiosity decide who rises; seated at the Tea Party as brewing, advocate | ⬆️ | Dealroom, Dec 4, 2026 |
 | 2026-12-08 | Whitten, Boswell & Oldroyd, HBR 2026 (60-year survey series; 193 US senior executives; surfaced Dec 8 via ASE): in 2006, 35% of both men and women agreed women executives are judged more critically; in 2026 men still answer 35%, women 90%; 83% of women say they must be more exceptional than men (68% in 2006) vs 28% of men; only 37% of women believe promotion criteria are applied equally (vs 70% of men) and 40% believe their company is a meritocracy (vs 76% of men) — the "prove-it-again" bias intensified; "underground bias"; women just as willing as men to take stretch and international assignments — HBR primary paywalled, numbers consistent across four secondaries | ⬆️ | Fast Company, July 17, 2026 (HBR study; surfaced Dec 8 via ASE) |
