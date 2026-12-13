@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-12 | CEW Senior Executive Census 2026 (Oct 14, 2026; catch-up): women's share of ASX 200 executive roles fell 32% → 31%, first fall in ten years; CEO pipeline share fell to 18%, women received one in seven CEO appointments (13%, down from one in four); senior women 2.3x more likely to report increasing opposition to gender equity than increasing support; 40:40-target companies 4x more likely to have balanced executive teams, only 39% adopted one. BCEC/WGEA Gender Equity Insights 2026 (Oct 13; catch-up): women 40% of senior management but 25.9% of CEOs, 36% of board seats but 21.5% of chairs; full-time women managers promoted more often than men, female managers resigned more; "male pedestal" — men 22.2% of health/social assistance workers, around half of CEO/head-of-business roles. Prue Gilbert (HRD, Dec 10): "Australia doesn't have a pipeline problem. It has a conversion problem." | ⬆️ | CEW, Oct 14, 2026; BCEC/WGEA, Oct 13, 2026 |
 | 2026-12-11 | Russell Reynolds, *Who leads the 2026 S&P 100?* (Nov 10, 2026; catch-up; 1,552 executives): women 29% of leadership, 7% of CEOs (9% in 2022); feeder-role conversion 10.3% of men vs 2.1% of women (one woman) since 2022 — a 5x rate; gains in CHRO/CMO/operations, the roles that don't lead to CEO; Meister et al.: bias-audit conclusions flip up to 81% under reasonable design changes | ⬆️ | Russell Reynolds, Nov 10, 2026; arXiv:2612.15599 |
 | 2026-12-10 | EEOC (Dec 8, 2026): the same 2–1 vote that ended EEO-1 reporting also rescinded the Uniform Guidelines' selection standards — including the four-fifths rule, the validation requirements for tests and selection procedures, and guidance on alternative procedures — while keeping recordkeeping requirements; the competence-penalty series loses the legal yardstick for adverse impact in hiring | ⬇️ | EEOC, Dec 8, 2026 (via Seyfarth, Littler) |
 | 2026-12-09 | VersaFi, Dismantling the Performance Tax (Sept 2026; catch-up; n = 101 survey + 21 interviews, Canadian finance): the prove-it-again pattern, named and counted for BIPOC women — 68% held to a different standard in leadership evaluations (82% among senior leaders), 60% face more scrutiny of decisions (74% senior), 48% harsher penalties for mistakes (59% senior), 47% colleagues take credit often or always (58% senior), 53% cite biased performance reviews as a key barrier; the tax compounds with seniority on all four dimensions; 71% aspire to the C-suite vs 58% of women overall; caveat: small sample, finance not tech | ⬆️ | VersaFi, Sept 2026 |

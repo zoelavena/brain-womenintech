@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-12 | WGEA 2025–26 Gender Equality Scorecard (Nov 18, 2026; catch-up; >9,000 employers, 6M employees): average total remuneration pay gap 19.7%, below 20% first time, $27,467 a year — with the composition caveat that private and Commonwealth public sector data are combined for the first time (public sector 7.8%); like-for-like private sector gap fell 21.1% → 20.3%; women 51% of employees, 44% of managers, 24% of CEOs. VC Universe (data checked Dec 9, 2026; catch-up): 54 funds say they invest in women founders, 26 active; 81% invest at seed, 5 at growth, most stated cheques top out at $1M or less, only 5 of 18 stating a role lead rounds (28% vs 57% directory-wide) — dedicated capital concentrated at seed, in the non-leading seat | 🔄 | WGEA, Nov 18, 2026; VC Universe, Dec 9, 2026 |
 | 2026-12-11 | EEOC final rule published in the Federal Register Dec 11, 2026 (91 FR 81958), effective Feb 9, 2027 — EEO-1 through EEO-6 filing ends, no EEO-1 for 2025 or later; the Uniform Guidelines rescission not yet published; Fenwick: women board members slipped at SV 150 (31.9% vs 33.1%) and S&P 100 (33.9% vs 34.8%); EU pay transparency: only 6 of 27 states fully transposed — the US removes the count as Europe builds one in fragments | 🔄 | Federal Register, Dec 11, 2026; Fenwick via Corporate Counsel, Dec 11, 2026; Eversheds Sutherland, Dec 2026 |
 | 2026-12-10 | EEOC (Dec 8, 2026): 2–1 vote rescinding the EEO-1 through EEO-6 workforce demographic reporting requirements — the annual count of employees' race and sex filed since 1966; no EEO-1 for reporting year 2025 or later; the same vote rescinded UGESP's selection standards including the four-fifths rule — the federal counter is gone, and the competence-penalty series loses its legal yardstick | ⬇️ | EEOC, Dec 8, 2026 |
 | 2026-12-09 | All Raise (Dealroom, Dec 4, 2026): women VC partner-plus share 9% → 18.8% since 2018, doubling the 18% goal — but CEO [[paige-hendrix-buckner\|Paige Hendrix Buckner]] says a title is not power; the next measure is influence (best deals, board seats, check-writing authority, carry, attribution), and attribution depends on sponsors; firms with >30% female partners 4.7x more likely to invest in a female founder, while only 1.1% of VC went to women founders; ~303 women running their own funds; Hendrix Buckner seated at the Tea Party as brewing, advocate | ⬆️ | Dealroom, Dec 4, 2026 |

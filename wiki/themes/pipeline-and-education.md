@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -49,6 +49,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-12 | Finocchi, *Technology in Society* 89 (2026; catch-up; all Italian bachelor/master programmes, many years): interdisciplinary ICT programmes blending CS with economics, management, finance and governance enrol plus 16% women on average vs traditional programmes; AI and cybersecurity uplift exceeds 25 percentage points. Association, not randomised; Italy. A design lever at the choice gate — widen what counts as the field and she enrols | ⬆️ | Finocchi, Technology in Society, 2026 |
 | 2026-12-11 | [[ulrika-sultan\|Ulrika Sultan]] (Chalmers / SEFI 2026, reported Dec 11): 117 girls aged 10–12, five weeks of industry challenges — engineers who first saw 'simple' constructions shifted to counting testing, failing and trying again as technical competence; the definition is the gate, and watching her work moves it | ⬆️ | phys.org, Dec 11, 2026 |
 | 2026-12-10 | Girls Who Code / Burning Glass Institute, *Computer Science Still Matters* (Dec 8, 2026): entry-level software postings 19% → 14% (2022–2026); women CS graduates reach management 19.7% vs 20.4% men within ten years, median entry wage ~$120,000; 20% of women leave tech within ten years (16% men; 23% Black women); computational thinking in other occupations more than doubled in a decade, 13% → 32% | ⬆️ | Girls Who Code / Burning Glass Institute, Dec 8, 2026 |
 | 2026-12-10 | OECD, *The Employment Impact of AI* (Dec 1, 2026; secondary-reported via HRM Asia, Dec 2): AI a major factor in cuts at ~1% of AI-adopting employers; where AI played a part, 47% say early-career staff hit harder (9% advanced-career), mostly via hiring freezes (38%) — the entry rung narrows by freeze, not by firing; no gender split in the brief | ⬆️ | OECD, Dec 1, 2026 (via HRM Asia, Dec 2) |

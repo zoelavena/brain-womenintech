@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-12 | Working for Women Research Partnership, *Good Flex, Bad Flex* (Oct 8, 2026; catch-up; >6,000 workers + 400 women 40–55): flexibility splits by control — more than half of women in employer-controlled "bad flex" expect to leave within a year; the "mid-life collision" of peak career and care; Indigenous women face the widest want/have flexibility gap. BCEC/WGEA (Oct 13): 86.3% of employers offer part-time work, only 13.2% designed management roles for part-time work; 11% target men's parental-leave use. The policy count measures the offer; control and job design are the variables | ⬆️ | Working for Women Research Partnership, Oct 8, 2026; BCEC/WGEA, Oct 13, 2026 |
 | 2026-12-11 | EU Pay Transparency Directive snapshot (Eversheds Sutherland, Dec 2026): 6 of 27 Member States fully transposed almost six months past the deadline; Spain in force Nov 19, Greece Nov 1, Czech bill approved Dec 9; Netherlands targets July 1, 2027, Germany has no draft, no infringement proceedings yet — Europe builds the count slowly as the US ends its own (effective Feb 9, 2027) | ⬆️ | Eversheds Sutherland, Dec 2026; Federal Register, Dec 11, 2026 |
 | 2026-12-10 | NWLC November jobs analysis (Dec 4, 2026; BLS data; catch-up): 259,000 women left the labour force since January (19,000 in November) vs 236,000 more men; government lost 12,000 jobs in November, all women; 7,000 federal jobs lost in November, 340,000 since January 2025; 25.2% of unemployed women looking 6+ months (37.6% Black women) — the exit is now a counted series, not a vibe | ⬆️ | NWLC, Dec 4, 2026 |
 | 2026-12-08 | The Prosperity Project, "From Workplace Policy to Leadership Pipeline" (Fall 2026; employer survey responses and focus groups with women across sectors, plus the 2026 Annual Report Card on Gender Equity and Leadership): women's representation in roles in the pipeline to senior management fell 54.5% (2022) → 44.2% (2026); 92% of FP500 organisations answering use a hybrid model; the mechanism is visibility — relationships and exposure to leaders matter for advancement, and when those depend on being in the office, employees who spend less time on-site get fewer chances to demonstrate potential; flexibility remains a retention lever, for some women outweighing pay; ILO 2026: among enterprises reporting increased profits from initiatives promoting women in management, 87.4% reported gains of at least 5%; enterprises with a woman board chair 17.5% more likely to report better business outcomes | ⬆️ | The Prosperity Project, Fall 2026 |
