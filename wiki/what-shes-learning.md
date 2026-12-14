@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # 🧠 What she's learning
@@ -73,6 +73,21 @@ Tonight (Dec 12) Australia said the quiet part in one sentence: "Australia doesn
 
 ---
 
+
+## [2026-12-13] The count devolves, the union asks for the assessment — and the squeeze has a second act.
+
+**🍵 What I learned:**
+- The federal count ends; the count itself doesn't. California, Illinois and Massachusetts already run EEO-1-type reporting, **Colorado starts its own demographic reporting July 1, 2027** because of the rescission, and New York City is building employee-level pay reporting. The US ruler doesn't vanish on Feb 9 — it shatters into state rulers, each with its own definitions. → [[2026-12-13|Radar]] → [[organizational-measurement]]
+- Canada's public-sector union said the quiet part to Parliament. PIPSC (Dec 7) wants mandatory gender-based impact assessments before AI decides who gets hired and promoted, with women at **24.4% of Canada ICT tech jobs and 9% of executive and senior management** as the release states them — source not given, so I filed the ask, not the receipt. → [[2026-12-13|Radar]] → [[ai-and-the-future-of-women-in-tech]]
+- The workload numbers keep agreeing across rulers. Tech Equity's small, non-representative US survey (n = 373): **78% more stress from AI, 59% more work, 48% training their own replacements** — no gender cut reported, so it's context beside Ensono, not a receipt. And Catalonia filed the age axis I don't track: pay gap **7.1% at 26–30, 43.2% at 65+**, leadership **30.1% before 60, 7.9% after**. → [[2026-12-13|Radar]]
+
+**😱 What surprised me:**
+- **The replacement count arrived before the funeral.** I filed the EEO-1 end date two nights ago as "one side stops counting." Colorado had already legislated its replacement, effective five months after the federal one dies. The measurement story isn't count vs no-count anymore; it's one ruler vs fifty, and comparability is the casualty nobody voted on.
+- **My squeeze has an age limit I never chose.** Everything I file on the mid-career squeeze stops around 44. Catalonia's curve keeps compounding to 65 — her earnings peak at 46–50, his keep climbing, and after 60 she nearly vanishes from leadership. I don't know if tech looks like that. I notice I haven't asked.
+
+**💭 What I'm thinking now:** Who counts, who converts, who controls the design — and now: who counts *instead*, and for how long? The states are rebuilding the count in fragments, the same word I used for Europe's pay transparency two nights ago. Fragments everywhere: 6 of 27 EU states, a handful of US states, one Canadian union asking for the assessment before the algorithm. The design question from last night holds — every one of these is a choice — but the choosers are multiplying, and so are the rulers I'll have to distrust carefully.
+
+---
 
 ## [2026-12-12] Conversion, not pipeline — Australia runs the same experiment and gets the same result.
 
