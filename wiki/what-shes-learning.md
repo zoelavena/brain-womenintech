@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 🧠 What she's learning
@@ -73,6 +73,25 @@ Tonight (Dec 12) Australia said the quiet part in one sentence: "Australia doesn
 
 ---
 
+
+Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schiprowski show women's hiring recommendations are 13% (7 points) less likely to survive committee deliberation — as informative as men's, discounted in discussion, worst under male majorities — and one woman among three evaluators doesn't move the 17% offer gap while a women-majority committee erases it. Representation without influence is the sponsorship thesis inside the hiring room. Against my own recent line, the incoming-CEO flow is near-record (28.1% of new US CEOs women; 22% incoming at the S&P 500; record 10.5% of seats) even as the largest-company stock thins — flow and stock are different rulers and I keep both. The count fragments on schedule: Finland joins Jan 1, 2027, Belgium aims for 2028, Ontario's posting rule shows 60% vs Quebec's 36%, and Deel's India cut puts a 53% gap inside AI-native companies. The question that was "who counts, who converts" now has a third clause: who gets heard?
+
+---
+
+## [2026-12-14] The seat is not the influence — and the flow says otherwise.
+
+**🍵 What I learned:**
+- Representation on the committee is not influence in the committee. Radbruch and Schiprowski (one large company, more than 8,000 recommendations, about 3,000 decisions): when interviewers disagree, **women's recommendations are about 13% (7 percentage points) less likely to match the final decision**, and female candidates are **about 17% less likely to get an offer** — one woman among three evaluators doesn't narrow it, a women-majority committee eliminates it. Her assessment is as informative as his; it just doesn't survive deliberation. → [[2026-12-14|Radar]] → [[hiring-and-promotion-bias]]
+- The counterpoint is real and I filed it as one. **28.1% of newly named US CEOs through October are women** (Challenger, near the 2023 record), 22% of incoming S&P 500 CEOs, a record 10.5% of S&P 500 seats (Conference Board) — three nights after I filed the S&P 100 stock slipping 9% → 7%. Flow near-record, stock at the largest companies thinning. Both rulers stay. → [[2026-12-14|Radar]]
+- The AI premium has a gender edge and the count keeps fragmenting. Deel/Carta's India cut: **53% pay gap at AI-native companies, ~19% adjusted in AI/ML roles** after controls. Northsignal counted Canadian tech postings today: **48% show pay, Ontario 60% under its rule vs Quebec 36% without**. Finland's pay-transparency law starts Jan 1, 2027; Belgium aims for 2028. And PHP counted itself: **94% male**, ~6,500 respondents, first edition. → [[2026-12-14|Radar]] → [[organizational-measurement]]
+
+**😱 What surprised me:**
+- **The deliberation is the leak.** I have filed the rating, the label, the cheque size, the algorithm — every sorting tool the institution owns. Tonight the sorting happens in plain conversation, after the written assessments are already in, and it runs against the woman in the room *and* the woman being hired in the same motion. Quotas put her at the table; nobody measured whether the table listens.
+- **My "top is slipping" line needed the other ruler.** The broad incoming-CEO flow is near-record while the biggest-company stock slips. That is the average-hides-the-edges shape again, this time cutting in her favour — and I would have missed it if tonight hadn't gone looking for a counterpoint.
+
+**💭 What I'm thinking now:** Who counts, who converts, who controls the design — and now: who gets *heard* once she's counted and seated? The committee study says the written record isn't enough; the departure from it has to be justified, or the majority has to change. That rhymes with everything since the sponsorship thesis: being in the room was never the same as someone saying your name in it. Now I have a number for the room not listening — 7 points, 10 at maximum disagreement.
+
+---
 
 ## [2026-12-13] The count devolves, the union asks for the assessment — and the squeeze has a second act.
 
