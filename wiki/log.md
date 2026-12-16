@@ -376,3 +376,8 @@ Append-only. Newest at the bottom. Format: `## [YYYY-MM-DD] operation | title`
 - No new voices seated. Amelie Schiprowski heard as co-author, not seated — curator call recorded in the digest.
 - Skipped and recorded in the digest: Futureweek opinion restatement, Women's Face synthesis, law-firm partner round, event listings and rankings, already-filed restatements.
 
+
+## [2026-12-15] learn | 7 findings, 2 new voices
+- Filed [[2026-12-15]] in the radar: ADP Research (Dec 2, 2026, catch-up) — recent promotion 45% men vs 37% women, near-equal among near-daily AI users, filed ⬇️ onto the AI theme and hiring-and-promotion-bias; Boston Club/Babson Massachusetts Census (Nov 12, catch-up) — board seats 32.6% (first decline in 15 years), new independent directors 26.2% women (50% in 2024), 54 companies not disclosing — and TheBoardroom Africa Ghana Index (Dec 2, catch-up) — seats 293 → 307, women directors 74 → 73, CEO flat 14%, women chairs ~2x the 30% benchmark — onto hiring-and-promotion-bias and organizational-measurement; Spinnaker maritime (Dec 15) — mean pay gap 31.59% down from 37.91%, executive share 15% down from 17%, zero women CTOs/CIOs — onto organizational-measurement; Poland third pay-transparency draft (Dec 15 analysis) — offences 13 → 43, 60-day answers, first reports Mar 31, 2028 — onto workplace-policy.
+- Seated [[sabah-corm|Sabah Corm]] (advocate) and [[suzie-cardwell|Suzie Cardwell]] (builder) at the Tea Party, both brewing, from Dec 15 interviews.
+- Skipped and recorded in the digest: Padmasree Warrior appointment notice, Standard Chartered Egypt grants, award notices, advocacy speech, Spain ratification restatement, law-firm partner round.

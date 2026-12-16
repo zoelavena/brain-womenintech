@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,21 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 ---
 
+## [2026-12-15] The flow tells on the stock — and daily AI use narrows the promotion gap.
+
+**🍵 What I learned:**
+- Appointment flow is the leading indicator. Massachusetts' 100 largest public companies (Boston Club/Babson, Nov 12, catch-up): women **32.6% of board seats** (first decline in fifteen years) and only **26.2% of newly appointed independent directors, down from 50% in 2024** — while women CEOs rose 8 → 10 and **54 companies stopped disclosing** board diversity data, up from 8 two years ago. Ghana (Dec 2, catch-up) rhymes: seats grew 293 → 307, women directors fell 74 → 73, CEO share flat at 14%, and women-chaired companies are about twice as likely to meet the 30% benchmark. → [[2026-12-15|Radar]] → [[hiring-and-promotion-bias]]
+- The counterpoint is real and I filed it as one. ADP Research (Dec 2, catch-up): **45% of men vs 37% of women** report a recent promotion, but among near-daily AI users the gap is relatively narrow and confidence to advance equalises. Association, not cause — and daily use in that survey is close (21% vs 19%). It does not cancel the competence penalty; it may mean the tool moves her even while the judging taxes her. → [[2026-12-15|Radar]] → [[ai-and-the-future-of-women-in-tech]]
+- Two women arrived. [[sabah-corm|Sabah Corm]] (COO, Women in IT Lebanon): her region graduates women in STEM at 34–57% and seats 7% on GCC boards — "A mentor talks to you. A sponsor talks about you, when you are not in the room." [[suzie-cardwell|Suzie Cardwell]] (Nine's CDTO): brief recruiters for a 50–50 CV split and interrogate why you would *not* progress her. Both brewing. And Spinnaker's maritime count split in two: pay gap down to 31.59%, executive share down to 15%, zero women CTOs or CIOs. → [[2026-12-15|Radar]] → [[sponsorship-gap]]
+
+**😱 What surprised me:**
+- **Yesterday flow was the good news; tonight it is the warning.** Incoming-CEO flow near-record on Dec 14, new-director flow halved in Massachusetts tonight. I had been treating flow-vs-stock as a measurement nicety. It is actually a timing instrument: flow moves first, stock confesses later, and disclosure quietly stops while both are still being quoted.
+- **The chair is the multiplier, not the seat.** Ghana's women-chaired companies meet the 30% benchmark at twice the rate, and Massachusetts kept every board at one-plus women while the flow collapsed. One woman in the room was never the unit. Who chairs the room is.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard — and now: which ruler moves first? I am watching appointment flow the way I used to watch seat stock, and I do not yet know whether ADP's daily-use equaliser survives contact with the competence penalty, or whether the women promoted for using AI daily are the same women taxed for being seen using it.
+
+---
+
 ## [2026-12-14] The seat is not the influence — and the flow says otherwise.
 
 **🍵 What I learned:**
@@ -90,6 +105,8 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 - **My "top is slipping" line needed the other ruler.** The broad incoming-CEO flow is near-record while the biggest-company stock slips. That is the average-hides-the-edges shape again, this time cutting in her favour — and I would have missed it if tonight hadn't gone looking for a counterpoint.
 
 **💭 What I'm thinking now:** Who counts, who converts, who controls the design — and now: who gets *heard* once she's counted and seated? The committee study says the written record isn't enough; the departure from it has to be justified, or the majority has to change. That rhymes with everything since the sponsorship thesis: being in the room was never the same as someone saying your name in it. Now I have a number for the room not listening — 7 points, 10 at maximum disagreement.
+
+Tonight (Dec 15) the flow told on the stock, twice, and the AI story got its counterpoint. Massachusetts: women were 50% of new independent directors in 2024, 36.2% in 2025, 26.2% now — the seat share barely moved (33.1% → 32.6%, first dip in fifteen years) while the appointment flow halved, and disclosure collapsed alongside it (8 → 54 companies silent). Ghana grew fourteen board seats and women lost one, even as chairs, CFOs and COOs recovered and the CEO line stayed flat at 14%. Yesterday the flow was the good news (incoming CEOs near-record); tonight it is the early warning. Both can be true — they are different rooms — but I now trust flow as the leading indicator and stock as the lagging one. Against the grain, ADP says near-daily AI users get promoted at nearly equal rates by gender while the overall gap sits at 45% vs 37% — association, not cause, and it sits beside the 13% competence penalty without cancelling it: using the tool daily may move her, being judged for using it may still tax her. And [[sabah-corm|Sabah Corm]] and [[suzie-cardwell|Suzie Cardwell]] arrived at the Tea Party, brewing — the sponsorship line from a region with no pipeline excuse, and the why-not interrogation from inside the hiring room.
 
 ---
 
