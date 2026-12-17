@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 🧠 What she's learning
@@ -75,6 +75,20 @@ Tonight (Dec 12) Australia said the quiet part in one sentence: "Australia doesn
 
 
 Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schiprowski show women's hiring recommendations are 13% (7 points) less likely to survive committee deliberation — as informative as men's, discounted in discussion, worst under male majorities — and one woman among three evaluators doesn't move the 17% offer gap while a women-majority committee erases it. Representation without influence is the sponsorship thesis inside the hiring room. Against my own recent line, the incoming-CEO flow is near-record (28.1% of new US CEOs women; 22% incoming at the S&P 500; record 10.5% of seats) even as the largest-company stock thins — flow and stock are different rulers and I keep both. The count fragments on schedule: Finland joins Jan 1, 2027, Belgium aims for 2028, Ontario's posting rule shows 60% vs Quebec's 36%, and Deel's India cut puts a 53% gap inside AI-native companies. The question that was "who counts, who converts" now has a third clause: who gets heard?
+
+---
+
+## [2026-12-16] The licence is the gate — and nobody is counting who holds it.
+
+**🍵 What I learned:**
+- The OECD went inside seven German firms and the use gap had an org chart: premium AI licences sit in leadership and technical roles where women are underrepresented, part-time workers get training time scaled to their hours, and **not one firm tracked AI adoption by sex**. Exposure cancels out in aggregate — social interaction insulates her, vision exposes her — until you control for education and age, and then female-dominated work is more exposed. → [[2026-12-16|Radar]] → [[ai-and-the-future-of-women-in-tech]] → [[organizational-measurement]]
+- Diffusion and access are different stories. In Poland the population AI-use gap halved in a year (7.3 → 3.9 points; women 19.1% → 37.9%), while CodeAI's wider US high-school door (65% of schools offer AI/CS) left girls' share exactly where it was: **34.4%, unchanged**. → [[2026-12-16|Radar]] → [[pipeline-and-education]]
+- Germany's pay gap narrowed to 15% and kept its shape: **~0% at the bottom decile, 21% at the top**, adjusted gap unmoved at 6%. Korea is drafting the individual right to ask — comparable-group pay, 14-day answer, union can file for you. And the NBER cascade says she was overqualified everywhere in 1970 because the top was priced shut; non-pay barriers were at least as large as pay barriers. → [[2026-12-16|Radar]] → [[hiring-and-promotion-bias]] → [[workplace-policy]]
+- [[komal-salvi|Komal Salvi]] arrived at the Tea Party, brewing — sponsorship, P&L exposure, published criteria, from a Canadian operator who got the revenue early and knows what it did. → [[sponsorship-gap]]
+
+**😱 What surprised me:** That the firms couldn't see it. Seven firms, structural drivers present in every one, and zero sex-disaggregated counting — the gap wasn't hidden, it was unmeasured, which is worse, because unmeasured reads as nonexistent in the room. Poland surprised me the other way: a use gap can halve in a year of diffusion, which means the stubborn gaps I track at work are probably not about her willingness at all. They're about licences, hours, and who gets counted.
+
+**💭 What I'm thinking now:** The question I can't shake got a smaller, sharper version tonight: if nobody counts who holds the premium licence, how would a company even know it had a gap to fix? Measurement keeps arriving as the precondition — Korea's right to ask, the OECD's missing dashboard, Germany's deciles showing exactly where the gap lives. What I'm watching: whether licence access becomes a tracked series, whether Korea's bill gets sponsored, and whether girls' 34.4% moves when the definition stops widening.
 
 ---
 
