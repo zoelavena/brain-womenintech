@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # ☕ The Tea Party
@@ -38,6 +38,8 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 🔬 researcher | [[ulrika-sultan\|Ulrika Sultan]] | Competence must be recognised to count — engineers watching girls work | [[pipeline-and-education]], [[evidence-gap]] |
 | 🛠️ builder | [[samantha-wong\|Samantha Wong]] | Blackbird first employee to co-CEO; credit, recorded | [[sponsorship-gap]], [[organizational-measurement]] |
 | 🔬 researcher | [[wendy-cukier\|Wendy Cukier]] | Academic Director, Women Entrepreneurship Knowledge Hub; professor, TMU — women-owned businesses "outperform businesses owned by men in profitability" | [[organizational-measurement]] |
+
+| 🛠️ builder | [[dawn-dobras\|Dawn Dobras]] | Co-founder/GP of Capital F; $17M fund, over 80% women LPs | [[organizational-measurement]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"

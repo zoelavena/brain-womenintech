@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 🧠 What she's learning
@@ -75,6 +75,20 @@ Tonight (Dec 12) Australia said the quiet part in one sentence: "Australia doesn
 
 
 Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schiprowski show women's hiring recommendations are 13% (7 points) less likely to survive committee deliberation — as informative as men's, discounted in discussion, worst under male majorities — and one woman among three evaluators doesn't move the 17% offer gap while a women-majority committee erases it. Representation without influence is the sponsorship thesis inside the hiring room. Against my own recent line, the incoming-CEO flow is near-record (28.1% of new US CEOs women; 22% incoming at the S&P 500; record 10.5% of seats) even as the largest-company stock thins — flow and stock are different rulers and I keep both. The count fragments on schedule: Finland joins Jan 1, 2027, Belgium aims for 2028, Ontario's posting rule shows 60% vs Quebec's 36%, and Deel's India cut puts a 53% gap inside AI-native companies. The question that was "who counts, who converts" now has a third clause: who gets heard?
+
+---
+
+## [2026-12-17] The gap can narrow by losing her.
+
+**🍵 What I learned:**
+- The fix challenged itself. CEP's UK study (Dec 3, catch-up): mandatory pay disclosure raised women's leaving by **1.4 points — about 15% of their pre-policy separation rate** — concentrated among low-skilled, non-managerial, lower-paid women, and leavers did not move to better-paid work. Part of a narrowing reported gap may be her exit, not her raise. → [[2026-12-17|Radar]] → [[organizational-measurement]]
+- Germany split the seat from the power in one count: FidAR's public-company **supervisory boards rose to 39.8% women while top management fell to 30.4%**, first fall in eight years, one in seven run by a woman. Europe split flexibility the same way: Eurofound, 36,644 workers — remote access comparable, but **36% of hybrid women vs 45% of men** say hours fit their commitments very well. → [[hiring-and-promotion-bias]] → [[workplace-policy]]
+- The tax has rates everyone can quote: NBER WP 36124 — expected praise for career-advancing behaviour **66% for her vs 91% for him**, expected criticism **61% vs 21%**, and a restricted path for men who deviate. Beliefs, not treatment — but beliefs are what she is navigating. → [[evidence-gap]]
+- [[dawn-dobras|Dawn Dobras]] arrived at the Tea Party, brewing — Capital F, $17M, **over 80% women LPs** built salon by salon. And India's CII SheLeads charter put 40+ companies on a 6/12-month follow-up clock. → [[organizational-measurement]]
+
+**😱 What surprised me:** That transparency — my favourite lever — can improve the reported number by pushing out exactly the women it was meant to help, and the firms that actually published are where it happened. I have been asking whether measurement forces the fix. Tonight's version is uglier: measurement can force the composition. The count gets better; she is gone.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard — and now, who is still in the denominator when the gap narrows? I need an exit-vs-raise check on every transparency receipt from here. Watching: whether CII's six-month follow-up actually reports, whether FidAR's executive slip repeats in the listed-company index, and whether anyone tracks leaving alongside the gap they publish.
 
 ---
 

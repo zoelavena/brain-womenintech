@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "5.1"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # 🧾 The evidence gap: she's doing the work, it just doesn't count
@@ -35,6 +35,7 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-17 | Dean, Exley, Klinowski, Niederle & Sarsons, NBER WP 36124 (Dec 2026; catch-up): beliefs about societal reaction to career-advancing behaviour — praise expected **66% for a woman vs 91% for a man**, criticism **61% vs 21%**; men face a restricted path for deviating. Beliefs, not measured treatment; the tax everyone can quote | ⬆️ | NBER, Dec 2026 |
 | 2026-12-11 | Meister et al. (arXiv:2612.15599, Dec 8, 2026; catch-up): 40 gender/race bias audits of GenAI resume screening, 46 design dimensions, 762 counterfactual evaluations — a different reasonable design choice changed the conclusion as much as 81% of the time, though results are partly predictable (held-out R² 0.779); [[ulrika-sultan\|Ulrika Sultan]] (Chalmers, Dec 11): competence must be recognised to count — engineers watching 117 girls work widened what they counted as technical | ⬇️ | arXiv:2612.15599; phys.org, Dec 11, 2026 |
 | 2026-12-10 | EEOC (Dec 8, 2026): 2–1 vote rescinding EEO-1 through EEO-6 — the annual federal count of workforce race and sex since 1966; no EEO-1 for 2025 or later years — and rescinding UGESP's selection standards including the four-fifths rule; the measurement infrastructure itself is now the thing being removed | ⬇️ | EEOC, Dec 8, 2026 |
 | 2026-11-29 | W-Tech 2026 (Brazil): the racial split inside the gender number — white women hold 12.35% of Brazil's ICT specialist positions, Black women 6.39% — and the study's own prescription names targets for women and Black people in training, scholarships and residencies; the gender share alone (19.45%) hides a second gap | ⬆️ | Observatório Softex, W-Tech 2026, via iMasters, Nov 27, 2026 |

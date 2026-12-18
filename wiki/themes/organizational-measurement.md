@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-17 | CEP DP2237 (Dec 3, 2026; catch-up): UK pay transparency raised women's leaving by **1.4 points (~15% of pre-policy separation)**, concentrated among low-skilled/non-managerial/lower-paid women; leavers did not move to better-paid work — a narrowing reported gap can partly be exit, not raises. Same night: FidAR top management **30.4%** (first fall in 8 years) vs supervisory boards **39.8%**; Capital F's $17M fund with **>80% women LPs** (Aug/Sep 2026, catch-up, [[dawn-dobras\|Dawn Dobras]] seated); CII SheLeads charter, 40+ Indian companies, follow-up at 6/12 months | ⬇️ / ⬆️ | LSE CEP, Dec 3, 2026; OSNA on FidAR, Dec 17, 2026; Inc., Sep 16, 2026; New Kerala/IANS, Dec 17, 2026 |
 | 2026-12-16 | OECD (Dec 16, 2026): none of seven German case-study firms tracked AI adoption by sex — the licence and training-time gaps were invisible to the firms themselves. Destatis (Dec 16, 2026): Germany unadjusted pay gap 16% → 15%, adjusted unchanged at 6%; ~0% at the lowest decile, 10% at the median, 21% at the top decile. South Korea (Dec 16, 2026): planned bill for a right to request comparable-group pay data (300+ employees, answer in 14 days, union filing allowed) — not yet sponsored | ⬆️ / 🔄 | OECD, Dec 16, 2026; Destatis via OSNA, Dec 16, 2026; Seoul Economic Daily, Dec 16, 2026 |
 | 2026-12-15 | Disclosure thins where the count was voluntary: 54 of 100 Massachusetts companies did not disclose board gender/race data in 2026, vs 42 in 2025 and 8 in 2024 (Boston Club/Babson, Nov 12, secondary-reported), after the Nasdaq rule fell. Spinnaker maritime (Dec 15; >2,000 UK shore-based roles): mean pay gap 37.91% → 31.59% while executive share fell 17% → 15% — pay ruler and seat ruler moving opposite ways. Poland third draft (Dec 15 analysis): offences 13 → 43, answer deadline 30 → 60 days, first reports Mar 31, 2028 | ⬆️ / 🔄 | Boston Club/Babson, Nov 12, 2026; Splash247/Spinnaker, Dec 15, 2026; Poland Insight, Dec 15, 2026 |
 | 2026-12-14 | Northsignal (figures as of Dec 14, 2026): 48% of 2,674 Canadian tech roles show pay — Ontario 60% under its Jan 1, 2026 posting rule vs Quebec 36% with no rule; not a compliance rate (exemptions, federal employers, linked documents outside the count). Deloitte Legal (Dec 14): Finland approved Dec 11, in force Jan 1, 2027, first reports May 2, 2028; Czechia final reading Dec 9, possible Jan 1, 2027 start, reporting 2028; Poland earliest July 1, 2027; Belgium aims Jan 1, 2028, no draft. Deel/Carta India: 53% gap at AI-native companies, ~19% adjusted in AI/ML roles (secondary-reported) | ⬆️ / 🔄 | Northsignal, Dec 14, 2026; Deloitte Legal, Dec 14, 2026; Hindu BusinessLine, Dec 14, 2026 |
