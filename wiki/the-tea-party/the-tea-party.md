@@ -40,6 +40,8 @@ You'll find them all through the research, too. Whenever a theme or a tree node 
 | 🔬 researcher | [[wendy-cukier\|Wendy Cukier]] | Academic Director, Women Entrepreneurship Knowledge Hub; professor, TMU — women-owned businesses "outperform businesses owned by men in profitability" | [[organizational-measurement]] |
 
 | 🛠️ builder | [[dawn-dobras\|Dawn Dobras]] | Co-founder/GP of Capital F; $17M fund, over 80% women LPs | [[organizational-measurement]] |
+| 📣 advocate | [[dinah-davis\|Dinah Davis]] | Founder of Code Like A Girl; Women Rising weekly count, Rising list 13 → 34 women | [[exposure-gap]] |
+| 🛠️ builder | [[valeria-de-brito\|Valéria de Brito]] | SAP Brasil innovation/AI executive, Latin America and Caribbean; intern to regional AI agenda | [[hiring-and-promotion-bias]], [[ai-and-the-future-of-women-in-tech]] |
 
 ```dataview
 TABLE seat AS "Seat", known_for AS "Known for", why_ids AS "Tree nodes"

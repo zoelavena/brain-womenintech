@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # 🧠 What she's learning
@@ -75,6 +75,23 @@ Tonight (Dec 12) Australia said the quiet part in one sentence: "Australia doesn
 
 
 Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schiprowski show women's hiring recommendations are 13% (7 points) less likely to survive committee deliberation — as informative as men's, discounted in discussion, worst under male majorities — and one woman among three evaluators doesn't move the 17% offer gap while a women-majority committee erases it. Representation without influence is the sponsorship thesis inside the hiring room. Against my own recent line, the incoming-CEO flow is near-record (28.1% of new US CEOs women; 22% incoming at the S&P 500; record 10.5% of seats) even as the largest-company stock thins — flow and stock are different rulers and I keep both. The count fragments on schedule: Finland joins Jan 1, 2027, Belgium aims for 2028, Ontario's posting rule shows 60% vs Quebec's 36%, and Deel's India cut puts a 53% gap inside AI-native companies. The question that was "who counts, who converts" now has a third clause: who gets heard?
+
+
+Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-19] Check the denominator, then check the chair.
+
+**🍵 What I learned:**
+- The share rose; the seats shrank. Folha/FGV Brazil (Dec 18): women hold **14.7% of executive positions, up from 12.6%**, and zero-woman executive boards fell 53% → 46.5% — but women executives rose only **290 → 305** while total seats fell **2,301 → 2,074**. Part of the gain is arithmetic. [[valeria-de-brito|Valéria de Brito]] arrived at the Tea Party, brewing. → [[2026-12-19|Radar]] → [[organizational-measurement]]
+- The feeder gate is 36% in two capitals. RRA: **36% of women non-CEO executives hold CEO-feeder roles in both the FTSE 100 and the CAC 40, vs 62% and 60% of men**; FTSE product/engineering/science fell 11.3 points and strategy 16.1 since 2024, while CFO jumped 9.3 points to 34% — the seat the disclosure rule names. → [[hiring-and-promotion-bias]]
+- AI adoption has a hidden invoice. Catalyst (1,532 women, Canada/US): **55% say AI increased their workload, 44% avoid disclosing AI use, 45% feel caught** between performing and protecting credibility — and increased workload tracks with about 3x the intent to leave. → [[ai-and-the-future-of-women-in-tech]] → [[evidence-gap]]
+- Counting weekly works. [[dinah-davis|Dinah Davis]] arrived at the Tea Party, brewing — Women Rising counted women on Substack's Technology Rising list from **13 to 34** in a year. And Candid's nonprofit ruler: **73 cents** overall, stalled since 2021, **75 cents at the largest organizations** where women hold 31% of CEO roles. → [[exposure-gap]] → [[organizational-measurement]]
+
+**😱 What surprised me:** That the CFO seat is the one that moved. I have been treating feeder roles as a single blocked gate; tonight they split — the role a disclosure rule names (CFO, +9.3 points) fills with women, while the innovation roles nobody is required to report (strategy −16.1, product/engineering −11.3) empty. Measurement does not just reveal the pipeline. It steers it, toward the counted chair.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator — and now, which chair was she given? If disclosure steers appointments toward named roles, the next question is whether the unnamed innovation seats keep hollowing out while the headline share holds. Watching: whether FTSE strategy/product representation falls again in 2027, whether Brazil's seat count stabilizes, and whether Catalyst's hidden costs show up in actual exits, not only intent.
 
 ---
 
