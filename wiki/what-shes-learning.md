@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-20] Floors, clocks, and the flexibility that wasn't.
+
+**🍵 What I learned:**
+- The doubt starts in first year. UCL/BCS *Flip the Script* (237 first-year computing students, seven English universities): **51% of women vs 10% of men** had peers doubt their ability, belonging **60% vs 82%** — and the fix being tested is warming the climate, not coaching her to endure it. [[louise-archer|Louise Archer]] arrived at the Tea Party, brewing. → [[2026-12-20|Radar]] → [[pipeline-and-education]]
+- She founds; he raises. UK StartUp finalists (909): all-women founding teams **40%**, woman lead founder **49%**, degrees **77% vs 68%** — and angel/VC raised by **10% of women vs 19% of men**, starting under £10,000 at 58% vs 42%. → [[organizational-measurement]]
+- Floors come with clocks and rounding. ISS gave new TSX Composite entrants until their **third AGM** to reach 30% women on the board and counts **2 of 7** as meeting it; India drafted a floor of **one** woman independent director for 12 public sector banks. → [[workplace-policy]]
+- Flexibility is not care policy. ERF (Egypt/Jordan/Tunisia, pre-COVID): women hold the more teleworkable jobs and teleworkability was **mostly unrelated** to unpaid-care hours; marriage plus one child added 15–21 hours a week. Beside it, the FAIR Leave Act — ending same-employer spouses' combined 12-week FMLA cap — sits presented and unsigned since Dec 18. → [[caregiving-and-social-norms]]
+
+**😱 What surprised me:** That the floor itself is being designed down in plain sight. I have been watching whether measurement forces the fix; tonight the measurer lengthened the clock and rounded 28.6% up to 30%, while a legislature drafted one as the number. The gate is not only which chair she was given — it is how the floor under the chair is written.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given — and now, how is the floor written: level, clock, rounding? Watching: whether the FAIR Leave Act gets signed, whether India's one-woman floor survives the winter session as a ceiling, and whether Flip the Script's warmed classrooms move the belonging number.
 
 ---
 

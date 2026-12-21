@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -49,6 +49,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-20 | UCL/BCS *Flip the Script* (HEPI, Dec 7, 2026; catch-up; 237 first-year computing students, seven English universities): peers doubted ability **51% of women vs 10% of men**, sexist comments **40% vs 13%**, belonging **60% vs 82%** — and the intervention is warming the climate in nine departments, not coaching her to endure it; [[louise-archer\|Louise Archer]] seated brewing. 2026 UK StartUp Report (909 finalists): all-women founding teams **40%**, woman lead founder **49%**, but angel/VC raised **10% of women vs 19% of men** | ⬆️ | HEPI, Dec 7, 2026; Business News Wales, Dec 19, 2026 |
 | 2026-12-16 | CodeAI *2026 State of Digital Fluency* (Dec 2026, catch-up): 65% of US high schools offer AI/CS (+5 points, definitions widened), 7.0% of students participate, young women 34.4% of AI/CS course students — unchanged from last year even as the ruler widened | ⬆️ / 🔄 | CodeAI, Dec 2026 |
 | 2026-12-15 | [[sabah-corm\|Sabah Corm]] (Dec 15): six of the ten highest ICT-study rates for women are Arab countries, yet GCC board share is 7% — pipeline full, conversion missing. [[suzie-cardwell\|Suzie Cardwell]] (B&T, Dec 15) claims software-engineering degrees near 50–50 with only ~30% of women graduates still in engineering five years out — stated without a source, filed as her claim, not a receipt | ⬆️ | ICONIC Episode, Dec 15, 2026; B&T, Dec 15, 2026 |
 | 2026-12-14 | State of PHP 2026 (PHP Foundation/JetBrains, Dec 14, 2026; ~6,500 respondents, June–October 2026, first edition): 94% of respondents identified as male; 73% have used PHP over 7 years, 20% under 30 — an ageing, male community counted honestly, anonymised dataset published. Self-selected survey, no trend yet | ⬆️ | PHP Foundation, Dec 14, 2026 |

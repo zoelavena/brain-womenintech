@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -40,6 +40,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-20 | ERF WP 2026-10 (Dec 2026; Egypt/Jordan/Tunisia, pre-COVID surveys): women hold the more teleworkable jobs (Jordan mean score **0.637 vs 0.278**) yet teleworkability was **mostly not significantly related** to unpaid-care hours; marriage plus one child added **15.2–20.5 hours/week** vs never-married. Remote-friendly work is not a care policy. FAIR Leave Act (presented Dec 18) would end the same-employer spouses' combined 12-week FMLA cap | ⬇️ / ⬆️ | Impact DOTS on ERF, Dec 18, 2026; Legal 500, Dec 19, 2026 |
 | 2026-12-17 | Eurofound (EWCS 2024): women remote workers absorb the boundary — free-time work >1/3 vs 1/4 of men, schedule fit **36% vs 45%** — beside ILO's >3/4 of unpaid care work. NBER WP 36124 (Dec 2026, catch-up): expected praise for career-advancing behaviour **66% (woman) vs 91% (man)**, expected criticism **61% vs 21%** | ⬆️ | Fast Company on Eurofound, Dec 17, 2026; NBER, Dec 2026 |
 | 2026-12-12 | Motherly, *2026 State of Motherhood Report* (Dec 8, 2026; catch-up; n = 2,543 US mothers, Oct 20–28, 2026): 74% of working moms report a career shift or plateau (34% not pursuing promotion, 23% less demanding/lower-paying job, 19% self-employed); 40% left the workforce or reduced hours over childcare costs/availability, 51% among moms who pay for childcare; 27% of moms with a co-parent split childcare about evenly; 73% mostly handle the mental load. General US mothers, not tech — the care leg under the mid-career squeeze | ⬆️ | Motherly, Dec 8, 2026 |
 | 2026-12-10 | NWLC November jobs analysis (Dec 4, 2026; BLS data; catch-up): 259,000 women left the labour force since January (19,000 in November) vs 236,000 more men; the childcare sector lost 1,300 jobs in November, net gain just 32,600 since Feb 2020 in a sector over 90% women — the care infrastructure shrinks alongside the exit it is meant to prevent | ⬆️ | NWLC, Dec 4, 2026 |

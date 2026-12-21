@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-20 | FAIR Leave Act S. 3321 presented to the President Dec 18, 2026 (Senate Nov 19, House Dec 14; unsigned as of Dec 20): repeals the FMLA rule capping same-employer spouses at a **combined 12 workweeks** — each spouse would hold their own entitlement, effective on signature. ISS loosened its Canadian 30% board clock for new index entrants to the third AGM; India drafted a one-woman-director floor for 12 public sector banks | ⬆️ / ⬇️ | Legal 500, Dec 19, 2026; BLG, Dec 18, 2026; Hindu BusinessLine, Dec 18, 2026 |
 | 2026-12-17 | Eurofound/Social Europe (Dec 11, 2026; EWCS 36,644 workers, 35 countries): remote access comparable by sex, boundaries not — **>1/3 of women** vs 1/4 of men work in free time several times a month; full-time hybrid hours fit commitments very well for **36% of women vs 45% of men**. CEP transparency-exit result and CII SheLeads 12-action charter (40+ companies, 6/12-month follow-up) filed the same night | ⬆️ / ⬇️ | Fast Company on Eurofound, Dec 17, 2026; LSE CEP, Dec 3, 2026; New Kerala/IANS, Dec 17, 2026 |
 | 2026-12-16 | South Korea (Seoul Economic Daily, Dec 16, 2026): Rep. Kim Nam-keun plans a Framework Act on Gender Equality amendment — workers at 300+ employee workplaces could request average pay and breakdowns for a different-gender equal-value group plus pay criteria, via union or representative, answer within 14 days, no refusal without justifiable cause, no retaliation; separate disclosure system (pay, hiring, promotion by occupation and grade) targeting 2027 legislation. A planned bill, not a law | ⬆️ | Seoul Economic Daily, Dec 16, 2026 |
 | 2026-12-15 | Poland's third pay-transparency draft (published Dec 7; Wolf Theiss analysis Dec 15): offence catalogue 13 → 43, fines unchanged (PLN 2,000–60,000), corrective measures must be effective not just taken, pay-information answers in 60 days instead of 30, first reports Mar 31, 2028 if in force in 2027; still not before the Sejm — teeth and a slower clock in one draft | 🔄 | Poland Insight, Dec 15, 2026 |
