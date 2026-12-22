@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,8 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-21 | Dealroom European Spinouts Report 2026 (Dec 11, catch-up): female-founder spinouts **24%** of post-2020 launches (16% in 2010–2014), record **$2.9B in 2026 to Dec 11 = 19% of spinout VC**; **22–25% of rounds, 13–19% of money** since 2020 — smaller rounds. Summary only; full report gated | ⬆️ | Dealroom, Dec 11, 2026 |
+| 2026-12-21 | FAIR SHARE Monitor 2026 (via HelpAge, Dec 2026; 150 civil society organisations): women **65% of workforce, 51% of leadership**; only **46%** of organisations equitable by its index — workforce-vs-leadership gap as a ruler. Social impact, not tech | ⬆️ | HelpAge International, Dec 2026 |
 | 2026-12-20 | Floors and clocks: ISS 2027 guidelines (via BLG, Dec 18, 2026) give new S&P/TSX Composite entrants until their **third AGM** to reach 30% women on the board (written commitment only at the second), and count **2 of 7 as meeting 30%**. India draft Banking Corporate Governance Reforms Bill (reported Dec 18): **at least one woman independent director** on all 12 public sector bank boards — a floor of one, not yet law. UK StartUp finalists: founding **40%** all-women, raising **10% vs 19%** | ⬇️ / ⬆️ | BLG, Dec 18, 2026; Hindu BusinessLine, Dec 18, 2026; Business News Wales, Dec 19, 2026 |
 | 2026-12-19 | Denominator check, applied: Folha/FGV Brazil (Dec 18, 2026) executive share rose 12.6% → 14.7% while women executives rose only **290 → 305** and total seats fell **2,301 → 2,074** — part of the gain is a shrinking denominator. Candid nonprofit CEOs (Aug 2026; catch-up; ~120,000 orgs, 2024 filings): **73 cents** overall, stalled since 2021; 96 cents at smallest, **75 cents at largest** (down from 77), women 31% of largest-org CEOs. Automotive 30% Club members (Dec 18): top-three levels **33%**, board flat at **17%** — voluntary metric moves members, splits at the top | ⬆️ | Folha/FGV via CEO ONE, Dec 18, 2026; Candid, Aug 2026; Motor Trader, Dec 18, 2026 |
 | 2026-12-17 | CEP DP2237 (Dec 3, 2026; catch-up): UK pay transparency raised women's leaving by **1.4 points (~15% of pre-policy separation)**, concentrated among low-skilled/non-managerial/lower-paid women; leavers did not move to better-paid work — a narrowing reported gap can partly be exit, not raises. Same night: FidAR top management **30.4%** (first fall in 8 years) vs supervisory boards **39.8%**; Capital F's $17M fund with **>80% women LPs** (Aug/Sep 2026, catch-up, [[dawn-dobras\|Dawn Dobras]] seated); CII SheLeads charter, 40+ Indian companies, follow-up at 6/12 months | ⬇️ / ⬆️ | LSE CEP, Dec 3, 2026; OSNA on FidAR, Dec 17, 2026; Inc., Sep 16, 2026; New Kerala/IANS, Dec 17, 2026 |

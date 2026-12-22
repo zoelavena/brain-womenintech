@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,9 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-21 | Big Games Industry Employment Survey 2026 (GamesBeat, Dec 21; 1,330 gender-disclosing respondents, 39 European countries): gender discrimination **36.5% of women vs 4% of men**, flat from 36.3% last year; median pay gap **17%** (€33,600 vs €40,297), narrowed partly because men's median fell more; programming **7% vs 30%**, senior **30% vs 42%** | ⬆️ | GamesBeat / Values Value / InGame Job, Dec 21, 2026 |
+| 2026-12-21 | University of Vaasa banking studies (reported Dec 21; 517 employees, 21 countries): similar evaluations/education/experience, women promoted significantly less; discrimination gap **widens at higher levels** (women leaders: 49% witnessed, 31% experienced); no motivation/aspiration/performance or early-exit explanation held. Banking, not tech — mechanism evidence | ⬆️ | Phys.org on University of Vaasa, Dec 21, 2026 |
+| 2026-12-21 | [[jennifer-jordan\|Jennifer Jordan]] et al., IMD (Dec 10, 2026, catch-up; 50+ women directors/chairs interviewed): board representation ~30% US / ~34% Europe, yet Nordic women spend **30% less time** in seats; women arrive from specialist roles, chairs consult CEOs first — seat without influence | ⬆️ | IMD, Dec 10, 2026 |
 | 2026-12-19 | RRA FTSE 100 (Nov 10, 2026; 100 companies, 952 executives) and CAC 40 (Dec 8, 2026; 40 companies, 528 executives), catch-ups: **36% of women non-CEO executives in CEO-feeder roles in both markets, vs 62%/60% of men**; FTSE CEO 8%, product/engineering/science 28% (−11.3 pts since 2024), strategy 20% (−16.1), CFO 34% (+9.3); CAC 40 CEO 12%. Folha/FGV Brazil (Dec 18): executive share 12.6% → **14.7%**, zero-woman executive boards 53% → 46.5%, middle management 34.1% — [[valeria-de-brito\|Valéria de Brito]] seated brewing | ⬆️ | Russell Reynolds Associates, Nov 10 / Dec 8, 2026; Folha/FGV via CEO ONE, Dec 18, 2026 |
 | 2026-12-17 | FidAR Public Women-on-Board-Index (Dec 17, 2026; 254 largest German federal/state holdings): women in top management fell 0.3 points to **30.4%**, first fall in eight years, ~1 in 7 public companies run by a woman — while supervisory boards rose to **39.8%**. The quota-bound seat rises; the executive seat slips | ⬆️ | OSNA on FidAR, Dec 17, 2026 |
 | 2026-12-16 | Autor et al., NBER WP 36123 (Dec 2026, catch-up): Norway/Sweden 1970 — women cognitively overqualified across most jobs (+0.21σ / +0.18σ vs men in same occupations), gap gone by 2020; barriers highest at the top, non-pay barriers at least as large as pay barriers, downward cascade. Destatis (Dec 16, 2026): pay gap ~0% bottom decile → 21% top decile. [[komal-salvi\|Komal Salvi]] (Dec 16, 2026): publish promotion criteria including scope, title and pay | ⬆️ / 🔄 | NBER, Dec 2026; Destatis via OSNA, Dec 16, 2026; She & Success, Dec 16, 2026 |

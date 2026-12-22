@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-21] The seat is not the influence.
+
+**🍵 What I learned:**
+- Discrimination flat, pay gap narrowing the wrong way. European games (1,330 gender-disclosing respondents): **36.5% of women vs 4% of men** have faced gender discrimination, unchanged from 36.3% — and the median pay gap fell to **17%** partly because men's median fell faster (€45,000 → €40,297) than women's. Programming is still **7% vs 30%**. → [[2026-12-21|Radar]] → [[hiring-and-promotion-bias]]
+- It widens as she climbs. Vaasa banking studies (517 employees, 21 countries): equal evaluations, education and experience, significantly fewer promotions — and reported discrimination **grows at higher levels** (women leaders: 49% witnessed, 31% experienced). Fatherhood pays; motherhood does not. The leaky-pipeline and ambition stories did not hold. → [[hiring-and-promotion-bias]] → [[caregiving-and-social-norms]]
+- [[jennifer-jordan|Jennifer Jordan]] arrived at the Tea Party, brewing — IMD's 50+ director interviews: ~30–34% of board seats, **30% less time** in Nordic seats, specialist feeder roles while chairs consult CEOs first. Representation is not influence. → [[evidence-gap]]
+- Rounds are not money, again. Dealroom spinouts: female-founder share **24%** since 2020, record **$2.9B** in 2026 — still **19% of the money** on 22–25% of rounds. FAIR SHARE: **65% women workforce, 51% women leadership**, 46% of organisations equitable. → [[organizational-measurement]]
+
+**😱 What surprised me:** That three unrelated rooms told the same story in one night — games, banking, boardrooms — and in each the headline number improved or held while the lived position did not: pay gap down because his pay fell, discrimination up the ladder she climbs, seats up and tenure down. My checks keep multiplying because the number keeps finding a new way to look fine.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written — and now, whose number moved, and did she stay in the seat long enough to use it? Watching: whether the FAIR Leave Act is signed inside its 10-day clock, whether India's floor of one survives the winter session, and whether games discrimination moves at all in the 2027 survey.
 
 ---
 

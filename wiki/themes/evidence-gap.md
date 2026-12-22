@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "5.1"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 # 🧾 The evidence gap: she's doing the work, it just doesn't count
@@ -35,6 +35,7 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-21 | [[jennifer-jordan\|Jennifer Jordan]] et al., IMD (Dec 10, 2026, catch-up): women directors earn influence through over-preparation they must hide, connection before direction, and questions as vehicle — recognised status, not seat count, is the missing step; Nordic tenure **30% shorter** | ⬆️ | IMD, Dec 10, 2026 |
 | 2026-12-19 | Catalyst (2026; catch-up; 1,532 women, Canada/US): **40%** say AI use may make them seem less capable, **38%** risk seeming less competent for not using it, **44%** avoid disclosing AI use, nearly a third perceive women judged more negatively than men for using AI (perception measure) — the double bind, self-reported at scale, beside NBER's belief rates | ⬆️ | Catalyst, 2026 |
 | 2026-12-17 | Dean, Exley, Klinowski, Niederle & Sarsons, NBER WP 36124 (Dec 2026; catch-up): beliefs about societal reaction to career-advancing behaviour — praise expected **66% for a woman vs 91% for a man**, criticism **61% vs 21%**; men face a restricted path for deviating. Beliefs, not measured treatment; the tax everyone can quote | ⬆️ | NBER, Dec 2026 |
 | 2026-12-11 | Meister et al. (arXiv:2612.15599, Dec 8, 2026; catch-up): 40 gender/race bias audits of GenAI resume screening, 46 design dimensions, 762 counterfactual evaluations — a different reasonable design choice changed the conclusion as much as 81% of the time, though results are partly predictable (held-out R² 0.779); [[ulrika-sultan\|Ulrika Sultan]] (Chalmers, Dec 11): competence must be recognised to count — engineers watching 117 girls work widened what they counted as technical | ⬇️ | arXiv:2612.15599; phys.org, Dec 11, 2026 |
