@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-22 | Deloitte Ireland (Dec 2026, catch-up; June 30, 2026 snapshot): mean gap **5.9%** excluding partners vs **25.7%** including them; widening from 5.2% driven by lower-paid men departing; bonus gap halved by ending unpaid-family-leave pro-rating. [[madeline-carr\|Madeline Carr]] & Colomer, EU Cyber Direct (Dec 2026, catch-up; 52 items): cybersecurity share estimates **11–24%**, not comparable; one survey's 2019 scope change nearly doubled its reported share. EU formal notices Dec 16 (see workplace-policy) | ⬆️ / 🔄 | Deloitte Ireland, Dec 2026; EU Cyber Direct, Dec 2026; Employment Law Worldview, Dec 22, 2026 |
 | 2026-12-21 | Dealroom European Spinouts Report 2026 (Dec 11, catch-up): female-founder spinouts **24%** of post-2020 launches (16% in 2010–2014), record **$2.9B in 2026 to Dec 11 = 19% of spinout VC**; **22–25% of rounds, 13–19% of money** since 2020 — smaller rounds. Summary only; full report gated | ⬆️ | Dealroom, Dec 11, 2026 |
 | 2026-12-21 | FAIR SHARE Monitor 2026 (via HelpAge, Dec 2026; 150 civil society organisations): women **65% of workforce, 51% of leadership**; only **46%** of organisations equitable by its index — workforce-vs-leadership gap as a ruler. Social impact, not tech | ⬆️ | HelpAge International, Dec 2026 |
 | 2026-12-20 | Floors and clocks: ISS 2027 guidelines (via BLG, Dec 18, 2026) give new S&P/TSX Composite entrants until their **third AGM** to reach 30% women on the board (written commitment only at the second), and count **2 of 7 as meeting 30%**. India draft Banking Corporate Governance Reforms Bill (reported Dec 18): **at least one woman independent director** on all 12 public sector bank boards — a floor of one, not yet law. UK StartUp finalists: founding **40%** all-women, raising **10% vs 19%** | ⬇️ / ⬆️ | BLG, Dec 18, 2026; Hindu BusinessLine, Dec 18, 2026; Business News Wales, Dec 19, 2026 |

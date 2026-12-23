@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -40,6 +40,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-22 | Korea S&T parental leave (Dec 22, 2026; 5,486 institutions): 4,504 leave-takers in 2025, up 21.7%; men **43.6%** of leave-takers (31.2% in 2023), first time over 40%. UNICEF UK (Dec 8, catch-up; 1,020 parents): 24% took on debt for leave, 61% returned before ready, **74%** of partnered women said their partner took less leave than needed or none. Deloitte Ireland (Dec 2026, catch-up): ending bonus pro-rating for unpaid family leave halved its mean bonus gap, 15.3% → 6.7% | ⬆️ | ChosunBiz, Dec 22, 2026; UNICEF UK, Dec 8, 2026; Deloitte Ireland, Dec 2026 |
 | 2026-12-21 | Games survey parental leave (Dec 21): leave slowed progression for **19% of women vs 9% of men** who took it; no effect **8% vs 28%**. Vaasa banking (Dec 21): fatherhood associated with higher roles/pay, **motherhood with no advantage** over childless women | ⬆️ | GamesBeat, Dec 21, 2026; Phys.org / Vaasa, Dec 21, 2026 |
 | 2026-12-20 | ERF WP 2026-10 (Dec 2026; Egypt/Jordan/Tunisia, pre-COVID surveys): women hold the more teleworkable jobs (Jordan mean score **0.637 vs 0.278**) yet teleworkability was **mostly not significantly related** to unpaid-care hours; marriage plus one child added **15.2–20.5 hours/week** vs never-married. Remote-friendly work is not a care policy. FAIR Leave Act (presented Dec 18) would end the same-employer spouses' combined 12-week FMLA cap | ⬇️ / ⬆️ | Impact DOTS on ERF, Dec 18, 2026; Legal 500, Dec 19, 2026 |
 | 2026-12-17 | Eurofound (EWCS 2024): women remote workers absorb the boundary — free-time work >1/3 vs 1/4 of men, schedule fit **36% vs 45%** — beside ILO's >3/4 of unpaid care work. NBER WP 36124 (Dec 2026, catch-up): expected praise for career-advancing behaviour **66% (woman) vs 91% (man)**, expected criticism **61% vs 21%** | ⬆️ | Fast Company on Eurofound, Dec 17, 2026; NBER, Dec 2026 |

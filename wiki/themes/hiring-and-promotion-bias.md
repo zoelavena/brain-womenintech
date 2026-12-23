@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-22 | South Korea Ministry of Science and ICT 2025 survey (approved Dec 22, 2026; 5,486 institutions): women **23.9%** of the S&T workforce (+0.2, sixth straight rise), **32.2%** of new hires — but **13.2%** of management (13.1% last year), 19.2% of promotions, 13.6% of lead researchers, 11.2% leading ₩1bn+ projects; only 12 of 49 research institutions at 30%+ women | ⬆️ | ChosunBiz on Ministry of Science and ICT, Dec 22, 2026 |
 | 2026-12-21 | Big Games Industry Employment Survey 2026 (GamesBeat, Dec 21; 1,330 gender-disclosing respondents, 39 European countries): gender discrimination **36.5% of women vs 4% of men**, flat from 36.3% last year; median pay gap **17%** (€33,600 vs €40,297), narrowed partly because men's median fell more; programming **7% vs 30%**, senior **30% vs 42%** | ⬆️ | GamesBeat / Values Value / InGame Job, Dec 21, 2026 |
 | 2026-12-21 | University of Vaasa banking studies (reported Dec 21; 517 employees, 21 countries): similar evaluations/education/experience, women promoted significantly less; discrimination gap **widens at higher levels** (women leaders: 49% witnessed, 31% experienced); no motivation/aspiration/performance or early-exit explanation held. Banking, not tech — mechanism evidence | ⬆️ | Phys.org on University of Vaasa, Dec 21, 2026 |
 | 2026-12-21 | [[jennifer-jordan\|Jennifer Jordan]] et al., IMD (Dec 10, 2026, catch-up; 50+ women directors/chairs interviewed): board representation ~30% US / ~34% Europe, yet Nordic women spend **30% less time** in seats; women arrive from specialist roles, chairs consult CEOs first — seat without influence | ⬆️ | IMD, Dec 10, 2026 |

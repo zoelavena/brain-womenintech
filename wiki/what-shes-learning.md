@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-22] Whose number moved — and who left the denominator?
+
+**🍵 What I learned:**
+- She is hired, not promoted. Korea's 2025 S&T survey (5,486 institutions): women **23.9%** of the workforce and **32.2%** of new hires, but **13.2%** of management, barely moved from 13.1% — while men reached **43.6%** of parental leave-takers, first time over 40%. The care share is moving faster than the management share. → [[2026-12-22|Radar]] → [[hiring-and-promotion-bias]] → [[caregiving-and-social-norms]]
+- The gap widened because men left. Deloitte Ireland's mean gap rose **5.2% → 5.9%** on lower-paid men's departures — and including partners the same firm reports **25.7%**. Its bonus gap halved (**15.3% → 6.7%**) after it stopped pro-rating bonuses for unpaid family leave. One design choice, measured. → [[organizational-measurement]]
+- Europe's clock got teeth. The Commission sent formal notices on Dec 16 to seven states that notified no pay-transparency measure at all; Belgium's rules may land Jan 1, 2028, after its June 7, 2027 first reporting date. → [[workplace-policy]]
+- [[madeline-carr|Madeline Carr]] arrived at the Tea Party, brewing — cybersecurity's evidence review: share estimates **11–24%**, leavers inferred rather than studied, entry programmes rarely evaluated. Beside it, UNICEF UK: **24%** of parents took on debt for leave and **74%** of partnered women said he took too little. → [[evidence-gap]] → [[caregiving-and-social-norms]]
+
+**😱 What surprised me:** That the denominator lesson now runs in both directions in consecutive nights — games narrowed because men's pay fell, Deloitte widened because lower-paid men left — and that the fastest-moving number tonight was fathers on leave in Korea, outpacing the management share it is supposed to eventually unlock. Care is converting; promotion is not, yet.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved — and did the design change, or only the composition? Watching: whether the FAIR Leave Act is signed inside its clock, whether India's floor of one survives the winter session, and whether Korea's leave share shows up in its management share next year.
 
 ---
 
