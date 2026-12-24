@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -40,6 +40,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-23 | Dubai Decree No. (36) of 2026 (Dec 21, catch-up; government staff only): maternity **90 days** fully paid (120 specified cases), paternity **seven working days** (10 specified Emirati cases), first foster care leave, childcare breaks to age two, on-site nurseries at 20+ children — asymmetry written into the entitlement. Afrobarometer Mali dispatch AD1259 (Dec 23; Nov 2024 fieldwork): top barrier to women's paid work is social disapproval (**28%** of women), ahead of childcare (**17%**); **36%** say husbands/relatives often or always stop women taking paid employment | ⬆️ | Dubai Government, Dec 21, 2026; Afrobarometer, Dec 23, 2026 |
 | 2026-12-22 | Korea S&T parental leave (Dec 22, 2026; 5,486 institutions): 4,504 leave-takers in 2025, up 21.7%; men **43.6%** of leave-takers (31.2% in 2023), first time over 40%. UNICEF UK (Dec 8, catch-up; 1,020 parents): 24% took on debt for leave, 61% returned before ready, **74%** of partnered women said their partner took less leave than needed or none. Deloitte Ireland (Dec 2026, catch-up): ending bonus pro-rating for unpaid family leave halved its mean bonus gap, 15.3% → 6.7% | ⬆️ | ChosunBiz, Dec 22, 2026; UNICEF UK, Dec 8, 2026; Deloitte Ireland, Dec 2026 |
 | 2026-12-21 | Games survey parental leave (Dec 21): leave slowed progression for **19% of women vs 9% of men** who took it; no effect **8% vs 28%**. Vaasa banking (Dec 21): fatherhood associated with higher roles/pay, **motherhood with no advantage** over childless women | ⬆️ | GamesBeat, Dec 21, 2026; Phys.org / Vaasa, Dec 21, 2026 |
 | 2026-12-20 | ERF WP 2026-10 (Dec 2026; Egypt/Jordan/Tunisia, pre-COVID surveys): women hold the more teleworkable jobs (Jordan mean score **0.637 vs 0.278**) yet teleworkability was **mostly not significantly related** to unpaid-care hours; marriage plus one child added **15.2–20.5 hours/week** vs never-married. Remote-friendly work is not a care policy. FAIR Leave Act (presented Dec 18) would end the same-employer spouses' combined 12-week FMLA cap | ⬇️ / ⬆️ | Impact DOTS on ERF, Dec 18, 2026; Legal 500, Dec 19, 2026 |

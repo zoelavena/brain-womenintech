@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-23] Access is not ownership — and permission comes before both.
+
+**🍵 What I learned:**
+- She starts; she does not keep. Empressa's Q4 index (29 sources): women own **40.6%** of US businesses and earn **4.6%** of the revenue, all-female teams took **0.7%** of venture dollars, and women hold **13.3%** of executive AI roles while leading on AI policy (**47% vs 31%**). [[miri-rodriguez|Miri Rodriguez]] arrived at the Tea Party, brewing — her line is the headline: access is not ownership. → [[2026-12-23|Radar]] → [[ai-and-the-future-of-women-in-tech]]
+- The headline improved; the digital room slid. UK Cabinet Office: mean gap **5.6%**, median **4.9%** including agencies, lowest since 2017 — and its digital-pay framework went from 55% male to **64% male** in a year, Extended technical group **87% male**. Its bonus gap also fell after it stopped pro-rating, the second such receipt in two nights. → [[organizational-measurement]]
+- The floor got a longer clock, and care got written asymmetrically. India's one-woman-director floor goes to committee, no vote before Dec 30. Dubai's decree: **90 days** for her, **seven working days** for him, foster leave for the first time. → [[workplace-policy]] → [[caregiving-and-social-norms]]
+- Permission is the first gate. Afrobarometer in Mali: **3%** of women in full-time paid work vs **12%** of men, social disapproval the top-named barrier (**28%**), ahead of childcare and employer preference — beside **30%** of parliamentary seats. → [[caregiving-and-social-norms]]
+
+**😱 What surprised me:** That two nights of pro-rating removals (Deloitte Ireland, then the Cabinet Office) both moved the bonus number, while tonight's biggest framing — ownership — is the one its own authors say the data cannot yet trend. The design fixes we can measure work; the power share we most want to track is modelled, restated, and unanswerable. And Mali reorders my checks: every question I ask assumes she is allowed to take the job.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved — and now, who owns what she builds, and was she permitted to build it at all? Watching: whether the FAIR Leave Act is signed inside its clock, what India's committee does to the floor of one, and whether anyone publishes a revenue-share series that can actually be trended.
 
 ---
 

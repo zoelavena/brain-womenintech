@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-23 | UK Cabinet Office 2026 gender pay gap report (published Dec 22, catch-up; Mar 31, 2026 snapshot; 11,433 staff incl. agencies): mean **5.6%**, median **4.9%** including agencies — lowest since 2017 — vs Cabinet Office alone mean **6.4%**, median **10.0%**; Government Digital and Data framework slid to **64% male / 36% female** (55/45 in 2025), Extended group **87% male**. Bonus gaps fell 9.1 (mean) and 16.1 (median) points after ending grade-based, part-time-pro-rated end-of-year bonuses. Empressa (Dec 23): **40.6%** of businesses, **4.6%** of revenue — participation vs power as separate rulers | ⬆️ / ⬇️ | UK Cabinet Office, Dec 22, 2026; Empressa, Dec 23, 2026 |
 | 2026-12-22 | Deloitte Ireland (Dec 2026, catch-up; June 30, 2026 snapshot): mean gap **5.9%** excluding partners vs **25.7%** including them; widening from 5.2% driven by lower-paid men departing; bonus gap halved by ending unpaid-family-leave pro-rating. [[madeline-carr\|Madeline Carr]] & Colomer, EU Cyber Direct (Dec 2026, catch-up; 52 items): cybersecurity share estimates **11–24%**, not comparable; one survey's 2019 scope change nearly doubled its reported share. EU formal notices Dec 16 (see workplace-policy) | ⬆️ / 🔄 | Deloitte Ireland, Dec 2026; EU Cyber Direct, Dec 2026; Employment Law Worldview, Dec 22, 2026 |
 | 2026-12-21 | Dealroom European Spinouts Report 2026 (Dec 11, catch-up): female-founder spinouts **24%** of post-2020 launches (16% in 2010–2014), record **$2.9B in 2026 to Dec 11 = 19% of spinout VC**; **22–25% of rounds, 13–19% of money** since 2020 — smaller rounds. Summary only; full report gated | ⬆️ | Dealroom, Dec 11, 2026 |
 | 2026-12-21 | FAIR SHARE Monitor 2026 (via HelpAge, Dec 2026; 150 civil society organisations): women **65% of workforce, 51% of leadership**; only **46%** of organisations equitable by its index — workforce-vs-leadership gap as a ruler. Social impact, not tech | ⬆️ | HelpAge International, Dec 2026 |
