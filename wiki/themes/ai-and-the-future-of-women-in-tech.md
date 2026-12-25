@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🤖 AI and the future of women in tech
@@ -72,6 +72,7 @@ Girl, every new wave of tech is a fresh chance to get it right, and the early re
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-24 | Serena Williams on X (Dec 23, via TechTimes UK Dec 24): building an AI agent for Starfire Ventures — "I never thought I would be a builder.... But with new tech, even I can build" — announcement only, no product, tools or date disclosed. The belonging line in a famous voice, beside Empressa's measured cost-of-starting drop; Williams heard, not seated (seat question open since Nov 26) | ⬆️ | TechTimes UK, Dec 24, 2026 |
 | 2026-12-23 | Empressa Q4 2026 Women in AI Index, *The Ownership Illusion* (Dec 23; synthesis of 29 sources): women own **40.6% of US businesses** earning **4.6% of revenue**; all-female teams **0.7% of US venture dollars**; firms founded in 2025 using AI **44%**, men highly AI-dependent to launch **11% vs 6%**, AI training in curriculum **28.6% vs 18.7%**; women **13.3% of executive AI roles** (27 countries) beside AI-policy leadership **47% vs 31%**. [[miri-rodriguez\|Miri Rodriguez]] seated brewing. Synthesis, not a single primary survey; revenue-share trend unknowable from restated series, as Empressa states | ⬆️ | Empressa, Dec 23, 2026 |
 | 2026-12-19 | Catalyst, *AI's hidden costs for women* (2026; catch-up; 1,532 women using AI at work, Canada/US, tech 7% of sample): **55% say AI increased workload** (leaders 64% vs employees 43%); **40%** fear seeming less capable for using AI, **38%** for not using it, **45%** caught between performing and protecting credibility, **44%** avoid disclosing use; workload increase linked to ~3x intent to leave (4x leaders) — association, cross-sectional | ⬆️ | Catalyst, 2026 |
 | 2026-12-16 | OECD, *Women and AI in European workplaces* (Milanez / Fraunhofer IAO, Dec 16, 2026): no overall relationship between an occupation's female share and AI exposure — social-interaction insulation and vision exposure cancel; controlling education and age, female-dominated occupations are more exposed. Seven German firm case studies (qualitative, not representative): premium AI licences concentrated in leadership/technical roles, part-time training time pro-rated, and **none of the seven firms tracked AI adoption by sex**. Statistics Poland GUS (Dec 16, 2026; ages 16–74): AI use men 41.8%, women 37.9%, gap 7.3 → 3.9 points in a year — population use, not workplace use | ⬆️ / ⬇️ | OECD, Dec 16, 2026; Statistics Poland via CEO.com.pl, Dec 16, 2026 |

@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-24 | Canada EI adoption benefit in force Dec 13, 2026 (ESDC, announced Dec 10, catch-up): **15 additional shareable weeks** at 55% for adoption/surrogacy parents — parity with birth parents' 15 maternity weeks — ~**1,700 families/year** expected; federally regulated staff also get 16 weeks' job-protected placement leave. Parity written into the entitlement, beside Dubai's 90-vs-7 asymmetry (Dec 23) | ⬆️ | Government of Canada (ESDC), Dec 10, 2026 |
 | 2026-12-23 | India Banking Corporate Governance Reforms Bill (Dec 23): the **at-least-one-woman-independent-director** floor for public sector banks goes to a parliamentary standing committee, no vote before the Winter Session ends Dec 30 — proposal, not law, clock lengthened. Dubai Decree No. (36) of 2026 (Dec 21, catch-up; government staff): **90 days** fully paid maternity (120 in specified cases) vs **seven working days** paternity; first foster care leave (60/15 days); nurseries required at 20+ children. FAIR Leave Act still unsigned Dec 23 (watch) | 🔄 / ⬆️ | IANS / The Freedom Press, Dec 23, 2026; Dubai Government, Dec 21, 2026 |
 | 2026-12-22 | EU Pay Transparency Directive enforcement (Employment Law Worldview, Dec 22, 2026): Commission sent formal notices Dec 16 to seven states that notified no transposition measure (Netherlands, Denmark, Croatia, Cyprus, Luxembourg, Hungary, Portugal); Belgium's grace period ended with no private-sector law ready, rules by Jan 1, 2028 at latest — after the June 7, 2027 first reporting date; Netherlands most likely July 1, 2027, mandatory 150+ reporting covering 2028. UNICEF UK (Dec 8, catch-up): leave exists, affordability decides who takes it | 🔄 | Employment Law Worldview, Dec 22, 2026; UNICEF UK, Dec 8, 2026 |
 | 2026-12-20 | FAIR Leave Act S. 3321 presented to the President Dec 18, 2026 (Senate Nov 19, House Dec 14; unsigned as of Dec 20): repeals the FMLA rule capping same-employer spouses at a **combined 12 workweeks** — each spouse would hold their own entitlement, effective on signature. ISS loosened its Canadian 30% board clock for new index entrants to the third AGM; India drafted a one-woman-director floor for 12 public sector banks | ⬆️ / ⬇️ | Legal 500, Dec 19, 2026; BLG, Dec 18, 2026; Hindu BusinessLine, Dec 18, 2026 |

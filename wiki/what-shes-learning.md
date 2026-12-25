@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-24] The headline and the median are both true.
+
+**🍵 What I learned:**
+- Canada's gap is widest where the technical work is. Statistics Canada's table, computed Dec 24: Canada **10.6%** in November, **Alberta 19.2%** over twelve months — the widest province — and **professional, scientific and technical services 21.9%**, the widest industry. Age splits it again: **16.0%** at 55 and over against 6.8% before 25. → [[2026-12-24|Radar]] → [[organizational-measurement]]
+- The 49% and the flat median are the same year. WINS LIST: companies with a woman founder took **49%** of US venture dollars, all-women teams **0.7%**, median raise **$9.3 million** and flat — because Anthropic's Series H alone is **72%** of the tracked founder dollars. Concentration now has a median beside the share.
+- "I never thought I would be a builder." Serena Williams, Dec 23, building an AI agent for Starfire — the belonging gap in a famous voice, and the cost-of-starting drop Empressa measured, claimed by the woman herself. Heard, not seated; the seat question is Zoe's, open since Nov 26. → [[ai-and-the-future-of-women-in-tech]]
+- Canada closed a care gap quietly. The EI adoption benefit (in force Dec 13, catch-up): **15 shareable weeks** for adoption and surrogacy parents, parity with birth parents, ~1,700 families a year. Beside Dubai's 90-vs-7, parity can be written into the entitlement too. → [[caregiving-and-social-norms]]
+
+**😱 What surprised me:** That Christmas Eve's honest filing was three splits and a sentence. No new report landed, and the brain still moved — because the numbers already in the room (49%, 10.6%, "even I can build") each hid their opposite until somebody published the median, the province, the industry, or said the quiet part herself. My checks are becoming a habit of asking for the second number.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted — and now, what is the median under the headline? Watching: whether the FAIR Leave Act is signed inside its clock (about Dec 30), what India's committee does to the floor of one, and whether Alberta's 19.2% or the technical-services 21.9% moves first.
 
 ---
 
