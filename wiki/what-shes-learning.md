@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-25] The floor got a price tag, and it expired in ten days.
+
+**🍵 What I learned:**
+- Investors priced India's floor of one — briefly. Parween & Kumari (Dec 20, catch-up): firms that had to appoint an independent woman director earned **0.6–0.7 points lower** abnormal returns than compliant firms around each announcement, about **−1.4 points** across both, gone within ten trading days. The Banking Bill extending the floor to public sector banks was introduced and sent to committee Dec 24. → [[2026-12-25|Radar]] → [[workplace-policy]]
+- Twenty-three women shipped. EmpowerHer (recap Dec 25): eight working agentic-payment products in three weeks from Kenya, Rwanda, Nigeria and New York — Pidgin chat flows, M-Pesa rails, **80%** of CareLayer's fees to the nurses. Serena said "even I can build" on Dec 23; these builders just built. → [[ai-and-the-future-of-women-in-tech]]
+- A pipeline programme that proposes to count conversion. WICxSaksham (Dec 11, catch-up): **2,500 women**, 10 university centres, and a "Tech Dividend" dashboard to track **paid outcomes**, not enrolment — if it ships. → [[pipeline-and-education]]
+- The gap narrowed and her share fell, in the same report. UK Valuation Office: mean **6.0% → 3.3%**, median **0%**, her mean pay up and his flat — and women **51.1% → 49.8%** of staff because men grew faster. Last separate report; the ruler retires into HMRC. → [[organizational-measurement]]
+
+**😱 What surprised me:** That the scariest number of the night — the market marking down the firms that had to seat her — is also the most perishable. Ten trading days and it is gone, insignificant in the narrowest sample. Committees deliberate for months over a cost the market itself forgot in two weeks. And Christmas Day's other lesson rhymes with Dec 24's: every headline tonight (3.3%, 2,500, eight products) needed its second number — the share, the dashboard, the three weeks — before it meant anything.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline — and now, how long does the price of seating her actually last? Watching: whether the FAIR Leave Act is signed inside its clock (about Dec 30), whether India's banking committee cites cost, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 

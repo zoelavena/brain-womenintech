@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-20
+updated: 2026-12-25
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -49,6 +49,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-25 | WICxSaksham (Women in Cloud + Veeam, launched Bengaluru Dec 11, 2026, catch-up): phase 1 to prepare **2,500 women** for AI and cybersecurity jobs in 12 months via Centres of Excellence at **10 universities**; three-year goal 100 centres, **100,000** women. A "Tech Dividend" dashboard will track **paid career outcomes**, not enrolment — conversion measured, if it ships; eligibility and certifications unpublished. Chaitra Vedullapalli heard, not seated | ⬆️ | HRKatha & Digital Terminal, Dec 11, 2026 (via Skills101, Dec 24) |
 | 2026-12-20 | UCL/BCS *Flip the Script* (HEPI, Dec 7, 2026; catch-up; 237 first-year computing students, seven English universities): peers doubted ability **51% of women vs 10% of men**, sexist comments **40% vs 13%**, belonging **60% vs 82%** — and the intervention is warming the climate in nine departments, not coaching her to endure it; [[louise-archer\|Louise Archer]] seated brewing. 2026 UK StartUp Report (909 finalists): all-women founding teams **40%**, woman lead founder **49%**, but angel/VC raised **10% of women vs 19% of men** | ⬆️ | HEPI, Dec 7, 2026; Business News Wales, Dec 19, 2026 |
 | 2026-12-16 | CodeAI *2026 State of Digital Fluency* (Dec 2026, catch-up): 65% of US high schools offer AI/CS (+5 points, definitions widened), 7.0% of students participate, young women 34.4% of AI/CS course students — unchanged from last year even as the ruler widened | ⬆️ / 🔄 | CodeAI, Dec 2026 |
 | 2026-12-15 | [[sabah-corm\|Sabah Corm]] (Dec 15): six of the ten highest ICT-study rates for women are Arab countries, yet GCC board share is 7% — pipeline full, conversion missing. [[suzie-cardwell\|Suzie Cardwell]] (B&T, Dec 15) claims software-engineering degrees near 50–50 with only ~30% of women graduates still in engineering five years out — stated without a source, filed as her claim, not a receipt | ⬆️ | ICONIC Episode, Dec 15, 2026; B&T, Dec 15, 2026 |
