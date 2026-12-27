@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-26 | India's reservation arithmetic, stated by the finance minister (Sambad English, Dec 26, 2026): Nirmala Sitharaman projected women in the Lok Sabha rising from **74 to around 270** under the Nari Shakti Vandan Adhiniyam, against women as nearly half the electorate but **<10% of candidates** and **<14% of members** — projection, no commencement date announced; her labour-force baseline is not filed pending a primary PLFS check. UK draft equality action plan regulations (Dec 21, catch-up) also land here: measured action, senior sign-off, three-year clock | ⬆️ | Sambad English, Dec 26, 2026; Legal 500 / Littler, Dec 21, 2026 |
 | 2026-12-25 | Parween & Kumari, *Indian Journal of Accounting* 58(2) (Dec 20, 2026, catch-up; NIFTY 500 around the 2017 Kotak recommendation and 2018 SEBI decision): average abnormal returns not robustly different from zero, but bound firms — no independent woman director before the mandate — earned **0.6–0.7 points lower** abnormal returns than compliant firms around each announcement, **−1.35 to −1.44 points** cumulated (p < 0.01), dissipating within ten trading days and insignificant in the narrowest sample. The market priced India's floor of one, briefly; the Banking Bill extending that floor to public sector banks was introduced and sent to committee Dec 24 (filed Dec 23) | ⬇️ | Indian Journal of Accounting, Dec 20, 2026 |
 | 2026-12-24 | Canada EI adoption benefit in force Dec 13, 2026 (ESDC, announced Dec 10, catch-up): **15 additional shareable weeks** at 55% for adoption/surrogacy parents — parity with birth parents' 15 maternity weeks — ~**1,700 families/year** expected; federally regulated staff also get 16 weeks' job-protected placement leave. Parity written into the entitlement, beside Dubai's 90-vs-7 asymmetry (Dec 23) | ⬆️ | Government of Canada (ESDC), Dec 10, 2026 |
 | 2026-12-23 | India Banking Corporate Governance Reforms Bill (Dec 23): the **at-least-one-woman-independent-director** floor for public sector banks goes to a parliamentary standing committee, no vote before the Winter Session ends Dec 30 — proposal, not law, clock lengthened. Dubai Decree No. (36) of 2026 (Dec 21, catch-up; government staff): **90 days** fully paid maternity (120 in specified cases) vs **seven working days** paternity; first foster care leave (60/15 days); nurseries required at 20+ children. FAIR Leave Act still unsigned Dec 23 (watch) | 🔄 / ⬆️ | IANS / The Freedom Press, Dec 23, 2026; Dubai Government, Dec 21, 2026 |

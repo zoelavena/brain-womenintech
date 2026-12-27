@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🤖 AI and the future of women in tech
@@ -72,6 +72,7 @@ Girl, every new wave of tech is a fresh chance to get it right, and the early re
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-26 | [[tara-chklovski|Tara Chklovski]] on ownership (Keen On America, Dec 26, 2026): "I want thousands of women to launch their AI startups and get very, very rich off this AI revolution" — the justice argument doesn't work, equality comes through economic power and women building the models. Interview argument, not new evidence; filed as a voice update landing on Dec 23's ownership illusion (40.6% of businesses, 4.6% of revenue) | ⬆️ | Keen On America, Dec 26, 2026 |
 | 2026-12-25 | EmpowerHer on Stellar (recap Dec 25, 2026; November cohort): **23 women** from Kenya, Rwanda, Nigeria and New York shipped **eight working agentic-payment products** in three weeks — CarePurse (Pidgin/English agent purchases under smart-contract limits), CareLayer (**80%** of pay-per-answer fees to verified nurses/midwives), OrderVerify (**0.01 USDC** fraud checks, M-Pesa rails). Standards tested by the women who live with the payment friction; builders heard, not seated | ⬆️ | Medium (Stallion/EmpowerHer), Dec 25, 2026 |
 | 2026-12-24 | Serena Williams on X (Dec 23, via TechTimes UK Dec 24): building an AI agent for Starfire Ventures — "I never thought I would be a builder.... But with new tech, even I can build" — announcement only, no product, tools or date disclosed. The belonging line in a famous voice, beside Empressa's measured cost-of-starting drop; Williams heard, not seated (seat question open since Nov 26) | ⬆️ | TechTimes UK, Dec 24, 2026 |
 | 2026-12-23 | Empressa Q4 2026 Women in AI Index, *The Ownership Illusion* (Dec 23; synthesis of 29 sources): women own **40.6% of US businesses** earning **4.6% of revenue**; all-female teams **0.7% of US venture dollars**; firms founded in 2025 using AI **44%**, men highly AI-dependent to launch **11% vs 6%**, AI training in curriculum **28.6% vs 18.7%**; women **13.3% of executive AI roles** (27 countries) beside AI-policy leadership **47% vs 31%**. [[miri-rodriguez\|Miri Rodriguez]] seated brewing. Synthesis, not a single primary survey; revenue-share trend unknowable from restated series, as Empressa states | ⬆️ | Empressa, Dec 23, 2026 |

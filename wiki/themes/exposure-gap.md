@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "3.4"
 sources: ["[[toast-gender-equity-2026]]", "[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-26
 ---
 
 # 💼 The exposure gap: women get relationships, men get resources
@@ -33,6 +33,7 @@ Plot twist: women give strategic input at the same rate as men. The gap opens th
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-26 | Catherine Pollard appointed UN Caretaker Secretary-General (UN News, Dec 23, 2026, catch-up): first woman to lead the United Nations, for **1 January–28 February 2027** only, and under the Security Council text she **will not be considered** for the substantive post — the first interim arrangement since 1961. Bailey et al. (Dec 24, catch-up) rhymes from the other end: a named woman succeeding raises inferred ability, a gender label erases it. Visibility at maximum scale, power capped by rule | ⬇️ | UN News / UN Caribbean, Dec 23, 2026; PsyPost, Dec 24, 2026 |
 | 2026-12-19 | Code Like A Girl Women Rising (Dec 18, 2026; 46 weekly snapshots of Substack Technology lists): women on Rising **13 → 34** in a year, six first-time Bestseller crossings in 2026 — visibility converting, at a cost interviewees named as sleep and weekends, no editor or assistant. [[dinah-davis\|Dinah Davis]] seated brewing, advocate | ⬆️ | Code Like A Girl, Dec 18, 2026 |
 | 2026-12-11 | CCN *100 Women. 100 Signals.* (Dec 2, 2026; catch-up): 100 women across 8 provinces and 10 sectors (22 executives, 4 founders, 9 emerging leaders) each attributed with one signal on Canada's digital future, foreword by Deputy Minister Tricia Geddes, contributors invited into an expert network — an institution building the room where her expertise is the agenda | ⬆️ | CCN Intelligence, Dec 2, 2026 |
 | 2026-12-10 | Girls Who Code / Burning Glass Institute (Dec 8, 2026): entry-level software developer postings fell 19% → 14% (2022–2026); entry-level postings overall down nearly 30% since ChatGPT launched — the front door narrows while the degree still pays (median entry wage ~$120,000; management parity 19.7% vs 20.4% at ten years) | ⬆️ | Girls Who Code / Burning Glass Institute, Dec 8, 2026 |
@@ -62,6 +63,7 @@ She gets told she's "great with people" and is never given the P&L. Years later,
 
 ## 💭 Still brewing
 
+- Catherine Pollard (Dec 2026): first woman to lead the UN, two-month caretaker term, barred by rule from the substantive job. When does a "first" count as exposure and when is it a ceiling with better lighting? The brain's seat-versus-chair check, at maximum scale.
 - The 4.6 receipt comes from government. Is there a tech-specific stat for who owns budgets and headcount by gender?
 - Is "experience capital" Zoe's own term, or does it come from a source? _Ask Zoe._
 - Dec 9: 25xTalent's 33–81% displacement-risk range comes from its market analysis, and the summary page doesn't publish the method behind the range — does it hold at occupation level, and does any hyperscaler resume gender reporting so the displacement can be counted as it happens?

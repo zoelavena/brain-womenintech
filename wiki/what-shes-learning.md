@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-26] Name her, don't label her — and check whether the seat is the chair.
+
+**🍵 What I learned:**
+- The label can undo the role model. Bailey, Kreitman & Cimpian (coverage Dec 24, catch-up; 326 children, 788 adults): a "for Girls" spinoff made **63% of children and 62–69% of adults** infer boys had already dominated the original activity, and "A girl is the champion" largely erased the participation gain a named champion ("Joan") created. Beliefs, not enrolment — but programme naming is not neutral. → [[2026-12-26|Radar]] → [[pipeline-and-education]] → [[exposure-gap]]
+- The first woman in the chair, barred from the chair. Catherine Pollard (Dec 23, catch-up) will lead the UN for **two months** as caretaker — the first woman ever to lead it — and under the Security Council text she **will not be considered** for the substantive job. → [[exposure-gap]]
+- A floor projected, a candidate gate underneath. Nirmala Sitharaman (Dec 26): India's reservation law could take women in the Lok Sabha from **74 to around 270**, while women are **<10% of candidates**. Projection, no commencement date. And the UK (draft regulations, Dec 21) is moving from publishing the pay gap to publishing **measured action** against it, first deadline April 2028. → [[workplace-policy]] → [[organizational-measurement]]
+- [[tara-chklovski|Tara Chklovski]] sharpened her line (Dec 26): thousands of women launching AI startups and getting "very, very rich off this AI revolution" — ownership, not inclusion, landing on Dec 23's 40.6%-of-businesses, 4.6%-of-revenue receipt. → [[ai-and-the-future-of-women-in-tech]]
+
+**😱 What surprised me:** That Boxing Day's four rooms all ran the same experiment. A headline label, a caretaker seat, a projected floor, an action plan — each one asks whether the visible thing (the label, the first, the number, the plan) is the powerful thing or just its lighting. Bailey's study is the one that stings: some of the language this brain celebrates may be teaching the opposite of what it says, and the fix it points to — her name, her work, no label — is embarrassingly cheap.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last — and now, is she named or merely labelled, and is the seat actually the chair? Watching: whether the FAIR Leave Act is signed inside its clock (about Dec 30), whether India's banking committee cites cost, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 
