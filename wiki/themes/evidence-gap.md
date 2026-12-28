@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "5.1"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # 🧾 The evidence gap: she's doing the work, it just doesn't count
@@ -35,6 +35,7 @@ Girl, she IS leading. She's planning, unblocking, and coaching. But it's describ
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-27 | López Ramajo et al., *JOINETECH* (Dec 27, 2026; Scopus-only bibliometric, 4,533 records, 2020–2026): AI-gender-ICT literature grows 33.15% a year, but platform-centric work anchors the centre while implicit bias, self-efficacy, motivation and retention stay peripheral, and intergenerational constructs are under 5% — the field builds fastest around the platforms, slowest around the mechanisms | ⬆️ | JOINETECH, Dec 27, 2026 |
 | 2026-12-22 | [[madeline-carr\|Madeline Carr]] & Colomer, EU Cyber Direct (Dec 2026, catch-up; 52 items, 2016–2026): women-in-cybersecurity research mostly studies women who remained — leavers inferred, not observed; entry interventions well documented, rarely evaluated; research targets individual confidence over organisational practice | ⬆️ | EU Cyber Direct, Dec 2026 |
 | 2026-12-21 | [[jennifer-jordan\|Jennifer Jordan]] et al., IMD (Dec 10, 2026, catch-up): women directors earn influence through over-preparation they must hide, connection before direction, and questions as vehicle — recognised status, not seat count, is the missing step; Nordic tenure **30% shorter** | ⬆️ | IMD, Dec 10, 2026 |
 | 2026-12-19 | Catalyst (2026; catch-up; 1,532 women, Canada/US): **40%** say AI use may make them seem less capable, **38%** risk seeming less competent for not using it, **44%** avoid disclosing AI use, nearly a third perceive women judged more negatively than men for using AI (perception measure) — the double bind, self-reported at scale, beside NBER's belief rates | ⬆️ | Catalyst, 2026 |
@@ -74,6 +75,8 @@ The fix she built is [[triple-threat-framework]]: name the overlapping skills so
 When your work isn't counted, you start doubting it. That's the confidence gap, and it isn't a personality trait. It's a reasonable reaction to working hard for years without the credit landing.
 
 ## 💭 Still brewing
+
+- Dec 27: the bibliometric map (JOINETECH, 4,533 Scopus records) puts intergenerational constructs under 5% of AI-gender-ICT research, the same week an exploratory audit priced the age imagination gap (12% vs 32%). Is age the next quiet theme — and who is studying the women who left at 45-plus, not just the ones still pictured?
 
 - Is the evidence gap mostly a *language* problem (how the work gets described) or a *visibility* problem (who sees it)? Probably both. Can we find a source that separates them?
 - Glue work → [[tanya-reilly|Tanya Reilly]]. Next, ingest the original research on non-promotable work that she cites.

@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🤖 AI and the future of women in tech
@@ -72,6 +72,7 @@ Girl, every new wave of tech is a fresh chance to get it right, and the early re
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-27 | Womafreesm *Audit 45–64* (Dec 16, 2026, catch-up; 211,001 answers, ten models): asked who holds a senior strategy job, models described women 51% of the time but averaged her at 40.7 years against his 46.7; women 45–64 were 12% of those described against 32% for men (labour stats 23% vs 22%). With identical CVs they suggested premium pay for her more often (73% vs 59%); wording of the same CV decided shortlists (85% vs 7%/8%). Exploratory, self-funded; the age-costs-her-more scoring hypothesis was not confirmed | ⬆️ | Talent Acquisition Professional on Womafreesm, Dec 24, 2026 |
 | 2026-12-26 | [[tara-chklovski|Tara Chklovski]] on ownership (Keen On America, Dec 26, 2026): "I want thousands of women to launch their AI startups and get very, very rich off this AI revolution" — the justice argument doesn't work, equality comes through economic power and women building the models. Interview argument, not new evidence; filed as a voice update landing on Dec 23's ownership illusion (40.6% of businesses, 4.6% of revenue) | ⬆️ | Keen On America, Dec 26, 2026 |
 | 2026-12-25 | EmpowerHer on Stellar (recap Dec 25, 2026; November cohort): **23 women** from Kenya, Rwanda, Nigeria and New York shipped **eight working agentic-payment products** in three weeks — CarePurse (Pidgin/English agent purchases under smart-contract limits), CareLayer (**80%** of pay-per-answer fees to verified nurses/midwives), OrderVerify (**0.01 USDC** fraud checks, M-Pesa rails). Standards tested by the women who live with the payment friction; builders heard, not seated | ⬆️ | Medium (Stallion/EmpowerHer), Dec 25, 2026 |
 | 2026-12-24 | Serena Williams on X (Dec 23, via TechTimes UK Dec 24): building an AI agent for Starfire Ventures — "I never thought I would be a builder.... But with new tech, even I can build" — announcement only, no product, tools or date disclosed. The belonging line in a famous voice, beside Empressa's measured cost-of-starting drop; Williams heard, not seated (seat question open since Nov 26) | ⬆️ | TechTimes UK, Dec 24, 2026 |

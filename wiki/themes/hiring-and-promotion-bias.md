@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-27 | Womafreesm *Audit 45–64* (Dec 16, 2026, catch-up; 211,001 AI answers, 15 recruiters in eight countries): the imagination gate — women 45–64 were 12% of the senior hires models pictured against 32% for men the same age, while identical-CV scoring favoured her on premium pay (73% vs 59%) and CV wording swamped gender in shortlists (one wording advanced 85%). 13 of 15 recruiters had heard "we're looking for someone younger" in the past year; age limits live in conversation, not vacancy text. Exploratory, self-funded; main hypothesis not confirmed | ⬆️ | Talent Acquisition Professional on Womafreesm, Dec 24, 2026 |
 | 2026-12-23 | Afrobarometer Mali dispatch AD1259 (Dec 23, 2026; Nov 2024 fieldwork; figures as reported from the dispatch): women **3%** in full-time paid work vs **12%** of men; employers preferring to hire men named by **14%** of women; post-secondary education **5% vs 11%** — beside **30%** of parliamentary seats. UK Cabinet Office (Dec 22, catch-up): digital-pay framework (GDaD) **64% male** in 2026, Extended technical group **87% male**, inside an overall pay gap at its lowest since 2017 | ⬆️ | Afrobarometer, Dec 23, 2026; UK Cabinet Office, Dec 22, 2026 |
 | 2026-12-22 | South Korea Ministry of Science and ICT 2025 survey (approved Dec 22, 2026; 5,486 institutions): women **23.9%** of the S&T workforce (+0.2, sixth straight rise), **32.2%** of new hires — but **13.2%** of management (13.1% last year), 19.2% of promotions, 13.6% of lead researchers, 11.2% leading ₩1bn+ projects; only 12 of 49 research institutions at 30%+ women | ⬆️ | ChosunBiz on Ministry of Science and ICT, Dec 22, 2026 |
 | 2026-12-21 | Big Games Industry Employment Survey 2026 (GamesBeat, Dec 21; 1,330 gender-disclosing respondents, 39 European countries): gender discrimination **36.5% of women vs 4% of men**, flat from 36.3% last year; median pay gap **17%** (€33,600 vs €40,297), narrowed partly because men's median fell more; programming **7% vs 30%**, senior **30% vs 42%** | ⬆️ | GamesBeat / Values Value / InGame Job, Dec 21, 2026 |
@@ -190,6 +191,8 @@ Even with the same experience, women are less likely to be picked. And it's gett
 The reversal after 2022 means progress isn't a ramp. It can be undone, and quietly.
 
 ## 💭 Still brewing
+
+- Dec 27: the gate before the gate. Womafreesm's Audit 45–64 (exploratory, self-funded) says models picture the senior hire as a woman half the time but six years younger, and almost never 45–64 — while scoring her identical CV *higher* on premium pay. If imagination is where she disappears, do Elass-style scoring audits (Nov 24) measure the second gate while the first one does the excluding? And does a human sponsor's picture of "who is worth considering" age the same way?
 
 - Nov 22: the competence penalty is now measured in a working engineering org (HBR, Aug 2025) — women engineers who use AI are rated 13% less competent for identical code, vs 6% for men, and the harshest judges are male non-adopters. Open: does the penalty show up in promotion data, or only in peer ratings? And does the LeanIn praise gap (men 27% more likely to be praised for AI use) mean the same mechanism is already shaping who gets seen as promotable?
 - Dec 7: the penalty now has a seventh room, and it's a machine. Keita et al. (arXiv, Nov 27) show five LLMs pricing male-coded résumés 0.98–2.82% higher on identical qualifications — the screener that reads the name before a human does — and the MDPI systematic review (Dec 3) says the whole pipeline has been studied everywhere except the top: no study on senior-executive or board selection, and the cumulative effect across stages untested. The layoff split held too: women were ~45% of US tech cuts in H1 2026, the same shape as 2023, so the cuts are not a one-wave artifact. Open: does the LLM salary gap show up in real hiring tools, and does anyone test the vendors' mitigation claims?

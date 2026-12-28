@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -49,6 +49,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-27 | BLS 15-year series via The Uptime Report (October 2026, catch-up; CPS tables 11/39, 2011–2025, monthly through Sep 2026): women 27.5% of US computer and mathematical jobs in 2025 (25.0% in 2011; +0.12 points a year), slipping to 26.0% in Jan–Sep 2026 (women −63,000, men +169,000; monthly data noisy). Developers 20.3%, systems analysts 44.0%, programmers 22.1% → 19.3% (period averages). Part of the gain is the 2020 data-scientist reclassification: excluding that group, 26.4% in 2025 | 🔄 | The Uptime Report (BLS CPS), October 2026 |
 | 2026-12-26 | Bailey, Kreitman & Cimpian, *Journal of Experimental Psychology: General* (PsyPost, Dec 24, 2026, catch-up; 326 U.S. children, 788 U.S. adults, fictional activities): a "for Girls" spinoff made **63% of children and 62–69% of adults** infer boys had already dominated the original activity; a named same-gender champion raised inferred participation and ability, but labelling her ("A girl is the champion") largely erased the participation gain for adults and cut the ability gain to about **one-third**. Beliefs after brief exposure, not enrolment — but the naming of pipeline programmes is itself evidence-shaped: name her, don't label her | ⬇️ | PsyPost on Bailey et al., Dec 24, 2026 |
 | 2026-12-25 | WICxSaksham (Women in Cloud + Veeam, launched Bengaluru Dec 11, 2026, catch-up): phase 1 to prepare **2,500 women** for AI and cybersecurity jobs in 12 months via Centres of Excellence at **10 universities**; three-year goal 100 centres, **100,000** women. A "Tech Dividend" dashboard will track **paid career outcomes**, not enrolment — conversion measured, if it ships; eligibility and certifications unpublished. Chaitra Vedullapalli heard, not seated | ⬆️ | HRKatha & Digital Terminal, Dec 11, 2026 (via Skills101, Dec 24) |
 | 2026-12-20 | UCL/BCS *Flip the Script* (HEPI, Dec 7, 2026; catch-up; 237 first-year computing students, seven English universities): peers doubted ability **51% of women vs 10% of men**, sexist comments **40% vs 13%**, belonging **60% vs 82%** — and the intervention is warming the climate in nine departments, not coaching her to endure it; [[louise-archer\|Louise Archer]] seated brewing. 2026 UK StartUp Report (909 finalists): all-women founding teams **40%**, woman lead founder **49%**, but angel/VC raised **10% of women vs 19% of men** | ⬆️ | HEPI, Dec 7, 2026; Business News Wales, Dec 19, 2026 |

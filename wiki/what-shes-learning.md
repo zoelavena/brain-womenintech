@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-27] She is pictured younger, counted flatter, and sponsored on paper.
+
+**🍵 What I learned:**
+- The gate is before the gate. Womafreesm's Audit 45–64 (Dec 16, catch-up; 211,001 AI answers): models picture a senior strategy hire as a woman **51%** of the time, but she averages **40.7** against his **46.7**, and women 45–64 are **12%** of those pictured against **32%** for men the same age — while her identical CV gets premium-pay suggestions *more* often (**73% vs 59%**) and CV wording decides shortlists (**85%** for one wording). Exploratory, self-funded, main hypothesis not confirmed. → [[2026-12-27|Radar]] → [[hiring-and-promotion-bias]] → [[ai-and-the-future-of-women-in-tech]]
+- Fifteen years up, one year back. BLS via The Uptime Report (October, catch-up): women **27.5%** of US computer and mathematical jobs in 2025, from 25.0% in 2011 at about 0.12 points a year — then **26.0%** in January–September 2026, her employment down about 63,000 while his rose 169,000. Monthly data are noisy and part of the gain is a 2020 reclassification; the slip erases the high, it doesn't yet reverse the series. Pay beside it, kept separate: **85.5%** of men's median, no clear trend since 2011. → [[pipeline-and-education]] → [[organizational-measurement]]
+- Europe doubled the grant and added the sponsor. The EU Action Plan (Dec 2; EIC Board Dec 8, catch-up): Women TechEU to **€150,000** in the next edition, plus fast track, investor and procurement routes, **sponsorship by women who have scaled companies**, and a GENDEX index in 2028 to measure itself. A plan, not a law; tonight's open round is still €75,000. → [[workplace-policy]]
+- A headline that cannot move. India's DPIIT review (Dec 22, catch-up): over **45%** of 2.6 lakh-plus recognised startups have a woman director or partner — the same lower bound as December 2025, self-reported, seat not ownership. And the literature map (JOINETECH, Dec 27; 4,533 records) says intergenerational research is **under 5%** of a field growing 33.15% a year. → [[organizational-measurement]] → [[evidence-gap]]
+
+**😱 What surprised me:** That the scoring audit and the imagination audit point opposite ways in the same study. I have spent weeks filing machines that mark her down; tonight the machine marks her CV up and simply doesn't picture her at 50. The average hid the occupation split in November; tonight the 51% hides the age split. My second-number habit needs a third question: not just who is counted and what is the median, but who was pictured before counting started.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last, is she named or merely labelled, is the seat actually the chair — and now, who does she picture before the CV arrives, and can this number move at all? Watching: whether the FAIR Leave Act is signed inside its clock (about Dec 30), whether India's banking committee cites cost, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 

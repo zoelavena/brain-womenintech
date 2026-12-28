@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-27 | Two rulers that cannot move: DPIIT year-end review (Dec 22, 2026, catch-up) repeats over 45% of India's 2.6 lakh-plus recognised startups having at least one woman director or partner — the same lower bound as Dec 2025, self-reported, seat not ownership share. And the BLS series (October 2026, catch-up) separates the rulers: representation 27.5% of US computer/math jobs in 2025, pay 85.5% of men's full-time median weekly earnings ($1,828 vs $2,138), no clear pay trend since 2011 | 🔄 | Economic Times on DPIIT, Dec 22, 2026; The Uptime Report (BLS), October 2026 |
 | 2026-12-26 | UK equality action plans, draft regulations (Littler via Legal 500, Dec 21, 2026, catch-up): large employers to publish **at least two steps** — one on the gender pay gap, one on menopause support — with how progress will be demonstrated, senior approval, publication for at least **three years**, annual progress reviews, first deadline **4 April 2028** if in force by April 2027; plus an eight-month equal-pay procedure review (launched Dec 16) on proactive pay disclosure and the material-factor defence. Draft stage, updating Dec 9's "intended for 2027": from publishing the gap to publishing measured action against it | ⬆️ | Legal 500 / Littler, Dec 21, 2026 |
 | 2026-12-25 | UK Valuation Office Agency pay report 2026 (Mar 31, 2026 snapshot; 4,273 staff; catch-up): mean gap **6.0% → 3.3%**, median **0%**, mean bonus gap **23.8% → 14.9%** — her mean rose £20.79 → £21.42, his nearly flat. But women's share fell **51.1% → 49.8%** (men +210, women +108), lowest-quartile women **−4.3 points**, top-quartile **+1.8**. Last separate report before HMRC integration — the ruler retires into a bigger denominator | 🔄 | GOV.UK (VOA), Dec 2026 |
 | 2026-12-24 | Canada pay ruler (RemoteLaws computation from Statistics Canada table 14-10-0063-01, Dec 24; average hourly, all employees): Canada **10.6%** Nov 2026, **11.7%** 12-month average; **Alberta widest province at 19.2%** (12-month); widest industry **professional, scientific and technical services 21.9%**; age **16.0%** at 55+ vs 6.8% at 15–24. WINS LIST (Dec 23; 40 weeks tracked): at-least-one-woman-founder share **49%** of US venture dollars vs all-women **0.7%**, median raise **$9.3M** flat; Anthropic Series H **72%** of tracked founder dollars — headline share and typical raise are different rulers | 🔄 / ⬆️ | RemoteLaws / Statistics Canada, Dec 24, 2026; WINS LIST, Dec 23, 2026 |
@@ -116,3 +117,5 @@ _No guests here yet. Look for stories of women who didn't know what it took to g
 ## 🔗 Connected tea
 
 [[five-whys-tree]] · [[triple-threat-framework]] · [[evidence-gap]]
+
+- Dec 27: India's over-45% woman-director-or-partner headline is the same lower bound as a year ago, self-reported, with no operating-status or ownership-share split. A number that cannot move cannot acquit or convict — what would DPIIT have to publish (exact share, ownership, still operating) for this to become a ruler instead of a headline?
