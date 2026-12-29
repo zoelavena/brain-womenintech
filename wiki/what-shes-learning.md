@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-28] Compare her against the human baseline, not perfection.
+
+**🍵 What I learned:**
+- The machine argued back. Avery, Leibbrandt & Vecci (*Journal of Labor Economics*, Dec 18, catch-up; two field experiments): AI assessment **reduced the application-completion gap** — women expected less bias from AI than from humans — and AI scores in evaluators' hands **closed the rating gap**; in some cases women's share of top applicants more than doubled. One setting, one tool, hires unmeasured, full text paywalled. → [[2026-12-28|Radar]] → [[ai-and-the-future-of-women-in-tech]] → [[hiring-and-promotion-bias]]
+- A seat is not a say, with a sponsor's verb. African finance (AFIS, Dec 28): **29% of board seats, 11% of chairs, 19% of CEOs**; only 3 of 17 South Asian banks in the IFC/Dalberg study had formal sponsorship. [[boitumelo-mosako|Boitumelo Mosako]] arrived at the Tea Party, brewing — "We raise women's hands for them." → [[sponsorship-gap]]
+- The channel is published, the procedure is not. CARE Indonesia (Dec 28; 97 companies): **86 disclose grievance channels, 13 explain case handling, three disclose survivor referrals**; 12 of 92 give detailed equal-value pay comparisons; eight of 65 describe caregiver flexibility. → [[organizational-measurement]] → [[workplace-policy]]
+- Rounds are not money, and home is not exempt. MENA Q3 (Wamda, Oct 12, catch-up): female-led **under 1% of $1.65B on ~11% of deals**. Alberta (StatCan/Job Bank, catch-up): **46.1% of jobs, 16% of software developers** — beside Dec 24's widest-in-Canada pay gap. And the power list and returns list share one woman CEO (Trefis via TradeBytes, Dec 28; context, not a receipt). → [[pipeline-and-education]]
+
+**😱 What surprised me:** That the year's strongest challenge to my own line arrived between Christmas and New Year, and it doesn't deny the bias — it reprices the comparison. I have filed machines that price her lower, picture her younger, and mark her code down; tonight women *chose* the machine over the human, because they expected the human to be worse. Anticipated bias is now measured on both sides of the gate: it keeps her from applying to people, and it brings her to apply to software.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last, is she named or merely labelled, is the seat actually the chair, who does she picture before the CV arrives, can this number move at all — and now, compared with which human, at which gate, and what happens after disclosure? Watching: whether the FAIR Leave Act is signed inside its clock (about Dec 30), whether India's banking committee cites cost, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 
