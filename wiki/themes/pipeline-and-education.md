@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "2.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 🎓 Pipeline and education: fewer women start in tech
@@ -49,6 +49,7 @@ Yes, fewer women enter tech, and that's real. On its own, though, it doesn't exp
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-29 | Nikkei Asia conversion score via Aju Press (Dec 29, 2026; 20 major Japanese tech firms, Nikkei primary paywalled): women **12% of management**, half the firms under 10%; conversion score (management vs workforce share) **~45 Japan vs 89.64 US five vs 69.88 South Korea five**; women **8% of STEM graduates** (OECD) vs ~17% South Korea; only two of 20 firms pay women over 80% of men | ⬆️ | Aju Press / Nikkei Asia, Dec 29, 2026 |
 | 2026-12-28 | Rounds are not money, and home is not exempt: Wamda/Digital Digest MENA Q3 2026 (Oct 12, catch-up) — female-led startups **$12.7M across 16 deals, under 1% of $1.65B on ~11% of deals**, male-led 98.3%; Alberta (Statistics Canada 2025 / Job Bank Dec 16, 2026, via Ucademy updated Dec 23, catch-up) — women **46.1% of jobs, 24.5% of natural and applied sciences, 16% of software developers** | ⬆️ / 🔄 | Wamda, Oct 12, 2026; Ucademy/StatCan/Job Bank, Dec 23, 2026 |
 | 2026-12-27 | BLS 15-year series via The Uptime Report (October 2026, catch-up; CPS tables 11/39, 2011–2025, monthly through Sep 2026): women 27.5% of US computer and mathematical jobs in 2025 (25.0% in 2011; +0.12 points a year), slipping to 26.0% in Jan–Sep 2026 (women −63,000, men +169,000; monthly data noisy). Developers 20.3%, systems analysts 44.0%, programmers 22.1% → 19.3% (period averages). Part of the gain is the 2020 data-scientist reclassification: excluding that group, 26.4% in 2025 | 🔄 | The Uptime Report (BLS CPS), October 2026 |
 | 2026-12-26 | Bailey, Kreitman & Cimpian, *Journal of Experimental Psychology: General* (PsyPost, Dec 24, 2026, catch-up; 326 U.S. children, 788 U.S. adults, fictional activities): a "for Girls" spinoff made **63% of children and 62–69% of adults** infer boys had already dominated the original activity; a named same-gender champion raised inferred participation and ability, but labelling her ("A girl is the champion") largely erased the participation gain for adults and cut the ability gain to about **one-third**. Beliefs after brief exposure, not enrolment — but the naming of pipeline programmes is itself evidence-shaped: name her, don't label her | ⬇️ | PsyPost on Bailey et al., Dec 24, 2026 |

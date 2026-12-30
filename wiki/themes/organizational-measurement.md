@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.3"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 🗺️ Organizational measurement: companies don't make the path visible
@@ -53,6 +53,7 @@ More people are *unsure* whether they can advance where they are than people who
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-29 | Finland (Chamber of Commerce via Helsinki Times, Dec 29, 2026): executive share at a record **34%** while the CEO count is **12 (9%)** — the operations share (**19%**) is the number that predicts the top job; Grace Papers via SMBtech (Dec 29; 173 managers, 260 parents, Australia): **75% of managers vs 48% of parents** call post-leave progression equitable — read pay/representation data as leading indicators, not complaint counts | ⬆️ | Helsinki Times, Dec 29, 2026; SMBtech / Grace Papers, Dec 29, 2026 |
 | 2026-12-28 | Disclosure without follow-through, twice: CARE Indonesia *Purple Index 2026* (Dec 28, 2026; 97 companies) — 86 disclose grievance channels, **13 explain case handling, three disclose survivor referrals**, 12 of 92 give detailed equal-value pay comparisons; and Trefis via TradeBytes (Dec 28, secondary — context, not a receipt): the women-CEO returns top ten and Fortune's power list share **one name**, Lisa Su and Jayshree Ullal top on returns | ⬆️ / 🔄 | CARE Indonesia, Dec 28, 2026; TradeBytes/Trefis, Dec 28, 2026 |
 | 2026-12-27 | Two rulers that cannot move: DPIIT year-end review (Dec 22, 2026, catch-up) repeats over 45% of India's 2.6 lakh-plus recognised startups having at least one woman director or partner — the same lower bound as Dec 2025, self-reported, seat not ownership share. And the BLS series (October 2026, catch-up) separates the rulers: representation 27.5% of US computer/math jobs in 2025, pay 85.5% of men's full-time median weekly earnings ($1,828 vs $2,138), no clear pay trend since 2011 | 🔄 | Economic Times on DPIIT, Dec 22, 2026; The Uptime Report (BLS), October 2026 |
 | 2026-12-26 | UK equality action plans, draft regulations (Littler via Legal 500, Dec 21, 2026, catch-up): large employers to publish **at least two steps** — one on the gender pay gap, one on menopause support — with how progress will be demonstrated, senior approval, publication for at least **three years**, annual progress reviews, first deadline **4 April 2028** if in force by April 2027; plus an eight-month equal-pay procedure review (launched Dec 16) on proactive pay disclosure and the material-factor defence. Draft stage, updating Dec 9's "intended for 2027": from publishing the gap to publishing measured action against it | ⬆️ | Legal 500 / Littler, Dec 21, 2026 |

@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-29 | The floor moved in three countries: Taiwan (promulgated Dec 2, 2026, effective Jan 1, 2027, catch-up) — maternity **8→14 weeks**, paternity **7→14 days**, parental leave to age nine, "6+3" allowance paying for sharing, 200% childcare tax deduction; Lebanon Law No. 93 (Dec 15, catch-up) — maternity **10→14 weeks full pay**, fathers 10 days, nursery duty awaiting decree; Germany AGG reform (Bundestag Dec 17, catch-up, not yet law) — caregiving a protected characteristic, AI decisions expressly covered, claim window two→four months | ⬆️ | Winkler Partners, Dec 29, 2026; Rassi Law, Dec 29, 2026; MTR Legal, Dec 20, 2026 |
 | 2026-12-28 | CARE Indonesia *Purple Index 2026* (Dec 28, 2026; 2025 reports, 97 companies): grievance channels disclosed by 86, case-handling explained by 13, survivor referral pathways by three — the channel is published, the procedure is not; undisclosed practice may exist, the release says so | ⬆️ | CARE Indonesia, Dec 28, 2026 |
 | 2026-12-27 | EU Action Plan for Women in Research, Innovation and Startups (published Dec 2, 2026; EIC Board statement Dec 8, catch-up): Women TechEU doubled to €150,000 per start-up in the next edition, redesigned beyond funding — EIC Accelerator fast track, investor/customer/procurement routes, alumni network and sponsorship by women who have scaled companies; IP support, a €100,000 quantum prize, and the GENDEX Gender Equality Innovation Index in 2028. A plan, not a law; the current €75,000 round is still the open one | ⬆️ | European Innovation Council, Dec 8, 2026 |
 | 2026-12-26 | India's reservation arithmetic, stated by the finance minister (Sambad English, Dec 26, 2026): Nirmala Sitharaman projected women in the Lok Sabha rising from **74 to around 270** under the Nari Shakti Vandan Adhiniyam, against women as nearly half the electorate but **<10% of candidates** and **<14% of members** — projection, no commencement date announced; her labour-force baseline is not filed pending a primary PLFS check. UK draft equality action plan regulations (Dec 21, catch-up) also land here: measured action, senior sign-off, three-year clock | ⬆️ | Sambad English, Dec 26, 2026; Legal 500 / Littler, Dec 21, 2026 |

@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-29] The floor moved in three countries; the conversion chair didn't.
+
+**🍵 What I learned:**
+- She is in the workforce, not converted. Nikkei Asia via Aju Press (Dec 29; 20 Japanese tech firms): women **12% of management**, conversion score **~45 against 89.64 for five US firms and 69.88 for five South Korean**; only two firms pay women over 80% of men. Finland the same night (Chamber of Commerce): record **34% of executive management, 41% of appointments — and 9% of CEOs**, because business-operations leadership is **19%**. → [[2026-12-29|Radar]] → [[pipeline-and-education]] → [[hiring-and-promotion-bias]]
+- Fourteen weeks, twice, with different machinery. Taiwan (promulgated Dec 2, effective Jan 1, 2027): maternity **8→14 weeks**, paternity doubled, and a "6+3" allowance that only unlocks when **both** parents take six months. Lebanon Law No. 93 (Dec 15): **10→14 weeks at full pay**, fathers 10 days, a nursery duty whose decree — and price — doesn't exist yet. → [[workplace-policy]] → [[caregiving-and-social-norms]]
+- Caregiving becomes a protected characteristic, and the algorithm doesn't wash your hands. Germany's AGG reform (Bundestag Dec 17, not yet law): family caregiving protected, AI decisions expressly covered, claim window doubled. Beside yesterday's Avery challenge, the legal answer is forming: compare the machine to the human, and the employer still owns the output. → [[ai-and-the-future-of-women-in-tech]]
+- The perception split inside the room. Grace Papers (Dec 29; 173 managers, 260 parents): **75% of managers vs 48% of parents** call post-leave progression equitable, just as AI restructures decide who gets redeployed and promoted. Prue Gilbert heard, not seated. → [[organizational-measurement]]
+
+**😱 What surprised me:** That the year's last week is writing floors faster than ceilings move. Three countries expanded care entitlements or protections in December while two leadership rulers — Japan's 12%, Finland's 9% of CEOs — sat exactly where the feeder chairs predict. Taiwan's design is the one I keep turning over: it doesn't just grant leave, it pays extra only when the leave is shared. Most policy I've filed this month grants her time; this one prices his.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last, is she named or merely labelled, is the seat actually the chair, who does she picture before the CV arrives, can this number move at all, compared with which human at which gate, what happens after disclosure — and now, does the entitlement price sharing, or only grant her time? Watching: whether the FAIR Leave Act is signed by its Dec 30 deadline, whether India's banking committee cites cost, whether Saksham's dashboard ever publishes a paid-outcome number, and whether Germany's Bundesrat lets the caregiving characteristic through.
 
 ---
 
