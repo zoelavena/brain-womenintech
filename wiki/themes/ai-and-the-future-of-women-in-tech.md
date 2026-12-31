@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.1"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🤖 AI and the future of women in tech
@@ -72,6 +72,7 @@ Girl, every new wave of tech is a fresh chance to get it right, and the early re
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-30 | Capgemini *Gender and leadership* (Oct 8, 2025, catch-up; 2,750 leaders, 11 countries): >3/4 agree women as effective as men, confidence at parity (58% vs 59%), but men more likely to see AI/automation as "inherently masculine" while women see it gender-neutral; 53% of women leaders report pay bias (perceived). PwC AI Jobs Barometer (Jun 15, 2026, catch-up; 1B+ ads): AI-exposed entry-level roles 7x more likely to require senior skills, seniorised openings +35% since 2019 vs −10% other entry-level (postings, no gender split). PwC Hopes and Fears (Sep 29, 2026, catch-up; 49,364 workers, no gender split): L&D access 59% → 51%, two in five engine-room workers | ⬆️ | Capgemini, Oct 8, 2025; PwC, Jun 15 & Sep 29, 2026 |
 | 2026-12-29 | The employer owns the machine's output: Germany's AGG reform (Bundestag Dec 17, 2026, catch-up, not yet law) expressly covers automated/AI decisions — technical systems do not remove responsibility — beside Dec 28's Avery challenge on the human baseline; Grace Papers via SMBtech (Dec 29) warns AI restructures decide redeployment/promotion while parents on leave are out of the room (**75% of managers vs 48% of parents** call post-leave progression equitable) | ⬆️ | MTR Legal, Dec 20, 2026; SMBtech / Grace Papers, Dec 29, 2026 |
 | 2026-12-28 | Avery, Leibbrandt & Vecci, *Journal of Labor Economics* (Dec 18, 2026, catch-up; two field experiments in tech recruitment, abstract/author page — full text paywalled): AI assessment **reduced the application-completion gender gap** (anticipated bias: women expected less bias from AI than humans) and AI scores given to evaluators **closed the assessment gap**; combined, in some cases more than doubling women's share of top applicants; the tool would need to be substantially biased against women to fall below the no-AI baseline — a challenge to the bias-baked-in line, one setting and one tool, hires not measured | ⬇️ | Avery et al., Dec 18, 2026 |
 | 2026-12-27 | Womafreesm *Audit 45–64* (Dec 16, 2026, catch-up; 211,001 answers, ten models): asked who holds a senior strategy job, models described women 51% of the time but averaged her at 40.7 years against his 46.7; women 45–64 were 12% of those described against 32% for men (labour stats 23% vs 22%). With identical CVs they suggested premium pay for her more often (73% vs 59%); wording of the same CV decided shortlists (85% vs 7%/8%). Exploratory, self-funded; the age-costs-her-more scoring hypothesis was not confirmed | ⬆️ | Talent Acquisition Professional on Womafreesm, Dec 24, 2026 |

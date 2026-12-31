@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "3.3"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🍼 Caregiving and social norms: stepping away costs her more
@@ -40,6 +40,7 @@ Women are 4x as likely as men to take a career break for full-time parenting, an
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-30 | FAIR Leave Act signed Dec 30, 2026: spouses at the same employer no longer share one 12-week FMLA cap for a new child or a seriously ill parent (26-week servicemember cap also repealed) — each holds their own entitlement, still unpaid. Beside Taiwan's "6+3" (Dec 29): Taiwan pays extra only when leave is shared; the US stops penalising sharing an employer and pays nothing either way | ⬆️ | Workers' Rights News / White House, Dec 30, 2026 |
 | 2026-12-29 | Care written into entitlement and into anti-discrimination law: Taiwan's "6+3" (extra three months only when both parents take six) and Lebanon's 14 weeks full pay plus nursery duty (both Dec 2026, catch-ups); Germany makes **performance of family caregiving responsibilities** a protected characteristic (Bundestag Dec 17, not yet law); Grace Papers (Dec 29; 173 managers, 260 parents): **75% vs 48%** on whether post-leave progression is equitable | ⬆️ | Winkler Partners, Dec 29, 2026; Rassi Law, Dec 29, 2026; MTR Legal, Dec 20, 2026; SMBtech, Dec 29, 2026 |
 | 2026-12-28 | CARE Indonesia (Dec 28, 2026): of 65 companies reporting parental leave policies, **eight** described flexible arrangements for employees with caregiving responsibilities — leave on paper, flexibility mostly unreported | ⬆️ | CARE Indonesia, Dec 28, 2026 |
 | 2026-12-24 | Canada EI adoption benefit in force Dec 13, 2026 (ESDC, announced Dec 10, catch-up): **15 additional shareable weeks** at 55% for adoption/surrogacy parents — parity with birth parents' 15 maternity weeks — ~**1,700 families/year** expected; federally regulated staff also get 16 weeks' job-protected placement leave. Parity written into the entitlement, beside Dubai's 90-vs-7 asymmetry (Dec 23) | ⬆️ | Government of Canada (ESDC), Dec 10, 2026 |

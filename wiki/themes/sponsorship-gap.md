@@ -3,7 +3,7 @@ type: theme
 status: spilled
 why_id: "4.5"
 sources: ["[[toast-gender-equity-2026]]"]
-updated: 2026-12-11
+updated: 2026-12-30
 ---
 
 # 📣 The sponsorship gap: no one is advocating for her in the room
@@ -48,6 +48,7 @@ Okay so, this is where Zoe's original Five Whys research kept landing. When prom
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-30 | ICTC *Gender Equity in Canada's Tech Ecosystem* (May 2022, catch-up via CCWESTT; entry-/mid-level talent): women <30% of roles, 15% of senior leadership, and **lack of executive sponsorship named as a progression blocker** — Canada's own 2022 baseline for the sponsorship thesis, filed tonight once the report was dated (skipped Dec 12 as undated) | ⬆️ | ICTC via CCWESTT, May 2022 |
 | 2026-12-28 | AFIS African finance (Dec 28, 2026; eight markets, four sub-industries): women 29% of board seats, ~a third of executive board seats, **11% of chairs, 19% of CEOs**; IFC/Dalberg South Asia: only **3 of 17 banks** had a formal sponsorship programme, half had no promotion targets. [[boitumelo-mosako\|Boitumelo Mosako]] seated brewing — "We raise women's hands for them" | ⬆️ | AFIS, Dec 28, 2026 |
 | 2026-12-16 | [[komal-salvi\|Komal Salvi]] (She & Success, Dec 16, 2026): "Sponsorship, not just mentorship. Bring women forward for stretch roles" — plus early P&L/revenue/operations exposure, published promotion criteria, standard flexibility; credits bosses who trusted her with P&L and product/tech teams. Seated brewing, builder | ⬆️ | She & Success, Dec 16, 2026 |
 | 2026-12-15 | [[sabah-corm\|Sabah Corm]] (ICONIC Episode, Dec 15, 2026): Arab countries graduate women at 34–57% of STEM (UNESCO, as cited) yet GCC boards sit at 7% women; loss happens manager → director; "A mentor talks to you. A sponsor talks about you, when you are not in the room" — her fix is formal sponsorship with senior leaders measured on progression, managers assessed on retention, P&L rotations | ⬆️ | ICONIC Episode, Dec 15, 2026 |

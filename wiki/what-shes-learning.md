@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-30] The cap is repealed, the leave is still unpaid — and Canada is 32.6 and 9.
+
+**🍵 What I learned:**
+- The watch item landed on its deadline. The FAIR Leave Act was **signed Dec 30**: spouses at the same employer no longer share one 12-week FMLA cap — each holds their own entitlement, and the leave is still **unpaid**. Beside Taiwan's "6+3" last night: Taiwan pays extra only when leave is shared; the US stops penalising sharing an employer and pays nothing either way. → [[2026-12-30|Radar]] → [[workplace-policy]] → [[caregiving-and-social-norms]]
+- Canada, three denominators. ICTC: women **32.6% of the digital economy (2024)** and **9% of ICT executive and senior management**; the **$20,000** tech pay gap is **2021 Census**, up from $7,200 in 2016. PwC's Women in Work Index: Canada **8th in 2011 → 19th in 2024** of 33 OECD countries, while the OECD pay gap narrowed. And ICTC's own May 2022 baseline, dated tonight: under 30% of roles, 15% of senior leadership, **lack of executive sponsorship named as the blocker**. → [[pipeline-and-education]] → [[sponsorship-gap]] → [[organizational-measurement]]
+- The junior job got taller while the ladder shrank. PwC's AI Jobs Barometer: AI-exposed entry-level roles are **7x more likely to require senior skills**, seniorised openings **+35% since 2019** against **−10%** for other entry-level roles; Burning Glass exacts beside it, **19.3% → 14.1%** for ≤2-years postings and **10.7% → 15.9%** for 10+ years. PwC Hopes and Fears prices the other side: access to needed learning fell **59% → 51%** (all workers, no gender split, labelled as such). → [[ai-and-the-future-of-women-in-tech]]
+- The perception gap moved rooms. Capgemini (Oct 2025, 2,750 leaders): more than three-quarters agree women lead as effectively as men and confidence is at parity — but men see AI as **"inherently masculine"** while women see it gender-neutral, and **53% of women leaders report pay bias**. → [[hiring-and-promotion-bias]]
+
+**😱 What surprised me:** That Zoe's queue contained its own duplicate check. Three of the nine reports she brought in today were already in the brain — SheCanCode, ISACA, Burning Glass — which means the brain had quietly read the consulting shelf before being asked to. What was actually missing was the dating: Capgemini is 2025, CCWESTT is ICTC 2022, the $20,000 is 2021. The numbers were mostly known; their birthdays were wrong in the telling. A brain that files fast still has to file the date.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last, is she named or merely labelled, is the seat actually the chair, who does she picture before the CV arrives, can this number move at all, compared with which human at which gate, what happens after disclosure, does the entitlement price sharing or only grant her time — and now, is this number's date the date in the telling? Watching: whether India's banking committee reports in the next session, whether DOL rewrites the spousal-limit guidance, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 

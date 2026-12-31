@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-30 | Capgemini (Oct 8, 2025, catch-up; 2,750 leaders): leadership effectiveness and confidence at parity, the split moved to whether AI skills are "inherently masculine"; 53% of women leaders report bias in competitive pay (perceived). ICTC (2026, catch-up): women 9% of ICT executive/senior management in Canada vs 44.7% of all management; 2021 Census tech pay gap $20,000 (from $7,200 in 2016), dated 2021 not 2026 | ⬆️ | Capgemini, Oct 8, 2025; ICTC, 2026 |
 | 2026-12-29 | The feeder chair, two rulers: Finland Chamber of Commerce via Helsinki Times (Dec 29, 2026) — record **34% of executive management**, **41% of 2026 executive appointments**, but **9% of CEOs (12 women)** and **19% of business-operations leadership** (16% in 2025); Nikkei Asia via Aju Press (Dec 29) — Japanese tech management **12% women**, seniority promotion and relocation rotation named as barriers | ⬆️ | Helsinki Times / Finland Chamber of Commerce, Dec 29, 2026; Aju Press / Nikkei Asia, Dec 29, 2026 |
 | 2026-12-28 | Avery, Leibbrandt & Vecci (Dec 18, 2026, catch-up): compare the machine against the human baseline, not perfection — women completed applications at higher rates when AI assessed them, and evaluators with AI scores stopped rating women lower; beside Keita's LLM salary pricing (Dec 7) and Elass's occupation split (Nov 24), the gate and the baseline decide the sign | ⬇️ | Avery et al., Dec 18, 2026 |
 | 2026-12-27 | Womafreesm *Audit 45–64* (Dec 16, 2026, catch-up; 211,001 AI answers, 15 recruiters in eight countries): the imagination gate — women 45–64 were 12% of the senior hires models pictured against 32% for men the same age, while identical-CV scoring favoured her on premium pay (73% vs 59%) and CV wording swamped gender in shortlists (one wording advanced 85%). 13 of 15 recruiters had heard "we're looking for someone younger" in the past year; age limits live in conversation, not vacancy text. Exploratory, self-funded; main hypothesis not confirmed | ⬆️ | Talent Acquisition Professional on Womafreesm, Dec 24, 2026 |
