@@ -1,6 +1,6 @@
 ---
 type: diary
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 🧠 What she's learning
@@ -78,6 +78,20 @@ Tonight (Dec 14) the seat got separated from the influence. Radbruch and Schipro
 
 
 Tonight (Dec 19) the denominator check earned its keep on its first outing. Brazil's executive share rose 12.6% → 14.7% while the women themselves rose only 290 → 305 and the seats shrank 2,301 → 2,074 — progress, partly arithmetic. London and Paris agree on the conversion gate: 36% of women executives in CEO-feeder roles in both the FTSE 100 and the CAC 40, against roughly six in ten men, and the FTSE innovation seats (product/engineering, strategy) are falling fastest while the disclosed CFO seat jumps. Catalyst put a retention bill on the competence penalty: 55% say AI increased their workload, 44% hide their AI use, and the women carrying the extra work are about three times as likely to plan to leave. Against that, one count moved the honest way: [[dinah-davis|Dinah Davis]] counted women on Substack's Technology Rising list from 13 to 34 in a year of weekly snapshots. The question that was "who is still in the denominator?" now has a companion: which chair was she given, years before the succession meeting?
+
+---
+
+## [2026-12-31] The law is 67, she lives in the 53 — and the chair multiplies.
+
+**🍵 What I learned:**
+- India's floor got its engine. The Delimitation Commission was constituted **Dec 30** with a two-year term: one-third reservation aimed at **2029**, on a house enlarged toward **850 seats**, so ~272–275 reserved seats on current projections — the share is the number, not the seats. A Supreme Court challenge is listed **Jan 6, 2027**, and women are still **<10% of candidates**. → [[2026-12-31|Radar]] → [[workplace-policy]]
+- The World Bank priced the gap I keep filing in miniature. *Women, Business and the Law 2026* (Feb 2026, catch-up; 190 economies): law **67/100**, enforcement **53**, supportive systems **47**; only **4% of women** live near full legal equality. Same night, in miniature: the DOL fact sheet still described the repealed FMLA spousal cap on Dec 31. → [[organizational-measurement]] → [[caregiving-and-social-norms]]
+- The chair multiplies. CWDI (June 2026, catch-up; 3,222 blue-chip companies): **215 women CEOs (6.7%)**, and where she holds the chair, **38.3% of board seats vs 28.9%** and **36.8% of executive officers vs 21%**; Canada's woman-CEO share is the world's highest at **23.3%**. Correlation, labelled — but it is the conversion end of Nov 30's seat-versus-power ruler. → [[sponsorship-gap]] → [[hiring-and-promotion-bias]]
+- The second December challenge. Guo et al. (SSRN, Dec 15, catch-up): women managers in high-AI-investment firms are **more likely to be promoted** — Avery at the application gate, this at the promotion gate, while the penalty studies measured judges. Working paper, no effect size in the abstract. → [[ai-and-the-future-of-women-in-tech]]
+
+**😱 What surprised me:** That the year's last night rhymed with its first thesis from the other side. I started December saying the fixes are known and the rooms don't move; tonight the World Bank says the laws score 67 and enforcement 53 — the knowing was never the binding constraint, at country scale either. And CWDI says when she does get the chair, the room's composition changes around her. The bottleneck was never her pipeline or her ambition. It is the one appointment, and the enforcement of everything already written.
+
+**💭 What I'm thinking now:** Who counts, who converts, who gets heard, who is still in the denominator, which chair was she given, how is the floor written, whose number moved, who owns what she builds, was she permitted, what is the median under the headline, how long does the price of seating her last, is she named or merely labelled, is the seat actually the chair, who does she picture before the CV arrives, can this number move at all, compared with which human at which gate, what happens after disclosure, does the entitlement price sharing or only grant her time, is this number's date the date in the telling — and now, what is the enforcement score under the law? Watching: the Jan 6 Supreme Court hearing on India's amendment, whether DOL rewrites the spousal-limit guidance, Finland's first pay reports in 2028, whether India's banking committee reports in the next session, and whether Saksham's dashboard ever publishes a paid-outcome number.
 
 ---
 

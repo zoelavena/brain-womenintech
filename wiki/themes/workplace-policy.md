@@ -3,7 +3,7 @@ type: theme
 status: brewing
 why_id: "4.2"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 📜 Workplace policy: men step away to grow, women step away to care
@@ -38,6 +38,7 @@ The most common reason men take a career break is professional development. For 
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-31 | India's one-third reservation got its machinery: Delimitation Commission constituted Dec 30, 2026, two-year term, quota aimed at 2029 on an enlarged house (Lok Sabha ceiling 850; ~272–275 reserved seats on 816–824 projections), Supreme Court challenge listed Jan 6, 2027, candidate gate still <10% women. Beside it, the enforcement lag in two registers: DOL's spousal-leave fact sheet still described the repealed FMLA cap on Dec 31 (Jackson Lewis), and the World Bank's *Women, Business and the Law 2026* (Feb 24, 2026, catch-up; 190 economies) scores law 67, enforcement 53, supportive systems 47 — she lives in the 53. Finland's pay-transparency duties switch on Jan 1, 2027 (salary-history ban, 5% joint-assessment trigger), first reports 2028 | ⬆️ | The Hindu BusinessLine, Dec 31, 2026; Jackson Lewis, Dec 31, 2026; World Bank, Feb 24, 2026; HeadHunt Group, Dec 30, 2026 |
 | 2026-12-30 | FAIR Leave Act signed Dec 30, 2026 (S. 3321, White House 103-bill list): the FMLA shared-spouse cap (12 weeks combined; 26 for servicemember care) is repealed — each eligible spouse holds their own entitlement; leave still unpaid, eligibility unchanged, no later start date in the text. Beside it, PwC Women in Work Index 2026 (Mar 2, 2026, catch-up; 33 OECD, 2024 data): Canada 8th (2011) → 19th (2024), UK 17th top G7; OECD improvement 0.6 points, weakest since the pandemic | ⬆️ | Workers' Rights News / White House, Dec 30, 2026; PwC, Mar 2, 2026 |
 | 2026-12-29 | The floor moved in three countries: Taiwan (promulgated Dec 2, 2026, effective Jan 1, 2027, catch-up) — maternity **8→14 weeks**, paternity **7→14 days**, parental leave to age nine, "6+3" allowance paying for sharing, 200% childcare tax deduction; Lebanon Law No. 93 (Dec 15, catch-up) — maternity **10→14 weeks full pay**, fathers 10 days, nursery duty awaiting decree; Germany AGG reform (Bundestag Dec 17, catch-up, not yet law) — caregiving a protected characteristic, AI decisions expressly covered, claim window two→four months | ⬆️ | Winkler Partners, Dec 29, 2026; Rassi Law, Dec 29, 2026; MTR Legal, Dec 20, 2026 |
 | 2026-12-28 | CARE Indonesia *Purple Index 2026* (Dec 28, 2026; 2025 reports, 97 companies): grievance channels disclosed by 86, case-handling explained by 13, survivor referral pathways by three — the channel is published, the procedure is not; undisclosed practice may exist, the release says so | ⬆️ | CARE Indonesia, Dec 28, 2026 |

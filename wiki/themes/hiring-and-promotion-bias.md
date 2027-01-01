@@ -3,7 +3,7 @@ type: theme
 status: steeped
 why_id: "3.5"
 sources: ["[[wef-global-gender-gap-2026]]"]
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # ⚖️ Hiring and promotion bias: same experience, picked less
@@ -86,6 +86,7 @@ Even with the same experience, women are less likely to be picked. And it's gett
 
 | Date | Evidence | Direction | Source |
 |---|---|---|---|
+| 2026-12-31 | The chair multiplies, the gate is getting it: CWDI (June 2026, catch-up; 3,222 blue-chip companies, 71 countries) — 215 women CEOs (6.7%), but women-led companies run **38.3% women on boards vs 28.9%** average and **36.8% women executive officers vs 21%**; Canada highest woman-CEO share at 23.3% (correlation, labelled). And Guo et al. (SSRN, Dec 15, catch-up): AI investment associated with higher promotion likelihood for women managers — the promotion gate pointing the other way from the screening gate | ⬆️ / ⬇️ | CWDI, June 2026; Guo et al., Dec 15, 2026 |
 | 2026-12-30 | Capgemini (Oct 8, 2025, catch-up; 2,750 leaders): leadership effectiveness and confidence at parity, the split moved to whether AI skills are "inherently masculine"; 53% of women leaders report bias in competitive pay (perceived). ICTC (2026, catch-up): women 9% of ICT executive/senior management in Canada vs 44.7% of all management; 2021 Census tech pay gap $20,000 (from $7,200 in 2016), dated 2021 not 2026 | ⬆️ | Capgemini, Oct 8, 2025; ICTC, 2026 |
 | 2026-12-29 | The feeder chair, two rulers: Finland Chamber of Commerce via Helsinki Times (Dec 29, 2026) — record **34% of executive management**, **41% of 2026 executive appointments**, but **9% of CEOs (12 women)** and **19% of business-operations leadership** (16% in 2025); Nikkei Asia via Aju Press (Dec 29) — Japanese tech management **12% women**, seniority promotion and relocation rotation named as barriers | ⬆️ | Helsinki Times / Finland Chamber of Commerce, Dec 29, 2026; Aju Press / Nikkei Asia, Dec 29, 2026 |
 | 2026-12-28 | Avery, Leibbrandt & Vecci (Dec 18, 2026, catch-up): compare the machine against the human baseline, not perfection — women completed applications at higher rates when AI assessed them, and evaluators with AI scores stopped rating women lower; beside Keita's LLM salary pricing (Dec 7) and Elass's occupation split (Nov 24), the gate and the baseline decide the sign | ⬇️ | Avery et al., Dec 18, 2026 |
